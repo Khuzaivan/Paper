@@ -1,0 +1,27 @@
+{
+  "job": {
+    "job_id": "nemotron-3-ultra-550b-a55b_free__PEONY__r3",
+    "provider": "OpenRouter",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "sample_id": "PEONY",
+    "repeat": 3,
+    "scenario": "with_shap"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_error",
+      "started_utc": "2026-12-21T04:35:58.856424+00:00",
+      "prompt_sha256": "9d3f7bb8271d4b3550848cd7061c3bfc7311e500d23f569d6f77a5eb79aaf818",
+      "raw_response": "",
+      "http_status": 400,
+      "retry_after": null,
+      "json_valid": false,
+      "schema_valid": false,
+      "parsed_response": null,
+      "schema_errors": [],
+      "latency_seconds": 0.5462327999994159,
+      "finished_utc": "2026-12-21T04:35:59.406973+00:00"
+    }
+  ]
+}

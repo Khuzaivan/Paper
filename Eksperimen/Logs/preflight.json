@@ -1,0 +1,160 @@
+{
+  "config": {
+    "version": "0.2",
+    "agent": "default",
+    "custom_permission": false,
+    "workspace": "temporary",
+    "tool_policy": "reject_observed_tool_events",
+    "prompt_transport": "stdin"
+  },
+  "results": [
+    {
+      "model": "opencode/big-pickle",
+      "started_utc": "2026-12-15T03:47:23.855099+00:00",
+      "latency_seconds": 5.371486599964555,
+      "returncode": 0,
+      "status": "ok",
+      "raw_response": "{\"status\":\"OK\"}",
+      "parsed_response": {
+        "status": "OK"
+      },
+      "step_finishes": [
+        {
+          "id": "prt_277cffc24001jos8Yzk59H7MWr",
+          "reason": "stop",
+          "messageID": "msg_277cfeeda001kmpPUPfD41IlZk",
+          "sessionID": "ses_d8830131effep0hyKwehgyOmht",
+          "type": "step-finish",
+          "tokens": {
+            "total": 6781,
+            "input": 2644,
+            "output": 16,
+            "reasoning": 25,
+            "cache": {
+              "write": 0,
+              "read": 4096
+            }
+          },
+          "cost": 0
+        }
+      ],
+      "session_ids": [
+        "ses_d8830131effep0hyKwehgyOmht"
+      ],
+      "stdout": "{\"type\":\"step_start\",\"timestamp\":1797306448215,\"sessionID\":\"ses_d8830131effep0hyKwehgyOmht\",\"part\":{\"id\":\"prt_277cff953001U6YlkxRwFELOca\",\"messageID\":\"msg_277cfeeda001kmpPUPfD41IlZk\",\"sessionID\":\"ses_d8830131effep0hyKwehgyOmht\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1797306448940,\"sessionID\":\"ses_d8830131effep0hyKwehgyOmht\",\"part\":{\"id\":\"prt_277cffc1d001hOkRGOJ5dNbmaO\",\"messageID\":\"msg_277cfeeda001kmpPUPfD41IlZk\",\"sessionID\":\"ses_d8830131effep0hyKwehgyOmht\",\"type\":\"text\",\"text\":\"{\\\"status\\\":\\\"OK\\\"}\",\"time\":{\"start\":1797306448925,\"end\":1797306448928}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1797306448940,\"sessionID\":\"ses_d8830131effep0hyKwehgyOmht\",\"part\":{\"id\":\"prt_277cffc24001jos8Yzk59H7MWr\",\"reason\":\"stop\",\"messageID\":\"msg_277cfeeda001kmpPUPfD41IlZk\",\"sessionID\":\"ses_d8830131effep0hyKwehgyOmht\",\"type\":\"step-finish\",\"tokens\":{\"total\":6781,\"input\":2644,\"output\":16,\"reasoning\":25,\"cache\":{\"write\":0,\"read\":4096}},\"cost\":0}}\r\n",
+      "stderr": "timestamp=2026-12-15T03:47:24.619Z level=INFO run=f06f9d1d message=\"creating instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:24.621Z level=INFO run=f06f9d1d message=fromDirectory directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:24.633Z level=INFO run=f06f9d1d message=bootstrapping directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:24.638Z level=INFO run=f06f9d1d message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\config.json\"\ntimestamp=2026-12-15T03:47:24.639Z level=INFO run=f06f9d1d message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.json\"\ntimestamp=2026-12-15T03:47:24.645Z level=INFO run=f06f9d1d message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.jsonc\"\ntimestamp=2026-12-15T03:47:24.739Z level=INFO run=f06f9d1d message=\"all LSPs are disabled\"\ntimestamp=2026-12-15T03:47:24.741Z level=INFO run=f06f9d1d message=\"all formatters are disabled\"\ntimestamp=2026-12-15T03:47:24.741Z level=INFO run=f06f9d1d message=init\ntimestamp=2026-12-15T03:47:25.025Z level=INFO run=f06f9d1d message=created id=ses_d8830131effep0hyKwehgyOmht slug=mighty-tiger version=1.19.6 projectID=global directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" path=Users/ASUS/AppData/Local/Temp/tnose-check-9g1duayh workspaceID=undefined parentID=undefined title=\"T-Nose Benchmark\" agent=undefined model=undefined metadata=undefined permission=\"[{\\\"permission\\\":\\\"question\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_enter\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_exit\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"}]\" cost=0 tokens.input=0 tokens.output=0 tokens.reasoning=0 tokens.cache.read=0 tokens.cache.write=0 time.created=1797306445025 time.updated=1797306445025\ntimestamp=2026-12-15T03:47:25.039Z level=INFO run=f06f9d1d message=\"event connected\"\ntimestamp=2026-12-15T03:47:25.115Z level=INFO run=f06f9d1d message=loop session.id=ses_d8830131effep0hyKwehgyOmht step=0\ntimestamp=2026-12-15T03:47:25.549Z level=INFO run=f06f9d1d message=\"shell tool using shell\" shell=\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.EXE\"\ntimestamp=2026-12-15T03:47:25.556Z level=INFO run=f06f9d1d message=init count=1\ntimestamp=2026-12-15T03:47:25.618Z level=INFO run=f06f9d1d message=\"watcher backend\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" platform=win32 backend=windows\ntimestamp=2026-12-15T03:47:25.626Z level=INFO run=f06f9d1d message=\"project copy refresh started\" projectID=global\ntimestamp=2026-12-15T03:47:25.628Z level=INFO run=f06f9d1d message=\"project copy refresh done\" projectID=global updated=[] removed=[]\ntimestamp=2026-12-15T03:47:25.779Z level=INFO run=f06f9d1d message=\"booting location services\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" workspaceID=undefined\ntimestamp=2026-12-15T03:47:25.916Z level=INFO run=f06f9d1d message=process session.id=ses_d8830131effep0hyKwehgyOmht messageID=msg_277cfeeda001kmpPUPfD41IlZk\ntimestamp=2026-12-15T03:47:25.918Z level=INFO run=f06f9d1d message=stream providerID=opencode modelID=big-pickle session.id=ses_d8830131effep0hyKwehgyOmht small=false agent=build mode=primary\ntimestamp=2026-12-15T03:47:25.923Z level=INFO run=f06f9d1d message=\"llm runtime selected\" llm.runtime=ai-sdk llm.provider=opencode llm.model=big-pickle\ntimestamp=2026-12-15T03:47:28.937Z level=INFO run=f06f9d1d message=loop session.id=ses_d8830131effep0hyKwehgyOmht step=1\ntimestamp=2026-12-15T03:47:28.938Z level=INFO run=f06f9d1d message=\"exiting loop\" session.id=ses_d8830131effep0hyKwehgyOmht\ntimestamp=2026-12-15T03:47:28.941Z level=INFO run=f06f9d1d message=\"disposing instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\n",
+      "forbidden_events": [],
+      "prompt_sha256": "0b9501d68790de1225271a1db88e238c386dd9ae4a5124e043f2e769d0d069b2",
+      "passed": true
+    },
+    {
+      "model": "opencode/nemotron-3.5-lightning-free",
+      "started_utc": "2026-12-15T03:47:29.231350+00:00",
+      "latency_seconds": 3.494325099978596,
+      "returncode": 0,
+      "status": "ok",
+      "raw_response": "{\n  \"status\": \"OK\"\n}",
+      "parsed_response": {
+        "status": "OK"
+      },
+      "step_finishes": [
+        {
+          "id": "prt_277d009c0001dgWX87MlnQgiV8",
+          "reason": "stop",
+          "messageID": "msg_277d002a8001DeeLSp4oLoAXEP",
+          "sessionID": "ses_d882fff32ffeEGTUgjNwwrem9K",
+          "type": "step-finish",
+          "tokens": {
+            "total": 8384,
+            "input": 8325,
+            "output": 11,
+            "reasoning": 48,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          },
+          "cost": 0
+        }
+      ],
+      "session_ids": [
+        "ses_d882fff32ffeEGTUgjNwwrem9K"
+      ],
+      "stdout": "{\"type\":\"step_start\",\"timestamp\":1797306451987,\"sessionID\":\"ses_d882fff32ffeEGTUgjNwwrem9K\",\"part\":{\"id\":\"prt_277d0080f0018rL0oKvQp1TOEv\",\"messageID\":\"msg_277d002a8001DeeLSp4oLoAXEP\",\"sessionID\":\"ses_d882fff32ffeEGTUgjNwwrem9K\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1797306452424,\"sessionID\":\"ses_d882fff32ffeEGTUgjNwwrem9K\",\"part\":{\"id\":\"prt_277d00979001sBDioBIf3GSEmv\",\"messageID\":\"msg_277d002a8001DeeLSp4oLoAXEP\",\"sessionID\":\"ses_d882fff32ffeEGTUgjNwwrem9K\",\"type\":\"text\",\"text\":\"{\\n  \\\"status\\\": \\\"OK\\\"\\n}\",\"time\":{\"start\":1797306452345,\"end\":1797306452411}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1797306452425,\"sessionID\":\"ses_d882fff32ffeEGTUgjNwwrem9K\",\"part\":{\"id\":\"prt_277d009c0001dgWX87MlnQgiV8\",\"reason\":\"stop\",\"messageID\":\"msg_277d002a8001DeeLSp4oLoAXEP\",\"sessionID\":\"ses_d882fff32ffeEGTUgjNwwrem9K\",\"type\":\"step-finish\",\"tokens\":{\"total\":8384,\"input\":8325,\"output\":11,\"reasoning\":48,\"cache\":{\"write\":0,\"read\":0}},\"cost\":0}}\r\n",
+      "stderr": "timestamp=2026-12-15T03:47:29.917Z level=INFO run=a2356859 message=\"creating instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:29.918Z level=INFO run=a2356859 message=fromDirectory directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:29.928Z level=INFO run=a2356859 message=bootstrapping directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:29.933Z level=INFO run=a2356859 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\config.json\"\ntimestamp=2026-12-15T03:47:29.934Z level=INFO run=a2356859 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.json\"\ntimestamp=2026-12-15T03:47:29.939Z level=INFO run=a2356859 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.jsonc\"\ntimestamp=2026-12-15T03:47:30.009Z level=INFO run=a2356859 message=\"all LSPs are disabled\"\ntimestamp=2026-12-15T03:47:30.010Z level=INFO run=a2356859 message=\"all formatters are disabled\"\ntimestamp=2026-12-15T03:47:30.010Z level=INFO run=a2356859 message=init\ntimestamp=2026-12-15T03:47:30.125Z level=INFO run=a2356859 message=created id=ses_d882fff32ffeEGTUgjNwwrem9K slug=cosmic-falcon version=1.19.6 projectID=global directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" path=Users/ASUS/AppData/Local/Temp/tnose-check-9g1duayh workspaceID=undefined parentID=undefined title=\"T-Nose Benchmark\" agent=undefined model=undefined metadata=undefined permission=\"[{\\\"permission\\\":\\\"question\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_enter\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_exit\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"}]\" cost=0 tokens.input=0 tokens.output=0 tokens.reasoning=0 tokens.cache.read=0 tokens.cache.write=0 time.created=1797306450125 time.updated=1797306450125\ntimestamp=2026-12-15T03:47:30.136Z level=INFO run=a2356859 message=\"event connected\"\ntimestamp=2026-12-15T03:47:30.167Z level=INFO run=a2356859 message=loop session.id=ses_d882fff32ffeEGTUgjNwwrem9K step=0\ntimestamp=2026-12-15T03:47:30.619Z level=INFO run=a2356859 message=\"shell tool using shell\" shell=\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.EXE\"\ntimestamp=2026-12-15T03:47:30.625Z level=INFO run=a2356859 message=init count=1\ntimestamp=2026-12-15T03:47:30.681Z level=INFO run=a2356859 message=\"watcher backend\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" platform=win32 backend=windows\ntimestamp=2026-12-15T03:47:30.688Z level=INFO run=a2356859 message=\"project copy refresh started\" projectID=global\ntimestamp=2026-12-15T03:47:30.690Z level=INFO run=a2356859 message=\"project copy refresh done\" projectID=global updated=[] removed=[]\ntimestamp=2026-12-15T03:47:30.897Z level=INFO run=a2356859 message=\"booting location services\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" workspaceID=undefined\ntimestamp=2026-12-15T03:47:31.028Z level=INFO run=a2356859 message=process session.id=ses_d882fff32ffeEGTUgjNwwrem9K messageID=msg_277d002a8001DeeLSp4oLoAXEP\ntimestamp=2026-12-15T03:47:31.030Z level=INFO run=a2356859 message=stream providerID=opencode modelID=nemotron-3.5-lightning-free session.id=ses_d882fff32ffeEGTUgjNwwrem9K small=false agent=build mode=primary\ntimestamp=2026-12-15T03:47:31.035Z level=INFO run=a2356859 message=\"llm runtime selected\" llm.runtime=ai-sdk llm.provider=opencode llm.model=nemotron-3.5-lightning-free\ntimestamp=2026-12-15T03:47:32.422Z level=INFO run=a2356859 message=loop session.id=ses_d882fff32ffeEGTUgjNwwrem9K step=1\ntimestamp=2026-12-15T03:47:32.423Z level=INFO run=a2356859 message=\"exiting loop\" session.id=ses_d882fff32ffeEGTUgjNwwrem9K\ntimestamp=2026-12-15T03:47:32.425Z level=INFO run=a2356859 message=\"disposing instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\n",
+      "forbidden_events": [],
+      "prompt_sha256": "0b9501d68790de1225271a1db88e238c386dd9ae4a5124e043f2e769d0d069b2",
+      "passed": true
+    },
+    {
+      "model": "opencode/hy4-flash-free",
+      "started_utc": "2026-12-15T03:47:32.732545+00:00",
+      "latency_seconds": 4.61385370005155,
+      "returncode": 0,
+      "status": "ok",
+      "raw_response": "{\"status\":\"OK\"}",
+      "parsed_response": {
+        "status": "OK"
+      },
+      "step_finishes": [
+        {
+          "id": "prt_277d01bc50010iS8S4JJAyvC4A",
+          "reason": "stop",
+          "messageID": "msg_277d010190013pPAA69Ugr6BhC",
+          "sessionID": "ses_d882ff1c3ffeFhb3sNC9CC3oFq",
+          "type": "step-finish",
+          "tokens": {
+            "total": 7816,
+            "input": 7796,
+            "output": 7,
+            "reasoning": 13,
+            "cache": {
+              "write": 0,
+              "read": 0
+            }
+          },
+          "cost": 0
+        }
+      ],
+      "session_ids": [
+        "ses_d882ff1c3ffeFhb3sNC9CC3oFq"
+      ],
+      "stdout": "{\"type\":\"step_start\",\"timestamp\":1797306457038,\"sessionID\":\"ses_d882ff1c3ffeFhb3sNC9CC3oFq\",\"part\":{\"id\":\"prt_277d01bb70019ecvq6r4pjXuS1\",\"messageID\":\"msg_277d010190013pPAA69Ugr6BhC\",\"sessionID\":\"ses_d882ff1c3ffeFhb3sNC9CC3oFq\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1797306457038,\"sessionID\":\"ses_d882ff1c3ffeFhb3sNC9CC3oFq\",\"part\":{\"id\":\"prt_277d01bc0001Op8lGE8kro1UKF\",\"messageID\":\"msg_277d010190013pPAA69Ugr6BhC\",\"sessionID\":\"ses_d882ff1c3ffeFhb3sNC9CC3oFq\",\"type\":\"text\",\"text\":\"{\\\"status\\\":\\\"OK\\\"}\",\"time\":{\"start\":1797306457024,\"end\":1797306457026}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1797306457038,\"sessionID\":\"ses_d882ff1c3ffeFhb3sNC9CC3oFq\",\"part\":{\"id\":\"prt_277d01bc50010iS8S4JJAyvC4A\",\"reason\":\"stop\",\"messageID\":\"msg_277d010190013pPAA69Ugr6BhC\",\"sessionID\":\"ses_d882ff1c3ffeFhb3sNC9CC3oFq\",\"type\":\"step-finish\",\"tokens\":{\"total\":7816,\"input\":7796,\"output\":7,\"reasoning\":13,\"cache\":{\"write\":0,\"read\":0}},\"cost\":0}}\r\n",
+      "stderr": "timestamp=2026-12-15T03:47:33.341Z level=INFO run=dabd4bf0 message=\"creating instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:33.342Z level=INFO run=dabd4bf0 message=fromDirectory directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:33.353Z level=INFO run=dabd4bf0 message=bootstrapping directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:33.358Z level=INFO run=dabd4bf0 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\config.json\"\ntimestamp=2026-12-15T03:47:33.359Z level=INFO run=dabd4bf0 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.json\"\ntimestamp=2026-12-15T03:47:33.363Z level=INFO run=dabd4bf0 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.jsonc\"\ntimestamp=2026-12-15T03:47:33.438Z level=INFO run=dabd4bf0 message=\"all LSPs are disabled\"\ntimestamp=2026-12-15T03:47:33.438Z level=INFO run=dabd4bf0 message=\"all formatters are disabled\"\ntimestamp=2026-12-15T03:47:33.438Z level=INFO run=dabd4bf0 message=init\ntimestamp=2026-12-15T03:47:33.565Z level=INFO run=dabd4bf0 message=created id=ses_d882ff1c3ffeFhb3sNC9CC3oFq slug=misty-harbor version=1.19.6 projectID=global directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" path=Users/ASUS/AppData/Local/Temp/tnose-check-9g1duayh workspaceID=undefined parentID=undefined title=\"T-Nose Benchmark\" agent=undefined model=undefined metadata=undefined permission=\"[{\\\"permission\\\":\\\"question\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_enter\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_exit\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"}]\" cost=0 tokens.input=0 tokens.output=0 tokens.reasoning=0 tokens.cache.read=0 tokens.cache.write=0 time.created=1797306453565 time.updated=1797306453565\ntimestamp=2026-12-15T03:47:33.575Z level=INFO run=dabd4bf0 message=\"event connected\"\ntimestamp=2026-12-15T03:47:33.605Z level=INFO run=dabd4bf0 message=loop session.id=ses_d882ff1c3ffeFhb3sNC9CC3oFq step=0\ntimestamp=2026-12-15T03:47:34.060Z level=INFO run=dabd4bf0 message=\"shell tool using shell\" shell=\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.EXE\"\ntimestamp=2026-12-15T03:47:34.066Z level=INFO run=dabd4bf0 message=init count=1\ntimestamp=2026-12-15T03:47:34.119Z level=INFO run=dabd4bf0 message=\"watcher backend\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" platform=win32 backend=windows\ntimestamp=2026-12-15T03:47:34.125Z level=INFO run=dabd4bf0 message=\"project copy refresh started\" projectID=global\ntimestamp=2026-12-15T03:47:34.127Z level=INFO run=dabd4bf0 message=\"project copy refresh done\" projectID=global updated=[] removed=[]\ntimestamp=2026-12-15T03:47:34.316Z level=INFO run=dabd4bf0 message=\"booting location services\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" workspaceID=undefined\ntimestamp=2026-12-15T03:47:34.459Z level=INFO run=dabd4bf0 message=process session.id=ses_d882ff1c3ffeFhb3sNC9CC3oFq messageID=msg_277d010190013pPAA69Ugr6BhC\ntimestamp=2026-12-15T03:47:34.460Z level=INFO run=dabd4bf0 message=stream providerID=opencode modelID=hy4-flash-free session.id=ses_d882ff1c3ffeFhb3sNC9CC3oFq small=false agent=build mode=primary\ntimestamp=2026-12-15T03:47:34.466Z level=INFO run=dabd4bf0 message=\"llm runtime selected\" llm.runtime=ai-sdk llm.provider=opencode llm.model=hy4-flash-free\ntimestamp=2026-12-15T03:47:37.035Z level=INFO run=dabd4bf0 message=loop session.id=ses_d882ff1c3ffeFhb3sNC9CC3oFq step=1\ntimestamp=2026-12-15T03:47:37.036Z level=INFO run=dabd4bf0 message=\"exiting loop\" session.id=ses_d882ff1c3ffeFhb3sNC9CC3oFq\ntimestamp=2026-12-15T03:47:37.038Z level=INFO run=dabd4bf0 message=\"disposing instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\n",
+      "forbidden_events": [],
+      "prompt_sha256": "0b9501d68790de1225271a1db88e238c386dd9ae4a5124e043f2e769d0d069b2",
+      "passed": true
+    },
+    {
+      "model": "opencode/flint-40b-free",
+      "started_utc": "2026-12-15T03:47:37.350239+00:00",
+      "latency_seconds": 1.5706425000098534,
+      "returncode": 1,
+      "status": "execution_error",
+      "raw_response": "",
+      "parsed_response": null,
+      "step_finishes": [],
+      "session_ids": [
+        "ses_d882fdfacffeYsxBgkDXVJn4dM"
+      ],
+      "stdout": "{\"type\":\"error\",\"timestamp\":1797306458646,\"sessionID\":\"ses_d882fdfacffeYsxBgkDXVJn4dM\",\"error\":{\"name\":\"UnknownError\",\"data\":{\"message\":\"Unexpected server error. Check server logs for details.\",\"ref\":\"err_a884b906\"}}}\r\n",
+      "stderr": "timestamp=2026-12-15T03:47:37.985Z level=INFO run=fda7e206 message=\"creating instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:37.986Z level=INFO run=fda7e206 message=fromDirectory directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:37.997Z level=INFO run=fda7e206 message=bootstrapping directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\ntimestamp=2026-12-15T03:47:38.002Z level=INFO run=fda7e206 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\config.json\"\ntimestamp=2026-12-15T03:47:38.003Z level=INFO run=fda7e206 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.json\"\ntimestamp=2026-12-15T03:47:38.007Z level=INFO run=fda7e206 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.jsonc\"\ntimestamp=2026-12-15T03:47:38.077Z level=INFO run=fda7e206 message=\"all LSPs are disabled\"\ntimestamp=2026-12-15T03:47:38.077Z level=INFO run=fda7e206 message=\"all formatters are disabled\"\ntimestamp=2026-12-15T03:47:38.077Z level=INFO run=fda7e206 message=init\ntimestamp=2026-12-15T03:47:38.195Z level=INFO run=fda7e206 message=created id=ses_d882fdfacffeYsxBgkDXVJn4dM slug=quiet-moon version=1.19.6 projectID=global directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\" path=Users/ASUS/AppData/Local/Temp/tnose-check-9g1duayh workspaceID=undefined parentID=undefined title=\"T-Nose Benchmark\" agent=undefined model=undefined metadata=undefined permission=\"[{\\\"permission\\\":\\\"question\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_enter\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_exit\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"}]\" cost=0 tokens.input=0 tokens.output=0 tokens.reasoning=0 tokens.cache.read=0 tokens.cache.write=0 time.created=1797306458195 time.updated=1797306458195\ntimestamp=2026-12-15T03:47:38.205Z level=INFO run=fda7e206 message=\"event connected\"\ntimestamp=2026-12-15T03:47:38.233Z level=INFO run=fda7e206 message=loop session.id=ses_d882fdfacffeYsxBgkDXVJn4dM step=0\ntimestamp=2026-12-15T03:47:38.645Z level=ERROR run=fda7e206 message=failed ref=err_a884b906 error=\"ProviderModelNotFoundError: Model not found: opencode/flint-40b-free. Did you mean: flint-v1.1-free, deepseek-v4.1-flash-free, hy4-flash-free?\" cause=\"ProviderModelNotFoundError: Model not found: opencode/flint-40b-free. Did you mean: flint-v1.1-free, deepseek-v4.1-flash-free, hy4-flash-free?\\n    at <anonymous> (B:/~BUN/root/chunk-446v7f43.js:2:64699)\\n    at SessionPrompt.getModel (B:/~BUN/root/chunk-rcskbbyh.js:50:11031)\\n    at SessionPrompt.getModel (definition) (B:/~BUN/root/chunk-rcskbbyh.js:50:831)\\n    at SessionPrompt.run (B:/~BUN/root/chunk-rcskbbyh.js:50:14576)\\n    at SessionPrompt.run (definition) (B:/~BUN/root/chunk-rcskbbyh.js:50:10099)\\n    at SessionRunState.ensureRunning (B:/~BUN/root/chunk-rcskbbyh.js:50:14545)\\n    at SessionRunState.ensureRunning (definition) (B:/~BUN/root/chunk-rcskbbyh.js:2:6839)\\n    at SessionPrompt.loop (B:/~BUN/root/chunk-rcskbbyh.js:50:9849)\\n    at SessionPrompt.loop (definition) (B:/~BUN/root/chunk-rcskbbyh.js:50:14481)\\n    at SessionPrompt.prompt (B:/~BUN/root/chunk-pbmb47h6.js:6:11717)\\n    at SessionPrompt.prompt (definition) (B:/~BUN/root/chunk-rcskbbyh.js:50:9462)\"\ntimestamp=2026-12-15T03:47:38.646Z level=INFO run=fda7e206 message=\"disposing instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-check-9g1duayh\"\n",
+      "forbidden_events": [
+        {
+          "type": "error",
+          "timestamp": 1797306458646,
+          "sessionID": "ses_d882fdfacffeYsxBgkDXVJn4dM",
+          "error": {
+            "name": "UnknownError",
+            "data": {
+              "message": "Unexpected server error. Check server logs for details.",
+              "ref": "err_a884b906"
+            }
+          }
+        }
+      ],
+      "prompt_sha256": "0b9501d68790de1225271a1db88e238c386dd9ae4a5124e043f2e769d0d069b2",
+      "passed": false
+    }
+  ]
+}

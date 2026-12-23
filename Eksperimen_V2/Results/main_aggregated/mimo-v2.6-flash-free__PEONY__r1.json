@@ -1,0 +1,144 @@
+{
+  "job": {
+    "job_id": "mimo-v2.6-flash-free__PEONY__r1",
+    "provider": "OpenCode",
+    "model": "opencode/mimo-v2.6-flash-free",
+    "sample_id": "PEONY",
+    "repeat": 1,
+    "scenario": "with_shap"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "success",
+      "started_utc": "2026-12-21T04:19:15.138818+00:00",
+      "prompt_sha256": "9d3f7bb8271d4b3550848cd7061c3bfc7311e500d23f569d6f77a5eb79aaf818",
+      "raw_response": "{\"sample_id\":\"PEONY\",\"predicted_category\":\"A\",\"aggregated_probability\":0.705,\"sensors\":[{\"sensor\":\"MQ135\",\"mean_sensor_value\":185.63333333333333,\"shap_value\":0.03356819122942905,\"direction\":\"mendukung\",\"rank_abs_shap\":5},{\"sensor\":\"MQ138\",\"mean_sensor_value\":215.41666666666666,\"shap_value\":0.03913729686500516,\"direction\":\"mendukung\",\"rank_abs_shap\":4},{\"sensor\":\"MQ2\",\"mean_sensor_value\":394.4166666666667,\"shap_value\":0.11645210557734972,\"direction\":\"mendukung\",\"rank_abs_shap\":2},{\"sensor\":\"MQ3\",\"mean_sensor_value\":326.8,\"shap_value\":-0.01586059346080868,\"direction\":\"mengurangi\",\"rank_abs_shap\":10},{\"sensor\":\"MQ4\",\"mean_sensor_value\":98.93333333333334,\"shap_value\":0.025315018928906682,\"direction\":\"mendukung\",\"rank_abs_shap\":6},{\"sensor\":\"MQ5\",\"mean_sensor_value\":195.83333333333334,\"shap_value\":0.01948091299433494,\"direction\":\"mendukung\",\"rank_abs_shap\":8},{\"sensor\":\"MQ6\",\"mean_sensor_value\":359.68333333333334,\"shap_value\":0.09476447318538482,\"direction\":\"mendukung\",\"rank_abs_shap\":3},{\"sensor\":\"MQ7\",\"mean_sensor_value\":132.28333333333333,\"shap_value\":0.021335185424620526,\"direction\":\"mendukung\",\"rank_abs_shap\":7},{\"sensor\":\"TGS2602\",\"mean_sensor_value\":108.73333333333333,\"shap_value\":0.016990443522294958,\"direction\":\"mendukung\",\"rank_abs_shap\":9},{\"sensor\":\"TGS2620\",\"mean_sensor_value\":408.26666666666665,\"shap_value\":0.23687252128903843,\"direction\":\"mendukung\",\"rank_abs_shap\":1}],\"top_3_sensors\":[\"TGS2620\",\"MQ2\",\"MQ6\"],\"negative_sensors\":[\"MQ3\"],\"aroma_verification_status\":\"not_verified\",\"explanation\":\"Model RandomForestClassifier memprediksi sampel PEONY ke kategori A dengan probabilitas agregat 0.705 pada satu baris agregat 60 pembacaan. Tiga kontribusi SHAP absolut terbesar adalah TGS2620 (0.23687252128903843, mendukung), MQ2 (0.11645210557734972, mendukung), dan MQ6 (0.09476447318538482, mendukung). TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 memiliki rentang sensitivitas luas terhadap berbagai gas [ID 1362], dan MQ6 peka terhadap LPG/propana [ID 1409]. Satu sensor bernilai negatif, yaitu MQ3 (-0.01586059346080868, mengurangi), yang peka terhadap uap alkohol [ID 1358]. Nilai sensor bukan konsentrasi tanpa kalibrasi, SHAP bukan bukti sebab-akibat, dan sensitivitas tidak membuktikan keberadaan senyawa; aroma belum diverifikasi.\",\"source_ids\":[330,1358,1362,1409]}",
+      "returncode": 0,
+      "step_finishes": [
+        {
+          "id": "prt_296d3dcc6001PAE1UWuGWy2SMB",
+          "reason": "stop",
+          "messageID": "msg_296d35216001X5oysTV90u3Fe3",
+          "sessionID": "ses_d692cb9ddffeVOUic1mY65gDm4",
+          "type": "step-finish",
+          "tokens": {
+            "total": 15208,
+            "input": 6823,
+            "output": 1062,
+            "reasoning": 1179,
+            "cache": {
+              "write": 0,
+              "read": 6144
+            }
+          },
+          "cost": 0
+        }
+      ],
+      "forbidden_events": [],
+      "invalid_event_lines": 0,
+      "session_ids": [
+        "ses_d692cb9ddffeVOUic1mY65gDm4"
+      ],
+      "stdout": "{\"type\":\"step_start\",\"timestamp\":1797826765298,\"sessionID\":\"ses_d692cb9ddffeVOUic1mY65gDm4\",\"part\":{\"id\":\"prt_296d361a4001B24mZAE8ZToZf3\",\"messageID\":\"msg_296d35216001X5oysTV90u3Fe3\",\"sessionID\":\"ses_d692cb9ddffeVOUic1mY65gDm4\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1797826796763,\"sessionID\":\"ses_d692cb9ddffeVOUic1mY65gDm4\",\"part\":{\"id\":\"prt_296d3af47001X31Cfquedsw2sU\",\"messageID\":\"msg_296d35216001X5oysTV90u3Fe3\",\"sessionID\":\"ses_d692cb9ddffeVOUic1mY65gDm4\",\"type\":\"text\",\"text\":\"{\\\"sample_id\\\":\\\"PEONY\\\",\\\"predicted_category\\\":\\\"A\\\",\\\"aggregated_probability\\\":0.705,\\\"sensors\\\":[{\\\"sensor\\\":\\\"MQ135\\\",\\\"mean_sensor_value\\\":185.63333333333333,\\\"shap_value\\\":0.03356819122942905,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":5},{\\\"sensor\\\":\\\"MQ138\\\",\\\"mean_sensor_value\\\":215.41666666666666,\\\"shap_value\\\":0.03913729686500516,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":4},{\\\"sensor\\\":\\\"MQ2\\\",\\\"mean_sensor_value\\\":394.4166666666667,\\\"shap_value\\\":0.11645210557734972,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":2},{\\\"sensor\\\":\\\"MQ3\\\",\\\"mean_sensor_value\\\":326.8,\\\"shap_value\\\":-0.01586059346080868,\\\"direction\\\":\\\"mengurangi\\\",\\\"rank_abs_shap\\\":10},{\\\"sensor\\\":\\\"MQ4\\\",\\\"mean_sensor_value\\\":98.93333333333334,\\\"shap_value\\\":0.025315018928906682,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":6},{\\\"sensor\\\":\\\"MQ5\\\",\\\"mean_sensor_value\\\":195.83333333333334,\\\"shap_value\\\":0.01948091299433494,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":8},{\\\"sensor\\\":\\\"MQ6\\\",\\\"mean_sensor_value\\\":359.68333333333334,\\\"shap_value\\\":0.09476447318538482,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":3},{\\\"sensor\\\":\\\"MQ7\\\",\\\"mean_sensor_value\\\":132.28333333333333,\\\"shap_value\\\":0.021335185424620526,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":7},{\\\"sensor\\\":\\\"TGS2602\\\",\\\"mean_sensor_value\\\":108.73333333333333,\\\"shap_value\\\":0.016990443522294958,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":9},{\\\"sensor\\\":\\\"TGS2620\\\",\\\"mean_sensor_value\\\":408.26666666666665,\\\"shap_value\\\":0.23687252128903843,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":1}],\\\"top_3_sensors\\\":[\\\"TGS2620\\\",\\\"MQ2\\\",\\\"MQ6\\\"],\\\"negative_sensors\\\":[\\\"MQ3\\\"],\\\"aroma_verification_status\\\":\\\"not_verified\\\",\\\"explanation\\\":\\\"Model RandomForestClassifier memprediksi sampel PEONY ke kategori A dengan probabilitas agregat 0.705 pada satu baris agregat 60 pembacaan. Tiga kontribusi SHAP absolut terbesar adalah TGS2620 (0.23687252128903843, mendukung), MQ2 (0.11645210557734972, mendukung), dan MQ6 (0.09476447318538482, mendukung). TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 memiliki rentang sensitivitas luas terhadap berbagai gas [ID 1362], dan MQ6 peka terhadap LPG/propana [ID 1409]. Satu sensor bernilai negatif, yaitu MQ3 (-0.01586059346080868, mengurangi), yang peka terhadap uap alkohol [ID 1358]. Nilai sensor bukan konsentrasi tanpa kalibrasi, SHAP bukan bukti sebab-akibat, dan sensitivitas tidak membuktikan keberadaan senyawa; aroma belum diverifikasi.\\\",\\\"source_ids\\\":[330,1358,1362,1409]}\",\"time\":{\"start\":1797826785095,\"end\":1797826796733}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1797826796763,\"sessionID\":\"ses_d692cb9ddffeVOUic1mY65gDm4\",\"part\":{\"id\":\"prt_296d3dcc6001PAE1UWuGWy2SMB\",\"reason\":\"stop\",\"messageID\":\"msg_296d35216001X5oysTV90u3Fe3\",\"sessionID\":\"ses_d692cb9ddffeVOUic1mY65gDm4\",\"type\":\"step-finish\",\"tokens\":{\"total\":15208,\"input\":6823,\"output\":1062,\"reasoning\":1179,\"cache\":{\"write\":0,\"read\":6144}},\"cost\":0}}\r\n",
+      "json_valid": true,
+      "schema_valid": true,
+      "parsed_response": {
+        "sample_id": "PEONY",
+        "predicted_category": "A",
+        "aggregated_probability": 0.705,
+        "sensors": [
+          {
+            "sensor": "MQ135",
+            "mean_sensor_value": 185.63333333333333,
+            "shap_value": 0.03356819122942905,
+            "direction": "mendukung",
+            "rank_abs_shap": 5
+          },
+          {
+            "sensor": "MQ138",
+            "mean_sensor_value": 215.41666666666666,
+            "shap_value": 0.03913729686500516,
+            "direction": "mendukung",
+            "rank_abs_shap": 4
+          },
+          {
+            "sensor": "MQ2",
+            "mean_sensor_value": 394.4166666666667,
+            "shap_value": 0.11645210557734972,
+            "direction": "mendukung",
+            "rank_abs_shap": 2
+          },
+          {
+            "sensor": "MQ3",
+            "mean_sensor_value": 326.8,
+            "shap_value": -0.01586059346080868,
+            "direction": "mengurangi",
+            "rank_abs_shap": 10
+          },
+          {
+            "sensor": "MQ4",
+            "mean_sensor_value": 98.93333333333334,
+            "shap_value": 0.025315018928906682,
+            "direction": "mendukung",
+            "rank_abs_shap": 6
+          },
+          {
+            "sensor": "MQ5",
+            "mean_sensor_value": 195.83333333333334,
+            "shap_value": 0.01948091299433494,
+            "direction": "mendukung",
+            "rank_abs_shap": 8
+          },
+          {
+            "sensor": "MQ6",
+            "mean_sensor_value": 359.68333333333334,
+            "shap_value": 0.09476447318538482,
+            "direction": "mendukung",
+            "rank_abs_shap": 3
+          },
+          {
+            "sensor": "MQ7",
+            "mean_sensor_value": 132.28333333333333,
+            "shap_value": 0.021335185424620526,
+            "direction": "mendukung",
+            "rank_abs_shap": 7
+          },
+          {
+            "sensor": "TGS2602",
+            "mean_sensor_value": 108.73333333333333,
+            "shap_value": 0.016990443522294958,
+            "direction": "mendukung",
+            "rank_abs_shap": 9
+          },
+          {
+            "sensor": "TGS2620",
+            "mean_sensor_value": 408.26666666666665,
+            "shap_value": 0.23687252128903843,
+            "direction": "mendukung",
+            "rank_abs_shap": 1
+          }
+        ],
+        "top_3_sensors": [
+          "TGS2620",
+          "MQ2",
+          "MQ6"
+        ],
+        "negative_sensors": [
+          "MQ3"
+        ],
+        "aroma_verification_status": "not_verified",
+        "explanation": "Model RandomForestClassifier memprediksi sampel PEONY ke kategori A dengan probabilitas agregat 0.705 pada satu baris agregat 60 pembacaan. Tiga kontribusi SHAP absolut terbesar adalah TGS2620 (0.23687252128903843, mendukung), MQ2 (0.11645210557734972, mendukung), dan MQ6 (0.09476447318538482, mendukung). TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 memiliki rentang sensitivitas luas terhadap berbagai gas [ID 1362], dan MQ6 peka terhadap LPG/propana [ID 1409]. Satu sensor bernilai negatif, yaitu MQ3 (-0.01586059346080868, mengurangi), yang peka terhadap uap alkohol [ID 1358]. Nilai sensor bukan konsentrasi tanpa kalibrasi, SHAP bukan bukti sebab-akibat, dan sensitivitas tidak membuktikan keberadaan senyawa; aroma belum diverifikasi.",
+        "source_ids": [
+          330,
+          1358,
+          1362,
+          1409
+        ]
+      },
+      "schema_errors": [],
+      "latency_seconds": 41.75109309999971,
+      "finished_utc": "2026-12-21T04:19:56.901432+00:00"
+    }
+  ]
+}

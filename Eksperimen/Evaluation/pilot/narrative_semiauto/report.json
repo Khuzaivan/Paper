@@ -1,0 +1,15 @@
+{
+  "narratives": 29,
+  "claims": 473,
+  "rule_checked": 233,
+  "priority_review": 10,
+  "provisional_counts": {
+    "S": 466,
+    "U": 6,
+    "C": 1
+  },
+  "provisional_HR": 1.4799154334038056,
+  "human_reviewed": 0,
+  "final_HR": null,
+  "warning": "Provisional labels and segmentation are AI-assisted, not independently validated. Rule matches verify normalized claims, not completeness of original narrative. Manual review of segmentation and independent review required for final reporting."
+}

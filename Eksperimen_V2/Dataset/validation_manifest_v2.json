@@ -1,0 +1,104 @@
+{
+  "status": "provisional_for_pilot_only_until_aggregation_and_classifier_final",
+  "source_hashes_sha256": {
+    "ground_truth.json": "fa83e8a476baa359ca6ca69a188757780207d22cd935bf82876dca2af1783c5f",
+    "input_with_shap.json": "f1d43e053e725223bbaee5f85ee7d9eed5b5845d7b6909247cb8ee88cd5bebc1",
+    "xai_all_samples (1).json": "abb1b7181d924bb5d263fe2a41c5dfdeb73d0721dd65c6223ffc8f48c5c300ee",
+    "Dataset e-nose 10 gas sensors (1).xlsx": "193d84679016e3319f7f16819c8d40a2b10b27795117c3f23b5d3871ba706edc",
+    "sample_selection_v2.json": "1c4c1ff8f198e2deb9f2e581eb3dce2ea28f08bdab5f380f4d2fd3eebde63849"
+  },
+  "output_hashes_sha256": {
+    "ground_truth_v2.json": "3b7a8e7c0e67127314a243a84010706e30ee6e9919d389415b50c4737aa20011",
+    "input_with_shap_v2.json": "33c24f218620fe79802e425ff5ea67be725887aba1b960bbd6abdee14ab925e5"
+  },
+  "sample_count": 5,
+  "sensor_count_per_sample": 10,
+  "readings_total": 300,
+  "validation": {
+    "sensor_means_matched_to_existing_xai_export": 50,
+    "signed_shap_values_matched_to_existing_xai_export": 50,
+    "rank_and_direction_checks_passed": 50,
+    "additivity_checks_passed": 5,
+    "max_additivity_absolute_error": 9.992007221626409e-16,
+    "negative_shap_count": 3,
+    "samples": [
+      {
+        "sample_id": "PEONY",
+        "actual_category": "A",
+        "predicted_category": "A",
+        "top_3_sensors": [
+          "TGS2620",
+          "MQ138",
+          "MQ135"
+        ],
+        "negative_sensors": [],
+        "additivity_absolute_error": 2.220446049250313e-16,
+        "sensor_values_and_shap_matched": 10
+      },
+      {
+        "sample_id": "GM 657",
+        "actual_category": "C",
+        "predicted_category": "C",
+        "top_3_sensors": [
+          "MQ2",
+          "MQ3",
+          "MQ6"
+        ],
+        "negative_sensors": [],
+        "additivity_absolute_error": 1.1102230246251565e-16,
+        "sensor_values_and_shap_matched": 10
+      },
+      {
+        "sample_id": "GM 664",
+        "actual_category": "D",
+        "predicted_category": "D",
+        "top_3_sensors": [
+          "MQ4",
+          "MQ138",
+          "TGS2602"
+        ],
+        "negative_sensors": [
+          "MQ135",
+          "MQ5"
+        ],
+        "additivity_absolute_error": 1.1102230246251565e-16,
+        "sensor_values_and_shap_matched": 10
+      },
+      {
+        "sample_id": "GM+TR 650",
+        "actual_category": "E",
+        "predicted_category": "E",
+        "top_3_sensors": [
+          "MQ3",
+          "MQ138",
+          "MQ2"
+        ],
+        "negative_sensors": [],
+        "additivity_absolute_error": 8.881784197001252e-16,
+        "sensor_values_and_shap_matched": 10
+      },
+      {
+        "sample_id": "GM 672",
+        "actual_category": "F",
+        "predicted_category": "F",
+        "top_3_sensors": [
+          "MQ4",
+          "MQ138",
+          "MQ3"
+        ],
+        "negative_sensors": [
+          "MQ7"
+        ],
+        "additivity_absolute_error": 9.992007221626409e-16,
+        "sensor_values_and_shap_matched": 10
+      }
+    ]
+  },
+  "input_policy": "Only input_with_shap_v2.json records and fixed reference context go to LLM. Actual class, correctness, reference ranks, top three, negative sensor list, reconstructed probability and explicit direction labels are excluded. Signed SHAP values are provided; direction and ranking must be derived. Sensors sorted alphabetically. Ground truth only for evaluator. No chemical verification.",
+  "limitations": [
+    "Validation checks consistency of prior exports and arithmetic, not independent recomputation of RF/SHAP or validation of sensor measurements.",
+    "Current RF output is mean of per-reading probabilities and signed SHAP across 60 readings, not RF prediction of an averaged row. Regenerate if aggregation/model changes.",
+    "Five medoids are not independent repetitions or representative of all within-class variation.",
+    "Structured metrics assess fidelity to supplied model outputs rather than independent prediction or causal/chemical truth."
+  ]
+}

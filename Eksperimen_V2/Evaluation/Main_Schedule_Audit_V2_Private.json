@@ -1,0 +1,838 @@
+{
+  "status": "proposed_before_main_not_approved",
+  "date": "2026-12-17",
+  "data_status": "provisional_mean_before_rf_pending_session_and_classifier_confirmation",
+  "schedule_seed": 42,
+  "audit_seed": 20261217,
+  "audit_selection_rule": "Same randomly selected repeat per sample across all five models; first-attempt outputs only. No replacement for failure. Second reviewer planned for one sample per model, balanced across five samples.",
+  "repeat_by_sample": {
+    "PEONY": 1,
+    "GM 657": 3,
+    "GM 664": 2,
+    "GM+TR 650": 2,
+    "GM 672": 1
+  },
+  "input_hashes_sha256": {
+    "input": "dc8fef567201245c97a64f0216661178815b0faf916f120c18d475572e44c28d",
+    "truth": "edbb1ff39f90248da92170fe7ddc199cff94b87bad41d6657d0e077cc5c243c0",
+    "validation": "d20acb44b5144bd7174e3a0c01d4f22bd376d2f0b376867dd0cc393768259633",
+    "rag": "a783508d983c7c1e5ff243b3371954f6336ec9a3b35ab526d3bc35ad4ae6b20a",
+    "rag_manifest": "1def1852a3e1f26eff4fa1356746216c684db901c36382f2eb71b62e7ad60e26",
+    "prompt": "e84ed9a700bfd2c33de10bf47d3651d6d96b19be1d4957e530b25b769ad16f33",
+    "metrics": "693f86116a98ef944c8f911ffdc0fdcd0e4cfc2ed9b5d156551ea49193c95f83"
+  },
+  "rag_prompt_sha256": "4cb302c6a2570abd49a5a033cda8813ffbe3eb10bda98dc0bf24f5d43d69a723",
+  "prompt_hashes_sha256": {
+    "PEONY": "9d3f7bb8271d4b3550848cd7061c3bfc7311e500d23f569d6f77a5eb79aaf818",
+    "GM 657": "483c2542156a893b107437191fa178c117b9130b629fcac23e548bc4c76e7eb7",
+    "GM 664": "2d0b3792b4878497549569a1d34a81b25681348730024b86a9393e32dd6e2cd7",
+    "GM+TR 650": "934fd70bfab690b5ec9e217e68079dbe93496341c0d1cbc35ed176d572c2afbd",
+    "GM 672": "3b02552115980241f7d2606d1560744efc3ded07f4f857fdbca28530768b3b7d"
+  },
+  "pilot_benchmark_sha256": "1f865756572d5fcc915858373c634d3dcf794a76dde3f41cdcac0b937e05cf04",
+  "pilot_evaluator_sha256": "4a7d84fb73f4db8bebcc2c9982635c32da1a6c596abf28ba470a4cd198be8ac6",
+  "jobs": [
+    {
+      "job_id": "deepseek-v4.1-flash-free__PEONY__r2",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_657__r1",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 657",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_664__r1",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_664__r3",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 664",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_664__r2",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_672__r3",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GMplusTR_650__r3",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM+TR 650",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__PEONY__r1",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_672__r2",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GMplusTR_650__r1",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__PEONY__r1",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_657__r3",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_672__r1",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__PEONY__r1",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GMplusTR_650__r2",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_672__r3",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 672",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_657__r2",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_664__r2",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_657__r1",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 657",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_657__r2",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 657",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_657__r3",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GMplusTR_650__r2",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_664__r1",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__PEONY__r3",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "PEONY",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GMplusTR_650__r3",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_657__r2",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 657",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_664__r1",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 664",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_657__r3",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_664__r3",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 664",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_672__r2",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GMplusTR_650__r2",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__PEONY__r2",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "PEONY",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_657__r1",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_664__r2",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_657__r1",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GMplusTR_650__r1",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_657__r3",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_664__r1",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 664",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_672__r1",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__PEONY__r3",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "PEONY",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GMplusTR_650__r1",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM+TR 650",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__PEONY__r3",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_664__r1",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 664",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_672__r1",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_664__r3",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GMplusTR_650__r2",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__PEONY__r1",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GMplusTR_650__r1",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM+TR 650",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_664__r2",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GMplusTR_650__r2",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__PEONY__r2",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "PEONY",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GMplusTR_650__r3",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_657__r2",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_672__r3",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GMplusTR_650__r3",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__PEONY__r1",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_672__r1",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_672__r1",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__PEONY__r2",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "PEONY",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_664__r3",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__PEONY__r3",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_672__r3",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 672",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_664__r3",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 664",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_664__r2",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_672__r2",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 672",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_657__r2",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 657",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GMplusTR_650__r1",
+      "provider": "OpenCode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GMplusTR_650__r3",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM+TR 650",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_672__r2",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 672",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__PEONY__r3",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "PEONY",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "iceman-free__GM_672__r2",
+      "provider": "OpenCode",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 672",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__PEONY__r2",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_657__r3",
+      "provider": "OpenCode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_657__r1",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 657",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "big-pickle__GM_672__r3",
+      "provider": "OpenCode",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 672",
+      "repeat": 3,
+      "scenario": "with_shap"
+    }
+  ],
+  "audit_subset_private": [
+    {
+      "job_id": "big-pickle__GM_664__r2",
+      "audit_id": "V21-9dee10c16b19",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__PEONY__r1",
+      "audit_id": "V21-1f4835e9655d",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__PEONY__r1",
+      "audit_id": "V21-07b5cd2b94af",
+      "model": "opencode/iceman-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_657__r3",
+      "audit_id": "V21-6d924478082a",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_672__r1",
+      "audit_id": "V21-b0ac2da60580",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__PEONY__r1",
+      "audit_id": "V21-e5ce8078ab61",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GMplusTR_650__r2",
+      "audit_id": "V21-7c0db5072b41",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_664__r2",
+      "audit_id": "V21-844e3dd81b5f",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__GM_657__r3",
+      "audit_id": "V21-52c585cf828b",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GMplusTR_650__r2",
+      "audit_id": "V21-718ee0439bac",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_657__r3",
+      "audit_id": "V21-d54d37f7b648",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__GMplusTR_650__r2",
+      "audit_id": "V21-1806e1f16f1a",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__GM_664__r2",
+      "audit_id": "V21-75e4bf605b7b",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "big-pickle__GM_657__r3",
+      "audit_id": "V21-9b792614980b",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_672__r1",
+      "audit_id": "V21-4a7af9ad9f58",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__GM_672__r1",
+      "audit_id": "V21-d8a4fbbdf3b2",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "big-pickle__GMplusTR_650__r2",
+      "audit_id": "V21-b68c315f6c4a",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "big-pickle__PEONY__r1",
+      "audit_id": "V21-dd4092ae2c57",
+      "model": "opencode/big-pickle",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_664__r2",
+      "audit_id": "V21-eac8a1daf6c0",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GMplusTR_650__r2",
+      "audit_id": "V21-17e015e9450c",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__PEONY__r1",
+      "audit_id": "V21-a3deef673d86",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "big-pickle__GM_672__r1",
+      "audit_id": "V21-57e260679522",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_672__r1",
+      "audit_id": "V21-21aac703481d",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_664__r2",
+      "audit_id": "V21-d4b11803bb94",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_657__r3",
+      "audit_id": "V21-a3c6d1129cb4",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿job_id,provider,model,sample_id,repeat,scenario,run_folder,attempt,status,latency_seconds,max_tokens,finish_reason,routed_provider,started_utc
+deepseek-v4.1-flash-free__PEONY__r1,OpenCode,opencode/deepseek-v4.1-flash-free,PEONY,1,with_shap,pilot_aggregated,1,success,10.304207199980738,provider defaults,,,2026-12-17T07:13:45.963994+00:00
+iceman-free__PEONY__r1,OpenCode,opencode/iceman-free,PEONY,1,with_shap,pilot_aggregated,1,success,63.72491530000116,provider defaults,,,2026-12-17T07:14:00.278001+00:00
+mimo-v2.6-flash-free__PEONY__r1,OpenCode,opencode/mimo-v2.6-flash-free,PEONY,1,with_shap,pilot_aggregated,1,success,68.52495859999908,provider defaults,,,2026-12-17T07:15:08.018637+00:00
+nemotron-3-ultra-550b-a55b_free__PEONY__r1,OpenRouter,nvidia/nemotron-3-ultra-550b-a55b:free,PEONY,1,with_shap,pilot_aggregated,1,success,93.11433380001108,8192,stop,Nvidia,2026-12-17T07:16:22.731993+00:00
+big-pickle__PEONY__r1,OpenCode,opencode/big-pickle,PEONY,1,with_shap,pilot_aggregated,1,success,48.23525200001313,provider defaults,,,2026-12-17T07:17:59.860493+00:00

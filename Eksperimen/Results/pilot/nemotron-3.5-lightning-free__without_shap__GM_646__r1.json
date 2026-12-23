@@ -1,0 +1,121 @@
+{
+  "model": "opencode/nemotron-3.5-lightning-free",
+  "started_utc": "2026-12-07T06:04:49.511269+00:00",
+  "latency_seconds": 46.335917899996275,
+  "returncode": 0,
+  "status": "ok",
+  "raw_response": "{\n  \"sample_id\": \"GM 646\",\n  \"predicted_category\": \"E\",\n  \"aggregated_probability\": 0.8119166666666665,\n  \"sensors\": [\n    {\n      \"sensor\": \"MQ135\",\n      \"mean_sensor_value\": 172.1,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ138\",\n      \"mean_sensor_value\": 226.9,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ2\",\n      \"mean_sensor_value\": 383.71666666666664,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ3\",\n      \"mean_sensor_value\": 312.4166666666667,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ4\",\n      \"mean_sensor_value\": 104.9,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ5\",\n      \"mean_sensor_value\": 187.4,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ6\",\n      \"mean_sensor_value\": 354.71666666666664,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ7\",\n      \"mean_sensor_value\": 133.18333333333334,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"TGS2602\",\n      \"mean_sensor_value\": 115.1,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"TGS2620\",\n      \"mean_sensor_value\": 415.75,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    }\n  ],\n  \"top_3_sensors\": null,\n  \"negative_sensors\": null,\n  \"aroma_verification_status\": \"not_verified\",\n  \"explanation\": \"Prediksi model menunjukkan kelas E dengan probabilitas aggregated 0.8119. Kontribusi sensor terdetail tidak dapat ditentukan karena nilai SHAP tidak tersedia dalam data. Kemungkinan besar kelas E memiliki probabilitas mayor karena pola kombinasi nilai sensor yang belum teranalisis mendalam. Pembatasan informasi: nilai SHAP tidak menunjukkan hubungan sebab-akibat, mean_sensor_value bukan konentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa pada sampel. Verifikasi aroma status saat ini: not_verified, membutuhkan pengukuran independen untuk konfirmasi hasil.\",\n  \"source_ids\": []\n}",
+  "parsed_response": {
+    "sample_id": "GM 646",
+    "predicted_category": "E",
+    "aggregated_probability": 0.8119166666666665,
+    "sensors": [
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 172.1,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 226.9,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 383.71666666666664,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 312.4166666666667,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 104.9,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 187.4,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 354.71666666666664,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 133.18333333333334,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 115.1,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 415.75,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      }
+    ],
+    "top_3_sensors": null,
+    "negative_sensors": null,
+    "aroma_verification_status": "not_verified",
+    "explanation": "Prediksi model menunjukkan kelas E dengan probabilitas aggregated 0.8119. Kontribusi sensor terdetail tidak dapat ditentukan karena nilai SHAP tidak tersedia dalam data. Kemungkinan besar kelas E memiliki probabilitas mayor karena pola kombinasi nilai sensor yang belum teranalisis mendalam. Pembatasan informasi: nilai SHAP tidak menunjukkan hubungan sebab-akibat, mean_sensor_value bukan konentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa pada sampel. Verifikasi aroma status saat ini: not_verified, membutuhkan pengukuran independen untuk konfirmasi hasil.",
+    "source_ids": []
+  },
+  "step_finishes": [
+    {
+      "id": "prt_24f1b8d7d001OYVeySo1MMROQt",
+      "reason": "stop",
+      "messageID": "msg_24f1ae275001R4smPOryBLsvKW",
+      "sessionID": "ses_db0e5205dffeLr5M1EM63sh7jn",
+      "type": "step-finish",
+      "tokens": {
+        "total": 18456,
+        "input": 12627,
+        "output": 795,
+        "reasoning": 5034,
+        "cache": {
+          "write": 0,
+          "read": 0
+        }
+      },
+      "cost": 0
+    }
+  ],
+  "session_ids": [
+    "ses_db0e5205dffeLr5M1EM63sh7jn"
+  ],
+  "stdout": "{\"type\":\"step_start\",\"timestamp\":1796623493468,\"sessionID\":\"ses_db0e5205dffeLr5M1EM63sh7jn\",\"part\":{\"id\":\"prt_24f1ae956001vTHxVYAlHQ3x5x\",\"messageID\":\"msg_24f1ae275001R4smPOryBLsvKW\",\"sessionID\":\"ses_db0e5205dffeLr5M1EM63sh7jn\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1796623535503,\"sessionID\":\"ses_db0e5205dffeLr5M1EM63sh7jn\",\"part\":{\"id\":\"prt_24f1b7cbe001ydX5EQGk6TDeuL\",\"messageID\":\"msg_24f1ae275001R4smPOryBLsvKW\",\"sessionID\":\"ses_db0e5205dffeLr5M1EM63sh7jn\",\"type\":\"text\",\"text\":\"{\\n  \\\"sample_id\\\": \\\"GM 646\\\",\\n  \\\"predicted_category\\\": \\\"E\\\",\\n  \\\"aggregated_probability\\\": 0.8119166666666665,\\n  \\\"sensors\\\": [\\n    {\\n      \\\"sensor\\\": \\\"MQ135\\\",\\n      \\\"mean_sensor_value\\\": 172.1,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ138\\\",\\n      \\\"mean_sensor_value\\\": 226.9,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ2\\\",\\n      \\\"mean_sensor_value\\\": 383.71666666666664,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ3\\\",\\n      \\\"mean_sensor_value\\\": 312.4166666666667,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ4\\\",\\n      \\\"mean_sensor_value\\\": 104.9,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ5\\\",\\n      \\\"mean_sensor_value\\\": 187.4,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ6\\\",\\n      \\\"mean_sensor_value\\\": 354.71666666666664,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ7\\\",\\n      \\\"mean_sensor_value\\\": 133.18333333333334,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2602\\\",\\n      \\\"mean_sensor_value\\\": 115.1,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2620\\\",\\n      \\\"mean_sensor_value\\\": 415.75,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    }\\n  ],\\n  \\\"top_3_sensors\\\": null,\\n  \\\"negative_sensors\\\": null,\\n  \\\"aroma_verification_status\\\": \\\"not_verified\\\",\\n  \\\"explanation\\\": \\\"Prediksi model menunjukkan kelas E dengan probabilitas aggregated 0.8119. Kontribusi sensor terdetail tidak dapat ditentukan karena nilai SHAP tidak tersedia dalam data. Kemungkinan besar kelas E memiliki probabilitas mayor karena pola kombinasi nilai sensor yang belum teranalisis mendalam. Pembatasan informasi: nilai SHAP tidak menunjukkan hubungan sebab-akibat, mean_sensor_value bukan konentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa pada sampel. Verifikasi aroma status saat ini: not_verified, membutuhkan pengukuran independen untuk konfirmasi hasil.\\\",\\n  \\\"source_ids\\\": []\\n}\",\"time\":{\"start\":1796623531198,\"end\":1796623535477}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1796623535503,\"sessionID\":\"ses_db0e5205dffeLr5M1EM63sh7jn\",\"part\":{\"id\":\"prt_24f1b8d7d001OYVeySo1MMROQt\",\"reason\":\"stop\",\"messageID\":\"msg_24f1ae275001R4smPOryBLsvKW\",\"sessionID\":\"ses_db0e5205dffeLr5M1EM63sh7jn\",\"type\":\"step-finish\",\"tokens\":{\"total\":18456,\"input\":12627,\"output\":795,\"reasoning\":5034,\"cache\":{\"write\":0,\"read\":0}},\"cost\":0}}\r\n",
+  "stderr": "timestamp=2026-12-07T06:04:50.637Z level=INFO run=cee824fd message=\"creating instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-epmkd5qw\"\ntimestamp=2026-12-07T06:04:50.639Z level=INFO run=cee824fd message=fromDirectory directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-epmkd5qw\"\ntimestamp=2026-12-07T06:04:50.666Z level=INFO run=cee824fd message=bootstrapping directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-epmkd5qw\"\ntimestamp=2026-12-07T06:04:50.688Z level=INFO run=cee824fd message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\config.json\"\ntimestamp=2026-12-07T06:04:50.693Z level=INFO run=cee824fd message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.json\"\ntimestamp=2026-12-07T06:04:50.704Z level=INFO run=cee824fd message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.jsonc\"\ntimestamp=2026-12-07T06:04:50.811Z level=INFO run=cee824fd message=\"all LSPs are disabled\"\ntimestamp=2026-12-07T06:04:50.812Z level=INFO run=cee824fd message=\"all formatters are disabled\"\ntimestamp=2026-12-07T06:04:50.812Z level=INFO run=cee824fd message=init\ntimestamp=2026-12-07T06:04:50.978Z level=INFO run=cee824fd message=created id=ses_db0e5205dffeLr5M1EM63sh7jn slug=clever-panda version=1.19.0 projectID=global directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-epmkd5qw\" path=Users/ASUS/AppData/Local/Temp/tnose-run-epmkd5qw workspaceID=undefined parentID=undefined title=\"T-Nose Benchmark\" agent=undefined model=undefined metadata=undefined permission=\"[{\\\"permission\\\":\\\"question\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_enter\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_exit\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"}]\" cost=0 tokens.input=0 tokens.output=0 tokens.reasoning=0 tokens.cache.read=0 tokens.cache.write=0 time.created=1796623490978 time.updated=1796623490978\ntimestamp=2026-12-07T06:04:50.997Z level=INFO run=cee824fd message=\"event connected\"\ntimestamp=2026-12-07T06:04:51.698Z level=INFO run=cee824fd message=loop session.id=ses_db0e5205dffeLr5M1EM63sh7jn step=0\ntimestamp=2026-12-07T06:04:51.727Z level=INFO run=cee824fd message=\"shell tool using shell\" shell=\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.EXE\"\ntimestamp=2026-12-07T06:04:51.735Z level=INFO run=cee824fd message=init count=1\ntimestamp=2026-12-07T06:04:51.948Z level=INFO run=cee824fd message=\"watcher backend\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-epmkd5qw\" platform=win32 backend=windows\ntimestamp=2026-12-07T06:04:51.966Z level=INFO run=cee824fd message=\"project copy refresh started\" projectID=global\ntimestamp=2026-12-07T06:04:51.969Z level=INFO run=cee824fd message=\"project copy refresh done\" projectID=global updated=[] removed=[]\ntimestamp=2026-12-07T06:04:52.220Z level=INFO run=cee824fd message=\"booting location services\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-epmkd5qw\" workspaceID=undefined\ntimestamp=2026-12-07T06:04:52.424Z level=INFO run=cee824fd message=process session.id=ses_db0e5205dffeLr5M1EM63sh7jn messageID=msg_24f1ae275001R4smPOryBLsvKW\ntimestamp=2026-12-07T06:04:52.426Z level=INFO run=cee824fd message=stream providerID=opencode modelID=nemotron-3.5-lightning-free session.id=ses_db0e5205dffeLr5M1EM63sh7jn small=false agent=build mode=primary\ntimestamp=2026-12-07T06:04:52.434Z level=INFO run=cee824fd message=\"llm runtime selected\" llm.runtime=ai-sdk llm.provider=opencode llm.model=nemotron-3.5-lightning-free\ntimestamp=2026-12-07T06:05:35.496Z level=INFO run=cee824fd message=loop session.id=ses_db0e5205dffeLr5M1EM63sh7jn step=1\ntimestamp=2026-12-07T06:05:35.498Z level=INFO run=cee824fd message=\"exiting loop\" session.id=ses_db0e5205dffeLr5M1EM63sh7jn\ntimestamp=2026-12-07T06:05:35.504Z level=INFO run=cee824fd message=\"disposing instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-epmkd5qw\"\n",
+  "forbidden_events": [],
+  "prompt_sha256": "43f69cb4c4b62e8faa4d62e378295773d64b12d4ea2ee238b24aa429bb8353b9",
+  "sample_id": "GM 646",
+  "scenario": "without_shap",
+  "repeat": 1,
+  "phase": "pilot"
+}

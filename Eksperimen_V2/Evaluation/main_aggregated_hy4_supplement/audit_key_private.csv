@@ -1,0 +1,26 @@
+﻿job_id,audit_id,model,sample_id,repeat,second_reviewer_planned
+big-pickle__GM_664__r2,V21-9dee10c16b19,opencode/big-pickle,GM 664,2,False
+hy4-flash-free__PEONY__r1,V21H-ee57dfe742d3,opencode/hy4-flash-free,PEONY,1,False
+iceman-free__PEONY__r1,V21-07b5cd2b94af,opencode/iceman-free,PEONY,1,False
+hy4-flash-free__GM_657__r3,V21H-7bd715a08536,opencode/hy4-flash-free,GM 657,3,False
+deepseek-v4.1-flash-free__GM_672__r1,V21-b0ac2da60580,opencode/deepseek-v4.1-flash-free,GM 672,1,False
+mimo-v2.6-flash-free__PEONY__r1,V21-e5ce8078ab61,opencode/mimo-v2.6-flash-free,PEONY,1,True
+deepseek-v4.1-flash-free__GMplusTR_650__r2,V21-7c0db5072b41,opencode/deepseek-v4.1-flash-free,GM+TR 650,2,True
+deepseek-v4.1-flash-free__GM_664__r2,V21-844e3dd81b5f,opencode/deepseek-v4.1-flash-free,GM 664,2,False
+iceman-free__GM_657__r3,V21-52c585cf828b,opencode/iceman-free,GM 657,3,False
+mimo-v2.6-flash-free__GMplusTR_650__r2,V21-718ee0439bac,opencode/mimo-v2.6-flash-free,GM+TR 650,2,False
+deepseek-v4.1-flash-free__GM_657__r3,V21-d54d37f7b648,opencode/deepseek-v4.1-flash-free,GM 657,3,False
+iceman-free__GMplusTR_650__r2,V21-1806e1f16f1a,opencode/iceman-free,GM+TR 650,2,False
+iceman-free__GM_664__r2,V21-75e4bf605b7b,opencode/iceman-free,GM 664,2,False
+big-pickle__GM_657__r3,V21-9b792614980b,opencode/big-pickle,GM 657,3,True
+mimo-v2.6-flash-free__GM_672__r1,V21-4a7af9ad9f58,opencode/mimo-v2.6-flash-free,GM 672,1,False
+iceman-free__GM_672__r1,V21-d8a4fbbdf3b2,opencode/iceman-free,GM 672,1,True
+big-pickle__GMplusTR_650__r2,V21-b68c315f6c4a,opencode/big-pickle,GM+TR 650,2,False
+big-pickle__PEONY__r1,V21-dd4092ae2c57,opencode/big-pickle,PEONY,1,False
+mimo-v2.6-flash-free__GM_664__r2,V21-eac8a1daf6c0,opencode/mimo-v2.6-flash-free,GM 664,2,False
+hy4-flash-free__GMplusTR_650__r2,V21H-3147795a9f38,opencode/hy4-flash-free,GM+TR 650,2,False
+deepseek-v4.1-flash-free__PEONY__r1,V21-a3deef673d86,opencode/deepseek-v4.1-flash-free,PEONY,1,False
+big-pickle__GM_672__r1,V21-57e260679522,opencode/big-pickle,GM 672,1,False
+hy4-flash-free__GM_672__r1,V21H-a7a2df99e91b,opencode/hy4-flash-free,GM 672,1,False
+hy4-flash-free__GM_664__r2,V21H-335e7e957411,opencode/hy4-flash-free,GM 664,2,True
+mimo-v2.6-flash-free__GM_657__r3,V21-a3c6d1129cb4,opencode/mimo-v2.6-flash-free,GM 657,3,False

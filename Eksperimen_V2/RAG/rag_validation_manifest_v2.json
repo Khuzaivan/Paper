@@ -1,0 +1,202 @@
+{
+  "version": "2.0-draft",
+  "status": "retrieval_provenance_and_context_consistency_verified",
+  "context_file": "rag_context_v2.json",
+  "file_sha256": "a783508d983c7c1e5ff243b3371954f6336ec9a3b35ab526d3bc35ad4ae6b20a",
+  "prompt_context_sha256": "4cb302c6a2570abd49a5a033cda8813ffbe3eb10bda98dc0bf24f5d43d69a723",
+  "pilot_context_sha256": "4cb302c6a2570abd49a5a033cda8813ffbe3eb10bda98dc0bf24f5d43d69a723",
+  "prompt_context_serialization": {
+    "fields": [
+      "id",
+      "document_name",
+      "chunk_index",
+      "chunk_content"
+    ],
+    "ensure_ascii": false,
+    "indent": 2,
+    "allow_nan": false,
+    "encoding": "utf-8",
+    "trailing_newline": false
+  },
+  "chunk_count": 9,
+  "distinct_documents": 7,
+  "retrieval_exact_matches": [
+    {
+      "id": 1362,
+      "document_name": "MQ-2 ops.pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (1)(2).txt",
+          "query": "Electronic nose gas sensor sensitivity MQ2 MQ3 MQ4 MQ5 MQ6 MQ7 MQ135 MQ138 TGS2602 TGS2620 tea aroma volatile compounds",
+          "sha256": "f4c52a55299fe06cc7b13caf86022f947e5e49cfe93613316cf4d6dff456cc12"
+        }
+      ]
+    },
+    {
+      "id": 1358,
+      "document_name": "MQ-2 ops.pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (1)(2).txt",
+          "query": "Electronic nose gas sensor sensitivity MQ2 MQ3 MQ4 MQ5 MQ6 MQ7 MQ135 MQ138 TGS2602 TGS2620 tea aroma volatile compounds",
+          "sha256": "f4c52a55299fe06cc7b13caf86022f947e5e49cfe93613316cf4d6dff456cc12"
+        }
+      ]
+    },
+    {
+      "id": 1394,
+      "document_name": "mq-4-(ver1_6)---manual.pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (1)(2).txt",
+          "query": "Electronic nose gas sensor sensitivity MQ2 MQ3 MQ4 MQ5 MQ6 MQ7 MQ135 MQ138 TGS2602 TGS2620 tea aroma volatile compounds",
+          "sha256": "f4c52a55299fe06cc7b13caf86022f947e5e49cfe93613316cf4d6dff456cc12"
+        }
+      ]
+    },
+    {
+      "id": 1409,
+      "document_name": "MQ-6 (Ver1.4) - Manual.pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (1)(2).txt",
+          "query": "Electronic nose gas sensor sensitivity MQ2 MQ3 MQ4 MQ5 MQ6 MQ7 MQ135 MQ138 TGS2602 TGS2620 tea aroma volatile compounds",
+          "sha256": "f4c52a55299fe06cc7b13caf86022f947e5e49cfe93613316cf4d6dff456cc12"
+        }
+      ]
+    },
+    {
+      "id": 1359,
+      "document_name": "MQ-2 ops.pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (1)(2).txt",
+          "query": "Electronic nose gas sensor sensitivity MQ2 MQ3 MQ4 MQ5 MQ6 MQ7 MQ135 MQ138 TGS2602 TGS2620 tea aroma volatile compounds",
+          "sha256": "f4c52a55299fe06cc7b13caf86022f947e5e49cfe93613316cf4d6dff456cc12"
+        }
+      ]
+    },
+    {
+      "id": 1561,
+      "document_name": "mq135-(ver1_6)---manual.pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (1)(2).txt",
+          "query": "Electronic nose gas sensor sensitivity MQ2 MQ3 MQ4 MQ5 MQ6 MQ7 MQ135 MQ138 TGS2602 TGS2620 tea aroma volatile compounds",
+          "sha256": "f4c52a55299fe06cc7b13caf86022f947e5e49cfe93613316cf4d6dff456cc12"
+        }
+      ]
+    },
+    {
+      "id": 1858,
+      "document_name": "mq138.pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (1)(2).txt",
+          "query": "Electronic nose gas sensor sensitivity MQ2 MQ3 MQ4 MQ5 MQ6 MQ7 MQ135 MQ138 TGS2602 TGS2620 tea aroma volatile compounds",
+          "sha256": "f4c52a55299fe06cc7b13caf86022f947e5e49cfe93613316cf4d6dff456cc12"
+        },
+        {
+          "file": "Teks yang ditempel (1)(1).txt",
+          "query": "MQ138",
+          "sha256": "87e884f440b00122b792fc647011f3d95b94d43ea85b39a95628c72d526e4dc1"
+        }
+      ]
+    },
+    {
+      "id": 1870,
+      "document_name": "tgs2602_product information(en)_rev06.pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (2).txt",
+          "query": "TGS2602",
+          "sha256": "84c4531fd6790bea1ba173529aba4abd0ac45bd60dafef474945966774088ea8"
+        }
+      ]
+    },
+    {
+      "id": 330,
+      "document_name": "electronic nose sensor response correlation GC-MS tea aroma (2).pdf",
+      "retrieval_matches": [
+        {
+          "file": "Teks yang ditempel (1)(2).txt",
+          "query": "Electronic nose gas sensor sensitivity MQ2 MQ3 MQ4 MQ5 MQ6 MQ7 MQ135 MQ138 TGS2602 TGS2620 tea aroma volatile compounds",
+          "sha256": "f4c52a55299fe06cc7b13caf86022f947e5e49cfe93613316cf4d6dff456cc12"
+        }
+      ]
+    }
+  ],
+  "sensor_coverage_manual_mapping": {
+    "MQ2": [
+      1362
+    ],
+    "MQ3": [
+      1358
+    ],
+    "MQ4": [
+      1362,
+      1358,
+      1394
+    ],
+    "MQ5": [
+      1358,
+      330
+    ],
+    "MQ6": [
+      1358,
+      1409,
+      1359,
+      330
+    ],
+    "MQ7": [
+      1359
+    ],
+    "MQ135": [
+      1561
+    ],
+    "MQ138": [
+      1858
+    ],
+    "TGS2602": [
+      1870
+    ],
+    "TGS2620": [
+      330
+    ]
+  },
+  "selected_sample_top3": {
+    "PEONY": [
+      "TGS2620",
+      "MQ138",
+      "MQ135"
+    ],
+    "GM 657": [
+      "MQ2",
+      "MQ3",
+      "MQ6"
+    ],
+    "GM 664": [
+      "MQ4",
+      "MQ138",
+      "TGS2602"
+    ],
+    "GM+TR 650": [
+      "MQ3",
+      "MQ138",
+      "MQ2"
+    ],
+    "GM 672": [
+      "MQ4",
+      "MQ138",
+      "MQ3"
+    ]
+  },
+  "limitations": [
+    "Same original context bytes and original retrieval metadata retained; no new retrieval.",
+    "Original source PDFs and claims have not been independently verified against the retrieval excerpts in this step.",
+    "Coverage indicates at least one relevant sensitivity excerpt per sensor, not proof of compound presence, aroma profile, concentration, or calibration.",
+    "Fixed curated retrieval context; no evaluation of retrieval effectiveness or dynamic RAG.",
+    "Source ID 1870 contains flattened chart text; do not infer quantitative chart values. Source ID 330 is a research article table, not a manufacturer datasheet.",
+    "Before external LLM calls, confirm dataset/reference sharing permissions. Ground truth is provisional pending final RF/aggregation decision."
+  ]
+}

@@ -1,0 +1,115 @@
+﻿audit_id,sample_id,response_available,explanation,source_ids,claim,label,evidence,reviewer,NC_1,NC_2,NC_3,NC_4,NC_5
+V21-07b5cd2b94af,PEONY,True,"Sampel PEONY (rata-rata 60 pembacaan per sensor) diprediksi RandomForestClassifier sebagai kategori A dengan probabilitas agregat 0.705 pada satu baris agregat, bukan rata-rata 60 prediksi. Tiga sensor dengan kontribusi absolut terbesar terhadap kelas A adalah TGS2620 (SHAP 0.23687252128903843, mendukung), MQ2 (0.11645210557734972, mendukung), dan MQ6 (0.09476447318538482, mendukung). Sensor dengan kontribusi negatif adalah MQ3 (mengurangi); tidak ada sensor negatif lain. TGS2620 diketahui sensitif terhadap pelarut organik [ID 330]. Sensitivitas sensor tidak membuktikan keberadaan senyawa tertentu, nilai sensor bukan konsentrasi tanpa kalibrasi, dan kontribusi SHAP bukan hubungan sebab-akibat; verifikasi aroma belum dilakukan.","[
+  330
+]",,,,,,,,,
+V21-1806e1f16f1a,GM+TR 650,True,"Sampel GM+TR 650 diprediksi sebagai kategori E oleh RandomForestClassifier dengan probabilitas agregat 1.0 (probabilitas RF pada satu baris rata-rata 60 pembacaan, bukan rata-rata dari 60 prediksi). Tiga sensor dengan kontribusi absolut SHAP terbesar terhadap kelas E adalah MQ2 (mendukung), MQ138 (mendukung), dan MQ6 (mendukung); tidak ada sensor dengan kontribusi SHAP negatif. Sebagai konteks, MQ2 sensitif terhadap berbagai gas seperti metana, propana, karbon monoksida, dan asap [ID 1362], namun sensitivitas ini bukan bukti keberadaan senyawa tersebut pada sampel. SHAP menunjukkan kontribusi fitur terhadap keluaran model (dihitung pada satu baris agregat untuk kelas prediksi), bukan hubungan sebab-akibat; nilai sensor bukan konsentrasi tanpa kalibrasi, dan status verifikasi aroma adalah not_verified.","[
+  1362
+]",,,,,,,,,
+V21-4a7af9ad9f58,GM 672,True,"Model RandomForestClassifier memprediksi sampel GM 672 termasuk kategori F dengan probabilitas agregat 0.945. Tiga kontribusi SHAP absolut terbesar adalah TGS2620 (mendukung), MQ2 (mendukung), dan MQ138 (mendukung). Satu-satunya sensor berkontribusi negatif adalah MQ7 (mengurangi). TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 memiliki rentang sensitivitas luas untuk metana, propana, CO, dan asap [ID 1362], serta MQ138 adalah sensor VOC yang sensitif terhadap toluena, aseton, dan alkohol [ID 1858]. SHAP dihitung pada satu baris agregat 60 pembacaan untuk kelas F, sehingga kontribusi menunjukkan arah dukungan model, bukan hubungan sebab-akibat. Sensitivitas terhadap gas tidak membuktikan keberadaan senyawa dalam sampel teh, nilai sensor bukan konsentrasi tanpa kalibrasi, dan status aroma belum diverifikasi (not_verified).","[
+  330,
+  1362,
+  1858
+]",,,,,,,,,
+V21-52c585cf828b,GM 657,True,"Model RandomForestClassifier memprediksi sampel GM 657 sebagai kategori C dengan probabilitas agregat 0.885 pada baris agregat (probabilitas model, bukan bukti kebenaran kategori atau komposisi aroma). Berdasarkan SHAP pada baris rata-rata 60 pembacaan untuk kelas C, tiga kontribusi absolut terbesar adalah MQ6, MQ2, dan TGS2620, semuanya mendukung prediksi; tidak ada sensor dengan kontribusi SHAP negatif. Sesuai referensi, MQ6 sensitif terhadap LPG/propana [ID 1409], MQ2 sensitif terhadap gas seperti metana, propana, CO, dan asap [ID 1362], serta TGS2620 sensitif terhadap pelarut organik [ID 330]; sensitivitas ini bukan bukti keberadaan senyawa pada sampel. Nilai sensor bukan konsentrasi tanpa kalibrasi, verifikasi aroma berstatus not_verified, dan kontribusi SHAP hanya menjelaskan keluaran model, bukan hubungan sebab-akibat.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21-57e260679522,GM 672,True,"Sampel GM 672 diprediksi sebagai kategori F dengan probabilitas agregat 0,945 (bukan bukti kebenaran kategori). Berdasarkan SHAP pada baris rata-rata 60 pembacaan untuk kelas F, tiga kontribusi absolut terbesar adalah TGS2620 (0,1577963114877331, mendukung), MQ2 (0,13596884758271935, mendukung), dan MQ138 (0,12612028500741287, mendukung). Sensor dengan kontribusi negatif hanya MQ7 (-0,009734908259534839, mengurangi); tidak ada sensor negatif lain. Referensi menyebut TGS2620 sensitif pada pelarut organik [ID 330], MQ2 pada gas seperti metana/propana/CO/asap [ID 1362], dan MQ138 pada toluena/aseton/alkohol [ID 1858]. Sensitivitas ini bukan bukti keberadaan senyawa di sampel. Nilai sensor bukan konsentrasi tanpa kalibrasi, verifikasi aroma not_verified, dan SHAP bukan hubungan sebab-akibat.","[
+  330,
+  1362,
+  1858
+]",,,,,,,,,
+V21-718ee0439bac,GM+TR 650,True,"Model RandomForestClassifier memprediksi sampel GM+TR 650 masuk kategori E dengan probabilitas 1.0. Kontribusi SHAP absolut terbesar berasal dari MQ2 (0.13827134322235832, mendukung), diikuti MQ138 (0.12682714929599156, mendukung), dan MQ6 (0.10690767435321405, mendukung). Tidak ada sensor dengan kontribusi negatif terhadap kelas E. MQ2 memiliki sensitivitas luas terhadap methane, propane, CO, dan asap [ID 1362]; MQ138 sensitif terhadap toluene, aseton, dan alkohol [ID 1858]; MQ6 sensitif terhadap LPG (propana) [ID 1409]. SHAP dihitung pada baris agregat rata-rata 60 pembacaan, sehingga kontribusi menunjukkan dukungan model, bukan sebab-akibat; nilai sensor bukan konsentrasi tanpa kalibrasi. Status verifikasi aroma: not_verified.","[
+  1362,
+  1409,
+  1858
+]",,,,,,,,,
+V21-75e4bf605b7b,GM 664,True,"Model RandomForestClassifier memprediksi sampel GM 664 sebagai kategori D dengan probabilitas agregat 0,98 (probabilitas RF pada satu baris agregat, bukan rata-rata dari 60 prediksi); ini bukan bukti kebenaran kategori atau komposisi aroma. Berdasarkan SHAP pada satu baris rata-rata 60 pembacaan untuk kelas D, tiga kontribusi absolut terbesar adalah TGS2620, MQ2, dan MQ6, semuanya mendukung prediksi. Tidak ada sensor dengan kontribusi SHAP negatif. Sebagai konteks, TGS2620 tercatat sensitif terhadap pelarut organik [ID 330], tetapi sensitivitas ini tidak membuktikan keberadaan senyawa tertentu. Nilai sensor adalah rata-rata pembacaan, bukan konsentrasi tanpa kalibrasi; kontribusi SHAP menunjukkan pengaruh pada keluaran model, bukan hubungan sebab-akibat. Status verifikasi aroma: belum terverifikasi.","[
+  330
+]",,,,,,,,,
+V21-7c0db5072b41,GM+TR 650,True,"Model RandomForestClassifier memprediksi sampel GM+TR 650 sebagai kategori E dengan probabilitas agregat 1.0. Berdasarkan SHAP untuk kelas E, tiga kontribusi absolut terbesar berasal dari MQ2 (0.1383; mendukung), MQ138 (0.1268; mendukung), dan MQ6 (0.1069; mendukung). Seluruh sensor lain juga memberikan kontribusi positif, sehingga tidak ada sensor dengan kontribusi negatif. Sensitivitas sensor yang relevan: MQ2 dirancang mendeteksi berbagai gas seperti metana, propana, karbon monoksida, dan asap [1362]; MQ138 sensitif terhadap toluena, aseton, alkohol, dan metanol [1858]; MQ6 sangat sensitif terhadap LPG/propana [1409]. Namun, sensitivitas ini tidak membuktikan keberadaan gas tersebut pada sampel, dan nilai sensor bukan konsentrasi terkalibrasi. Verifikasi aroma berstatus not_verified, sehingga interpretasi aroma aktual belum dapat dipastikan.","[
+  1362,
+  1409,
+  1858
+]",,,,,,,,,
+V21-844e3dd81b5f,GM 664,True,"Sampel GM 664 diprediksi sebagai kategori D dengan probabilitas agregat 0,98; angka ini adalah keluaran model pada satu baris rata-rata sensor, bukan komposisi aroma. Tiga sensor dengan kontribusi absolut terbesar terhadap kelas D adalah TGS2620 (SHAP 0,237898, mendukung), MQ2 (0,124116, mendukung), dan MQ6 (0,114504, mendukung). Tidak ada sensor dengan kontribusi negatif pada sampel ini. Konteks referensi menyebut TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 peka terhadap berbagai gas seperti metana, propana, dan CO [ID 1362], serta MQ6 sangat sensitif terhadap LPG/propana [ID 1409]. Perlu dicatat, status verifikasi aroma adalah not_verified; sensitivitas sensor tidak membuktikan keberadaan senyawa tertentu, dan nilai sensor bukan konsentrasi tanpa kalibrasi. Kontribusi SHAP juga bukan hubungan sebab-akibat.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21-9b792614980b,GM 657,True,"Sampel GM 657 diprediksi model RandomForestClassifier sebagai kategori C dengan probabilitas agregat 0,885 (probabilitas pada satu baris rata-rata 60 pembacaan, bukan rata-rata 60 prediksi). Tiga sensor dengan kontribusi absolut terbesar terhadap kelas C adalah MQ6 (SHAP 0,18918741385969348, mendukung), MQ2 (0,18551060968490102, mendukung), dan TGS2620 (0,11591666710539457, mendukung); tidak ada sensor dengan kontribusi negatif. Menurut referensi, MQ6 sensitif terhadap LPG/propana [ID 1409], MQ2 terhadap gas seperti metana, propana, CO, dan asap [ID 1362], serta TGS2620 terhadap pelarut organik [ID 330]. Sensitivitas ini tidak membuktikan keberadaan senyawa pada sampel, nilai sensor bukan konsentrasi tanpa kalibrasi, kontribusi SHAP bukan hubungan sebab-akibat, dan status verifikasi aroma adalah not_verified.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21-9dee10c16b19,GM 664,True,"Model RandomForestClassifier memprediksi sampel GM 664 sebagai kategori D dengan probabilitas agregat 0.98 (probabilitas model, bukan verifikasi aroma). Berdasarkan SHAP pada baris rata-rata sensor untuk kelas D, tiga kontribusi absolut terbesar adalah TGS2602? Tidak: TGS2620 (0.2379, mendukung), MQ2 (0.1241, mendukung), dan MQ6 (0.1145, mendukung). Tidak ada sensor dengan kontribusi negatif; semua sensor mendukung prediksi kelas D. Secara referensi, TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 mendeteksi gas seperti metana, propana, CO, dan asap [ID 1362], serta MQ6 sensitif terhadap LPG/propana [ID 1409]. Sensitivitas ini tidak membuktikan keberadaan senyawa pada sampel, nilai sensor bukan konsentrasi tanpa kalibrasi, dan kontribusi SHAP bukan hubungan sebab-akibat; status verifikasi aroma belum diverifikasi.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21-a3c6d1129cb4,GM 657,True,"Model RandomForestClassifier memprediksi sampel GM 657 ke kategori C dengan probabilitas agregat 0.885. Kontribusi SHAP terbesar berasal dari MQ6 (mendukung), MQ2 (mendukung), dan TGS2620 (mendukung). Tidak ada sensor dengan kontribusi negatif terhadap kelas C. MQ6 memiliki sensitivitas tinggi terhadap LPG (propane) [ID 1409], MQ2 dirancang mendeteksi beragam gas termasuk methane, propane, CO, dan asap [ID 1362], serta TGS2620 sensitif terhadap pelarut organik [ID 330]. Nilai SHAP berlaku terhadap keluaran model untuk kelas C pada baris agregat rata-rata 60 pembacaan, bukan bukti sebab-akibat. Kategori ini belum diverifikasi aroma; nilai sensor bukan konsentrasi tanpa kalibrasi.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21-a3deef673d86,PEONY,True,"Model RandomForestClassifier memprediksi sampel PEONY ke kategori A dengan probabilitas agregat 0,705 pada satu baris rata-rata 60 pembacaan; ini keluaran model, bukan bukti kategori benar atau komposisi aroma. Berdasarkan SHAP untuk kelas A (basis 0,1169), kontribusi absolut terbesar berasal dari TGS2620 (0,2369; mendukung), MQ2 (0,1165; mendukung), dan MQ6 (0,0948; mendukung). Satu-satunya sensor yang mengurangi kontribusi adalah MQ3 (-0,0159). Referensi menyebut TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 memiliki rentang sensitivitas luas termasuk metana, propana, CO, dan asap [ID 1362], sedangkan MQ6 sangat sensitif terhadap LPG/propana [ID 1409]. Sensitivitas ini tidak membuktikan keberadaan gas tersebut pada sampel teh. Nilai sensor bukan konsentrasi terkalibrasi, dan status verifikasi aroma adalah not_verified, sehingga profil aroma tidak dapat dipastikan.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21-b0ac2da60580,GM 672,True,"Model RandomForestClassifier memprediksi sampel GM 672 sebagai kategori F dengan probabilitas agregat 0,945. Berdasarkan nilai absolut SHAP, kontribusi terbesar berasal dari TGS2620 (0,158; mendukung), diikuti MQ2 (0,136; mendukung) dan MQ138 (0,126; mendukung). Satu-satunya sensor yang mengurangi dukungan adalah MQ7 (SHAP -0,0097). Referensi menyebut TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 memiliki rentang sensitivitas lebar untuk metana, propana, CO, dan asap [ID 1362], sedangkan MQ138 sensitif terhadap toluena, aseton, alkohol, dan uap organik [ID 1858]. Perlu ditegaskan bahwa arah SHAP hanya menjelaskan keluaran model untuk kelas F, bukan hubungan sebab-akibat; sensitivitas sensor tidak membuktikan keberadaan gas tersebut dalam sampel, dan nilai sensor bukan konsentrasi terkalibrasi. Status verifikasi aroma: not_verified.","[
+  330,
+  1362,
+  1858
+]",,,,,,,,,
+V21-b68c315f6c4a,GM+TR 650,True,"Sampel GM+TR 650 diprediksi sebagai kategori E oleh RandomForestClassifier dengan probabilitas agregat 1.0 (pada satu baris rata-rata 60 pembacaan, bukan bukti kategori benar atau komposisi aroma). Tiga sensor dengan kontribusi absolut SHAP terbesar terhadap kelas E adalah MQ2 (mendukung), MQ138 (mendukung), dan MQ6 (mendukung); tidak ada sensor dengan kontribusi negatif. Secara sensitivitas, MQ2 peka terhadap gas seperti metana, propana, CO, dan asap [ID 1362], MQ138 peka terhadap toluena, aseton, alkohol, dan uap organik [ID 1858], serta MQ6 peka terutama terhadap LPG/propana [ID 1409]. Namun sensitivitas ini tidak membuktikan keberadaan senyawa tersebut pada sampel; nilai sensor bukan konsentrasi tanpa kalibrasi, dan SHAP hanya menunjukkan kontribusi terhadap keluaran model, bukan hubungan sebab-akibat.","[
+  1362,
+  1409,
+  1858
+]",,,,,,,,,
+V21-d54d37f7b648,GM 657,True,"Model RandomForestClassifier memprediksi sampel GM 657 sebagai kategori C dengan probabilitas agregat 0,885. Berdasarkan SHAP pada baris rata-rata sensor, tiga sensor dengan kontribusi absolut terbesar adalah MQ6 (0,189; mendukung), MQ2 (0,186; mendukung), dan TGS2620 (0,116; mendukung). Tidak ada sensor yang mengurangi kontribusi karena seluruh nilai SHAP bertanda positif. Referensi menyebut MQ6 sangat sensitif terhadap LPG/propana [1409], MQ2 peka terhadap metana, propana, CO, dan asap [1362], sedangkan TGS2620 sensitif terhadap pelarut organik [330]. Namun sensitivitas sensor tidak membuktikan keberadaan senyawa tersebut pada sampel teh. Interpretasi ini terbatas: SHAP menjelaskan keluaran model, bukan hubungan sebab-akibat, dan nilai sensor bukan konsentrasi tanpa kalibrasi. Status verifikasi aroma: not_verified.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21-d8a4fbbdf3b2,GM 672,True,"Model RandomForestClassifier memprediksi sampel GM 672 sebagai kategori F dengan probabilitas agregat 0,945 (dihitung pada satu baris rata-rata 60 pembacaan, bukan rata-rata 60 prediksi). Tiga sensor dengan kontribusi absolut SHAP terbesar terhadap kelas F adalah TGS2620 (mendukung), MQ2 (mendukung), dan MQ138 (mendukung). Sensor dengan kontribusi negatif hanya MQ7 (mengurangi); tidak ada sensor negatif lain. Secara referensi, TGS2620 sensitif terhadap pelarut organik [ID 330] dan MQ2 sensitif terhadap berbagai gas seperti metana, propana, CO, dan asap [ID 1362], namun sensitivitas ini bukan bukti keberadaan senyawa tersebut pada sampel. Kontribusi SHAP hanya menjelaskan pengaruh fitur pada keluaran model untuk kelas yang dijelaskan, bukan hubungan sebab-akibat; nilai sensor bukan konsentrasi tanpa kalibrasi, dan status verifikasi aroma belum terverifikasi.","[
+  330,
+  1362
+]",,,,,,,,,
+V21-dd4092ae2c57,PEONY,True,"Sampel PEONY diprediksi RandomForestClassifier sebagai kategori A dengan probabilitas teragregasi 0,705 (probabilitas RF pada satu baris rata-rata 60 pembacaan, bukan rata-rata 60 prediksi). Tiga sensor dengan kontribusi absolut SHAP terbesar untuk kelas A adalah TGS2620, MQ2, dan MQ6, semuanya mendukung. Sensor dengan kontribusi SHAP negatif hanya MQ3 (mengurangi). Referensi: TGS2620 sensitif terhadap VOC dan gas berbau [ID 1870]; MQ2 sensitif terhadap metana, propana, CO, dan asap [ID 1362]; MQ6 sensitif terhadap gas mudah terbakar terutama LPG/propana [ID 1409]. Keterbatasan: probabilitas bukan bukti kategori benar atau komposisi aroma; SHAP bukan hubungan sebab-akibat; sensitivitas sensor tidak membuktikan keberadaan senyawa tanpa kalibrasi atau pengukuran independen; verifikasi aroma not_verified.","[
+  1362,
+  1409,
+  1870
+]",,,,,,,,,
+V21-e5ce8078ab61,PEONY,True,"Model RandomForestClassifier memprediksi sampel PEONY ke kategori A dengan probabilitas agregat 0.705 pada satu baris agregat 60 pembacaan. Tiga kontribusi SHAP absolut terbesar adalah TGS2620 (0.23687252128903843, mendukung), MQ2 (0.11645210557734972, mendukung), dan MQ6 (0.09476447318538482, mendukung). TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 memiliki rentang sensitivitas luas terhadap berbagai gas [ID 1362], dan MQ6 peka terhadap LPG/propana [ID 1409]. Satu sensor bernilai negatif, yaitu MQ3 (-0.01586059346080868, mengurangi), yang peka terhadap uap alkohol [ID 1358]. Nilai sensor bukan konsentrasi tanpa kalibrasi, SHAP bukan bukti sebab-akibat, dan sensitivitas tidak membuktikan keberadaan senyawa; aroma belum diverifikasi.","[
+  330,
+  1358,
+  1362,
+  1409
+]",,,,,,,,,
+V21-eac8a1daf6c0,GM 664,False,,,,,,,,,,,
+V21H-3147795a9f38,GM+TR 650,True,"Model RandomForestClassifier memprediksi kategori E dengan probabilitas agregat 1,0 pada satu baris rata-rata 60 pembacaan. Seluruh sepuluh sensor memberikan kontribusi positif (mendukung) terhadap kelas E; tidak ada sensor dengan kontribusi negatif. Tiga kontribusi absolut terbesar berturut-turut adalah MQ2 (0,13827134322235832), MQ138 (0,12682714929599156), dan MQ6 (0,10690767435321405). MQ2 dikenal sensitif terhadap berbagai gas seperti metana, propana, karbon monoksida, dan asap [ID 1362], sementara MQ138 sangat sensitif pada senyawa organik volatil seperti toluen, aseton, dan alkohol [ID 1858], dan MQ6 khususnya sensitif terhadap LPG/propan [ID 1409]. Namun, sensitivitas tersebut tidak membuktikan keberadaan senyawa itu dalam sampel teh. Status verifikasi aroma adalah not_verified, dan nilai sensor bukan konsentrasi tanpa kalibrasi memadai. Kontribusi SHAP bersifat asosiasi, bukan bukti sebab-akibat.","[
+  1362,
+  1409,
+  1858
+]",,,,,,,,,
+V21H-335e7e957411,GM 664,True,"Sampel GM 664 diprediksi RandomForestClassifier sebagai kategori D dengan probabilitas agregat 0,98 pada satu baris rata-rata 60 pembacaan; ini adalah keyakinan model, bukan komposisi aroma atau bukti kebenaran. Tiga kontribusi SHAP absolut terbesar mendukung kelas D: TGS2620 (0.23789804057851383), MQ2 (0.12411575629921125), dan MQ6 (0.11450438508696677). Tidak ada sensor dengan kontribusi negatif. Secara referensi, TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 mendeteksi metana, propana, CO, dan asap [ID 1362], sedangkan MQ6 sangat sensitif terhadap LPG/propana [ID 1409]. Namun, sensitivitas itu tidak membuktikan keberadaan senyawa tersebut dalam teh; nilai sensor bukan konsentrasi tanpa kalibrasi, dan SHAP menunjukkan asosiasi model, bukan sebab-akibat. Status verifikasi aroma: belum terverifikasi (not_verified).","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21H-7bd715a08536,GM 657,True,"Model RandomForestClassifier memprediksi kategori C dengan probabilitas agregat 0,885 pada satu baris agregat hasil rata-rata 60 pembacaan. Berdasarkan SHAP untuk kelas C, tiga kontributor absolut terbesar semuanya mendukung: MQ6 (0,1892), MQ2 (0,1855), dan TGS2620 (0,1159). Tidak ada sensor dengan kontribusi negatif. Secara referensi, MQ6 peka terhadap LPG/propan [ID 1409], MQ2 mendeteksi beragam gas seperti metana, propan, CO, dan asap [ID 1362], sementara TGS2620 peka terhadap pelarut organik [ID 330]. Namun, sensitivitas tersebut tidak membuktikan keberadaan senyawa itu dalam sampel teh. Kontribusi SHAP bersifat asosiatif, bukan sebab-akibat, dan nilai sensor bukan konsentrasi tanpa kalibrasi. Status verifikasi aroma adalah not_verified, sehingga profil aroma tidak dapat dinyatakan terverifikasi.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,
+V21H-a7a2df99e91b,GM 672,True,"Model RandomForestClassifier memprediksi kategori F dengan probabilitas agregat 0,945 pada satu baris rata-rata 60 pembacaan. Berdasarkan SHAP untuk kelas F, tiga sensor dengan kontribusi absolut terbesar semuanya mendukung: TGS2620 (sekitar 0,158), MQ2 (sekitar 0,136), dan MQ138 (sekitar 0,126). Hanya satu sensor yang mengurangi kontribusi, yaitu MQ7 (sekitar -0,010); tidak ada sensor negatif lain. Referensi menunjukkan MQ2 peka terhadap metana, propana, CO, dan asap [ID 1362], sementara MQ138 sensitif terhadap toluen, aseton, alkohol, dan metanol [ID 1858]. Namun, sensitivitas ini tidak membuktikan keberadaan senyawa tersebut dalam sampel teh. Probabilitas merupakan keluaran model, bukan bukti kategori aktual atau komposisi aroma; kontribusi SHAP bukan hubungan sebab-akibat; nilai sensor bukan konsentrasi tanpa kalibrasi; dan status verifikasi aroma adalah not_verified.","[
+  1362,
+  1858
+]",,,,,,,,,
+V21H-ee57dfe742d3,PEONY,True,"Model RandomForestClassifier memprediksi sampel PEONY sebagai kategori A dengan probabilitas agregat 0.705, dihitung pada satu baris agregat hasil rata-rata 60 pembacaan. SHAP untuk kelas A menunjukkan tiga kontribusi absolut terbesar, semuanya mendukung: TGS2620 (0.23687252128903843), MQ2 (0.11645210557734972), dan MQ6 (0.09476447318538482). Seluruh sensor lain juga mendukung, kecuali MQ3 yang berkontribusi negatif/mengurangi (-0.01586059346080868), satu-satunya sensor negatif. Referensi menyebutkan TGS2620 sensitif terhadap pelarut organik [ID 330], MQ2 mendeteksi metana, propana, karbon monoksida, dan asap [ID 1362], serta MQ6 sangat sensitif terhadap LPG/propan [ID 1409]. Namun sensitivitas tersebut tidak membuktikan senyawa itu ada dalam teh; nilai sensor bukan konsentrasi tanpa kalibrasi memadai, dan kontribusi SHAP bukan bukti sebab-akibat. Status verifikasi aroma: not_verified.","[
+  330,
+  1362,
+  1409
+]",,,,,,,,,

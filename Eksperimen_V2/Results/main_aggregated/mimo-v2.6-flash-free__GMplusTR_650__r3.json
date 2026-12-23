@@ -1,0 +1,141 @@
+{
+  "job": {
+    "job_id": "mimo-v2.6-flash-free__GMplusTR_650__r3",
+    "provider": "OpenCode",
+    "model": "opencode/mimo-v2.6-flash-free",
+    "sample_id": "GM+TR 650",
+    "repeat": 3,
+    "scenario": "with_shap"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "success",
+      "started_utc": "2026-12-21T04:48:34.893458+00:00",
+      "prompt_sha256": "934fd70bfab690b5ec9e217e68079dbe93496341c0d1cbc35ed176d572c2afbd",
+      "raw_response": "{\"sample_id\":\"GM+TR 650\",\"predicted_category\":\"E\",\"aggregated_probability\":1.0,\"sensors\":[{\"sensor\":\"MQ135\",\"mean_sensor_value\":172.45,\"shap_value\":0.04907651366416376,\"direction\":\"mendukung\",\"rank_abs_shap\":6},{\"sensor\":\"MQ138\",\"mean_sensor_value\":229.95,\"shap_value\":0.12682714929599156,\"direction\":\"mendukung\",\"rank_abs_shap\":2},{\"sensor\":\"MQ2\",\"mean_sensor_value\":383.48333333333335,\"shap_value\":0.13827134322235832,\"direction\":\"mendukung\",\"rank_abs_shap\":1},{\"sensor\":\"MQ3\",\"mean_sensor_value\":305.1333333333333,\"shap_value\":0.09720464492907785,\"direction\":\"mendukung\",\"rank_abs_shap\":5},{\"sensor\":\"MQ4\",\"mean_sensor_value\":107.51666666666667,\"shap_value\":0.039655399058609125,\"direction\":\"mendukung\",\"rank_abs_shap\":7},{\"sensor\":\"MQ5\",\"mean_sensor_value\":188.3,\"shap_value\":0.024113051571529463,\"direction\":\"mendukung\",\"rank_abs_shap\":9},{\"sensor\":\"MQ6\",\"mean_sensor_value\":353.6666666666667,\"shap_value\":0.10690767435321405,\"direction\":\"mendukung\",\"rank_abs_shap\":3},{\"sensor\":\"MQ7\",\"mean_sensor_value\":137.25,\"shap_value\":0.013044067029344507,\"direction\":\"mendukung\",\"rank_abs_shap\":10},{\"sensor\":\"TGS2602\",\"mean_sensor_value\":118.91666666666667,\"shap_value\":0.03861906523706175,\"direction\":\"mendukung\",\"rank_abs_shap\":8},{\"sensor\":\"TGS2620\",\"mean_sensor_value\":416.48333333333335,\"shap_value\":0.10433664719420514,\"direction\":\"mendukung\",\"rank_abs_shap\":4}],\"top_3_sensors\":[\"MQ2\",\"MQ138\",\"MQ6\"],\"negative_sensors\":[],\"aroma_verification_status\":\"not_verified\",\"explanation\":\"Model RandomForestClassifier memprediksi sampel GM+TR 650 sebagai kategori E dengan probabilitas agregat 1.0. SHAP dihitung pada satu baris rata-rata 60 pembacaan untuk kelas E, dengan base value 0.2619444444444444. Tiga kontribusi absolut terbesar adalah MQ2 (0.13827134322235832), MQ138 (0.12682714929599156), dan MQ6 (0.10690767435321405), ketiganya mendukung kelas E; tidak ada sensor dengan kontribusi negatif. MQ2 memiliki rentang sensitivitas luas terhadap metana, propana, karbon monoksida, dan asap [1362], MQ138 sensitif tinggi terhadap toluena, aseton, dan alkohol [1858], serta MQ6 sensitif tinggi terhadap LPG/propana [1409]. Keterbatasan: probabilitas model bukan bukti ketepatan kategori, sensitivitas tidak membuktikan keberadaan senyawa dalam sampel, dan nilai sensor bukan konsentrasi tanpa kalibrasi. Aroma belum diverifikasi.\",\"source_ids\":[1362,1409,1858]}",
+      "returncode": 0,
+      "step_finishes": [
+        {
+          "id": "prt_296ee967b001Awi5mNNDpkYtSW",
+          "reason": "stop",
+          "messageID": "msg_296ee1d95001S7tbjzXOGcObWC",
+          "sessionID": "ses_d6911e4ceffei601gFxOkOBMsp",
+          "type": "step-finish",
+          "tokens": {
+            "total": 15310,
+            "input": 6784,
+            "output": 1030,
+            "reasoning": 1352,
+            "cache": {
+              "write": 0,
+              "read": 6144
+            }
+          },
+          "cost": 0
+        }
+      ],
+      "forbidden_events": [],
+      "invalid_event_lines": 0,
+      "session_ids": [
+        "ses_d6911e4ceffei601gFxOkOBMsp"
+      ],
+      "stdout": "{\"type\":\"step_start\",\"timestamp\":1797828519636,\"sessionID\":\"ses_d6911e4ceffei601gFxOkOBMsp\",\"part\":{\"id\":\"prt_296ee26d0001aL7sbJYcVZUSaO\",\"messageID\":\"msg_296ee1d95001S7tbjzXOGcObWC\",\"sessionID\":\"ses_d6911e4ceffei601gFxOkOBMsp\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1797828548236,\"sessionID\":\"ses_d6911e4ceffei601gFxOkOBMsp\",\"part\":{\"id\":\"prt_296ee6ff8001tZVm030nFwGLJD\",\"messageID\":\"msg_296ee1d95001S7tbjzXOGcObWC\",\"sessionID\":\"ses_d6911e4ceffei601gFxOkOBMsp\",\"type\":\"text\",\"text\":\"{\\\"sample_id\\\":\\\"GM+TR 650\\\",\\\"predicted_category\\\":\\\"E\\\",\\\"aggregated_probability\\\":1.0,\\\"sensors\\\":[{\\\"sensor\\\":\\\"MQ135\\\",\\\"mean_sensor_value\\\":172.45,\\\"shap_value\\\":0.04907651366416376,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":6},{\\\"sensor\\\":\\\"MQ138\\\",\\\"mean_sensor_value\\\":229.95,\\\"shap_value\\\":0.12682714929599156,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":2},{\\\"sensor\\\":\\\"MQ2\\\",\\\"mean_sensor_value\\\":383.48333333333335,\\\"shap_value\\\":0.13827134322235832,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":1},{\\\"sensor\\\":\\\"MQ3\\\",\\\"mean_sensor_value\\\":305.1333333333333,\\\"shap_value\\\":0.09720464492907785,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":5},{\\\"sensor\\\":\\\"MQ4\\\",\\\"mean_sensor_value\\\":107.51666666666667,\\\"shap_value\\\":0.039655399058609125,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":7},{\\\"sensor\\\":\\\"MQ5\\\",\\\"mean_sensor_value\\\":188.3,\\\"shap_value\\\":0.024113051571529463,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":9},{\\\"sensor\\\":\\\"MQ6\\\",\\\"mean_sensor_value\\\":353.6666666666667,\\\"shap_value\\\":0.10690767435321405,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":3},{\\\"sensor\\\":\\\"MQ7\\\",\\\"mean_sensor_value\\\":137.25,\\\"shap_value\\\":0.013044067029344507,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":10},{\\\"sensor\\\":\\\"TGS2602\\\",\\\"mean_sensor_value\\\":118.91666666666667,\\\"shap_value\\\":0.03861906523706175,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":8},{\\\"sensor\\\":\\\"TGS2620\\\",\\\"mean_sensor_value\\\":416.48333333333335,\\\"shap_value\\\":0.10433664719420514,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":4}],\\\"top_3_sensors\\\":[\\\"MQ2\\\",\\\"MQ138\\\",\\\"MQ6\\\"],\\\"negative_sensors\\\":[],\\\"aroma_verification_status\\\":\\\"not_verified\\\",\\\"explanation\\\":\\\"Model RandomForestClassifier memprediksi sampel GM+TR 650 sebagai kategori E dengan probabilitas agregat 1.0. SHAP dihitung pada satu baris rata-rata 60 pembacaan untuk kelas E, dengan base value 0.2619444444444444. Tiga kontribusi absolut terbesar adalah MQ2 (0.13827134322235832), MQ138 (0.12682714929599156), dan MQ6 (0.10690767435321405), ketiganya mendukung kelas E; tidak ada sensor dengan kontribusi negatif. MQ2 memiliki rentang sensitivitas luas terhadap metana, propana, karbon monoksida, dan asap [1362], MQ138 sensitif tinggi terhadap toluena, aseton, dan alkohol [1858], serta MQ6 sensitif tinggi terhadap LPG/propana [1409]. Keterbatasan: probabilitas model bukan bukti ketepatan kategori, sensitivitas tidak membuktikan keberadaan senyawa dalam sampel, dan nilai sensor bukan konsentrasi tanpa kalibrasi. Aroma belum diverifikasi.\\\",\\\"source_ids\\\":[1362,1409,1858]}\",\"time\":{\"start\":1797828538360,\"end\":1797828548212}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1797828548236,\"sessionID\":\"ses_d6911e4ceffei601gFxOkOBMsp\",\"part\":{\"id\":\"prt_296ee967b001Awi5mNNDpkYtSW\",\"reason\":\"stop\",\"messageID\":\"msg_296ee1d95001S7tbjzXOGcObWC\",\"sessionID\":\"ses_d6911e4ceffei601gFxOkOBMsp\",\"type\":\"step-finish\",\"tokens\":{\"total\":15310,\"input\":6784,\"output\":1030,\"reasoning\":1352,\"cache\":{\"write\":0,\"read\":6144}},\"cost\":0}}\r\n",
+      "json_valid": true,
+      "schema_valid": true,
+      "parsed_response": {
+        "sample_id": "GM+TR 650",
+        "predicted_category": "E",
+        "aggregated_probability": 1.0,
+        "sensors": [
+          {
+            "sensor": "MQ135",
+            "mean_sensor_value": 172.45,
+            "shap_value": 0.04907651366416376,
+            "direction": "mendukung",
+            "rank_abs_shap": 6
+          },
+          {
+            "sensor": "MQ138",
+            "mean_sensor_value": 229.95,
+            "shap_value": 0.12682714929599156,
+            "direction": "mendukung",
+            "rank_abs_shap": 2
+          },
+          {
+            "sensor": "MQ2",
+            "mean_sensor_value": 383.48333333333335,
+            "shap_value": 0.13827134322235832,
+            "direction": "mendukung",
+            "rank_abs_shap": 1
+          },
+          {
+            "sensor": "MQ3",
+            "mean_sensor_value": 305.1333333333333,
+            "shap_value": 0.09720464492907785,
+            "direction": "mendukung",
+            "rank_abs_shap": 5
+          },
+          {
+            "sensor": "MQ4",
+            "mean_sensor_value": 107.51666666666667,
+            "shap_value": 0.039655399058609125,
+            "direction": "mendukung",
+            "rank_abs_shap": 7
+          },
+          {
+            "sensor": "MQ5",
+            "mean_sensor_value": 188.3,
+            "shap_value": 0.024113051571529463,
+            "direction": "mendukung",
+            "rank_abs_shap": 9
+          },
+          {
+            "sensor": "MQ6",
+            "mean_sensor_value": 353.6666666666667,
+            "shap_value": 0.10690767435321405,
+            "direction": "mendukung",
+            "rank_abs_shap": 3
+          },
+          {
+            "sensor": "MQ7",
+            "mean_sensor_value": 137.25,
+            "shap_value": 0.013044067029344507,
+            "direction": "mendukung",
+            "rank_abs_shap": 10
+          },
+          {
+            "sensor": "TGS2602",
+            "mean_sensor_value": 118.91666666666667,
+            "shap_value": 0.03861906523706175,
+            "direction": "mendukung",
+            "rank_abs_shap": 8
+          },
+          {
+            "sensor": "TGS2620",
+            "mean_sensor_value": 416.48333333333335,
+            "shap_value": 0.10433664719420514,
+            "direction": "mendukung",
+            "rank_abs_shap": 4
+          }
+        ],
+        "top_3_sensors": [
+          "MQ2",
+          "MQ138",
+          "MQ6"
+        ],
+        "negative_sensors": [],
+        "aroma_verification_status": "not_verified",
+        "explanation": "Model RandomForestClassifier memprediksi sampel GM+TR 650 sebagai kategori E dengan probabilitas agregat 1.0. SHAP dihitung pada satu baris rata-rata 60 pembacaan untuk kelas E, dengan base value 0.2619444444444444. Tiga kontribusi absolut terbesar adalah MQ2 (0.13827134322235832), MQ138 (0.12682714929599156), dan MQ6 (0.10690767435321405), ketiganya mendukung kelas E; tidak ada sensor dengan kontribusi negatif. MQ2 memiliki rentang sensitivitas luas terhadap metana, propana, karbon monoksida, dan asap [1362], MQ138 sensitif tinggi terhadap toluena, aseton, dan alkohol [1858], serta MQ6 sensitif tinggi terhadap LPG/propana [1409]. Keterbatasan: probabilitas model bukan bukti ketepatan kategori, sensitivitas tidak membuktikan keberadaan senyawa dalam sampel, dan nilai sensor bukan konsentrasi tanpa kalibrasi. Aroma belum diverifikasi.",
+        "source_ids": [
+          1362,
+          1409,
+          1858
+        ]
+      },
+      "schema_errors": [],
+      "latency_seconds": 33.61234609998064,
+      "finished_utc": "2026-12-21T04:49:08.546121+00:00"
+    }
+  ]
+}

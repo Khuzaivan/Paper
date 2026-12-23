@@ -1,0 +1,463 @@
+{
+  "version": "2.1-aggregated-hy4-supplement.1",
+  "phase": "supplement_hy4",
+  "posthoc": true,
+  "data_variant": "mean_before_rf",
+  "data_status": "provisional_mean_before_rf_pending_session_and_classifier_confirmation",
+  "script_sha256": "8daec85b5f77af80b4521244caeb58a515469cb015dd42c28e3d77b5b236cd4b",
+  "amendment_sha256": "d52e24b29a66b25761eb8409718dce212d0e641e7ab4f1525ae473cb0c09614b",
+  "source_main_file_hashes": {
+    "manifest.json": "65c65a6ac10a0d3a7604f62f2a11b7d7c5513bc0557208e0064dfd963febe036",
+    "deepseek-v4.1-flash-free__PEONY__r2.json": "ace90b919fdd37d613df57f61190719228bf83c373742cf97fca356f2e7f204f",
+    "iceman-free__GM_657__r1.json": "c0046ccc4d4ff110651317050d0f0d3c3e6cfb874ab686106e84713c4f9864b4",
+    "mimo-v2.6-flash-free__GM_664__r1.json": "ebd6cd8d04ce49c6c9f04b20152efe211588d4aa86051244413e87b1709e5758",
+    "big-pickle__GM_664__r3.json": "c413fddfa29e142d412999da78bec7080dd743485c3256ce4b472a8dcc205be9",
+    "big-pickle__GM_664__r2.json": "213c867f70d9e624a99d529ba76e5cdff62a793d72018b56d9d95db13d060792",
+    "deepseek-v4.1-flash-free__GM_672__r3.json": "74e87e27ed1e916fbb3735180a372eb006f7a68ba5d3b052e9c1473fa73bb7be",
+    "nemotron-3-ultra-550b-a55b_free__GMplusTR_650__r3.json": "e32c056779f649178e5760c299de1b92d6307880eab6559064db0231aa6115fc",
+    "nemotron-3-ultra-550b-a55b_free__PEONY__r1.json": "53af7fcc85a03a484894d0629a778a8bb4815aaa2c04de3f357125d438c35866",
+    "mimo-v2.6-flash-free__GM_672__r2.json": "93605f774ac90ee9355543a6fc5cecbacdb39714df694f5f2c8fe464270b9da9",
+    "mimo-v2.6-flash-free__GMplusTR_650__r1.json": "92925e305a129938640a00cc65291d956ec4cb5f38b44322e7c7c9f30f044f04",
+    "iceman-free__PEONY__r1.json": "8a0d74bca18f8367998eca4ad9494b7b2683ef694d54b78ed2d00889854c0fa0",
+    "nemotron-3-ultra-550b-a55b_free__GM_657__r3.json": "1c853cbe5664ae7e09e0577e9ca032a6f42c366b729faf70ea3bfedced77176d",
+    "deepseek-v4.1-flash-free__GM_672__r1.json": "77383c622739ac9e133ec3bf0227bf4b2563f433885f4755d4e5c723d2626821",
+    "mimo-v2.6-flash-free__PEONY__r1.json": "495fc49fe0a60f191f47e0fab0450a67ba5c50d2436684b226e4e581362d7cba",
+    "deepseek-v4.1-flash-free__GMplusTR_650__r2.json": "59587a8a57fd0ebc9401e1ec001afe68fdfb7d089ae9974c616943244b26457d",
+    "iceman-free__GM_672__r3.json": "5d247bc0878491c8c56d9fca1a72d99a204771f33c53480a1bbe5da60fd5ca85",
+    "deepseek-v4.1-flash-free__GM_657__r2.json": "57a377a5168e520631a444c8bdb85a3a64d80586bc1bce9ba903b05082bf510c",
+    "deepseek-v4.1-flash-free__GM_664__r2.json": "7f975dbc2d33f6f7886751590d46506d76266b78284ec53b9bbd6220924b039b",
+    "nemotron-3-ultra-550b-a55b_free__GM_657__r1.json": "1d6c5ef6154bf2af611932622ca77e526360913709f67027cb12d17742fe299c",
+    "iceman-free__GM_657__r2.json": "9f8bd233e9ce7fc3252ac2aca3de9af72b2ffc2b35f5fe576b0d7620733d1f6e",
+    "iceman-free__GM_657__r3.json": "84e3118f7f0c54d1e44a15e67cbf693625db27e5b5005877b2ca8d33a105dcd9",
+    "mimo-v2.6-flash-free__GMplusTR_650__r2.json": "a1900b59db428d1a4ae4791453e74ea72f5961f5703cb1f1dfd2d5d6b02c6118",
+    "deepseek-v4.1-flash-free__GM_664__r1.json": "fb7c69ae69b0338511dad2a38155e7f3e90884ad472629a73fddac724fcd4e23",
+    "big-pickle__PEONY__r3.json": "55768f550b0652d1079d63c967a3682ff09113549de8a7682e2f184bd62a06f9",
+    "deepseek-v4.1-flash-free__GMplusTR_650__r3.json": "1820fde7120cfa56533d3dfafe55414ae87a17f1f7ec0b316e93ccd8883ec895",
+    "nemotron-3-ultra-550b-a55b_free__GM_657__r2.json": "a28324ac548bfdf103333128000618f34a1ba43ece8d70f0b3577bd946985afb",
+    "nemotron-3-ultra-550b-a55b_free__GM_664__r1.json": "bbafdac0b2267e64bcc90691eb97aff53e965db0f6068624a4485bd4473c5df0",
+    "deepseek-v4.1-flash-free__GM_657__r3.json": "c9ee4e6f43a961261b1445b1aa3362101891798650edd3793fb3bec320c30309",
+    "iceman-free__GM_664__r3.json": "ddb49ba48e0195e0fd14bf289c5656e9cbde09b5b1175cb2f95efc1768b45b27",
+    "deepseek-v4.1-flash-free__GM_672__r2.json": "b56183dd655ba6e1d5f506d433275ce34414973a431158cd787aaf808c125443",
+    "iceman-free__GMplusTR_650__r2.json": "65bb48faf67f54543a022fcfee3604244c6c0d25adcb57523440d9488fc62c69",
+    "iceman-free__PEONY__r2.json": "60fae694fe0d20461848622064e8226e4e15d6e150d7f466d1a5c45b6e58b2ba",
+    "mimo-v2.6-flash-free__GM_657__r1.json": "895a2babc7ca4522637c9059d82042de6c709cb66f38d02f1e0a28be6b8718d4",
+    "iceman-free__GM_664__r2.json": "be1176e0825ea6939bbb019b4d9ad3b764ca133789a5d6767a4f6bc263d13d74",
+    "deepseek-v4.1-flash-free__GM_657__r1.json": "0511bdfd40c0278751f4ed1e7b500e3b69bfd12f1784ed9dd11585fea7c2cc4e",
+    "iceman-free__GMplusTR_650__r1.json": "25920d9ba216f07e2b2f55cb827dce21b997ef02e0d99012092bd36370af72e8",
+    "big-pickle__GM_657__r3.json": "489682c94b2c69ed09e3bd1369c42cceb40561c8ad634ef6086dfbe5b46bdfbd",
+    "big-pickle__GM_664__r1.json": "dea0c0c8e499944d32bd694ef6a7f5f6bb2f57f5b22c694db00d58b466c4d8df",
+    "mimo-v2.6-flash-free__GM_672__r1.json": "2edac817b76e5572b80eb6f75546f8b26b4bd078e01c9638efc6ce47c14e23ba",
+    "nemotron-3-ultra-550b-a55b_free__PEONY__r3.json": "b8787312baf386dbb558431650f22329f3e751536db1f47657c99709d872f69b",
+    "big-pickle__GMplusTR_650__r1.json": "9c486b51a329c1118905663e316cf1f8571ea80dc66ddf20eebbe3d94214f661",
+    "deepseek-v4.1-flash-free__PEONY__r3.json": "d6c354ce1e3c86e77b77065bd9e5058a46319d41aa7dd1bd6da0c52ca66a6ad8",
+    "iceman-free__GM_664__r1.json": "a7b634f7507f818d843bd79e2dcabe8bbcbecf7d121641a525935a3547818b17",
+    "iceman-free__GM_672__r1.json": "1168e5030d3a7b33ceb889ad00d4c6201a0967dc4197391435b12a988ad5cdf6",
+    "deepseek-v4.1-flash-free__GM_664__r3.json": "a9873c7db4b37a1e9bd0c7f62385bfda703bc5e056451a0b2d88cd524dd87afa",
+    "big-pickle__GMplusTR_650__r2.json": "36f8d9a8b7586f2a6b8cb6ea54ac310f7b09446d4e4d5f7dafb95942f3b27275",
+    "big-pickle__PEONY__r1.json": "95e71abb854ad382609fbbdfbece4d4e17c364fec0c222ee3f120d80fc90e100",
+    "nemotron-3-ultra-550b-a55b_free__GMplusTR_650__r1.json": "d6f673f57db5878914b71ab5fd52b61c6614ada3818f36b5f4dd8f69546f3247",
+    "mimo-v2.6-flash-free__GM_664__r2.json": "abc6e61ebc4f5d309228a71bd845e8fb99f963cc849e95765f6b8c7092afc7de",
+    "nemotron-3-ultra-550b-a55b_free__GMplusTR_650__r2.json": "ed6ea742806037bad9d72e22e78eb1da2d5439cf6bc7fb8c8c52bad0bd241521",
+    "nemotron-3-ultra-550b-a55b_free__PEONY__r2.json": "2fc6df90cff12bbcb7ba6c547041678f086d57bc96aface9ea4e8131087b992d",
+    "iceman-free__GMplusTR_650__r3.json": "658eb112180f081b42aef5cd5a7950f30dc2633abaac90f1730c2a5373450d78",
+    "mimo-v2.6-flash-free__GM_657__r2.json": "cb9a6c8c48308f575f6d2183fdef0b2a5aff8106a934e67299136d2d30996cc2",
+    "mimo-v2.6-flash-free__GM_672__r3.json": "10a579ef234b8dfb969bb9be2afbea5c372e3dad2e154ffd65a4f864306aa10a",
+    "mimo-v2.6-flash-free__GMplusTR_650__r3.json": "2258ff5ff14e1f359145752ad9dbba1e408fbe7061c659dfef2835432995d145",
+    "deepseek-v4.1-flash-free__PEONY__r1.json": "bd809174449ebac486195f2930e8c992a672650c9eb3c91461f6be3175cba982",
+    "big-pickle__GM_672__r1.json": "ea008d48f9fad059d10ab8fecd73bb8490a3c0398a7baa29e3e50e306f9fa342",
+    "nemotron-3-ultra-550b-a55b_free__GM_672__r1.json": "ccbf932c2309574e777c7aab8cc881ae92d35e88563247dbbfc6cbb55ef0b919",
+    "big-pickle__PEONY__r2.json": "22b2acf21190b588a61dfef74e3ec89421a5b838f2bf2eca80a000a93cf90fe7",
+    "mimo-v2.6-flash-free__GM_664__r3.json": "0e852e0e79867f94ade28ede3e8e73fcf42b13595aa28a7dfff82041dc37f499",
+    "mimo-v2.6-flash-free__PEONY__r3.json": "317eb39f34f3d32ee061089c993fa55376c6c783474a6b50cfde1dfa19f5c8f3",
+    "nemotron-3-ultra-550b-a55b_free__GM_672__r3.json": "a5bced999d6f988edc45603fc5db6ec12db83cbd7468e47e772c9fbe97ba9792",
+    "nemotron-3-ultra-550b-a55b_free__GM_664__r3.json": "8c498abdeb282a5b6828570d03e4640d3af95caadcd5f4d1144464309c4e95fc",
+    "nemotron-3-ultra-550b-a55b_free__GM_664__r2.json": "f26d50e2d90aa575598462d283b258719b17b95607afab648d8b998e859c4748",
+    "nemotron-3-ultra-550b-a55b_free__GM_672__r2.json": "f7356f337f938ad451c7f3067a7f3fc9a43daf0dac0a245ac22c96558d7598a2",
+    "big-pickle__GM_657__r2.json": "d41f3ffd96fa2682e6c7b26f64916e5de0e640930b38c86d190d216a29990b1b",
+    "deepseek-v4.1-flash-free__GMplusTR_650__r1.json": "44c0f4e6a7df6169ffc9d182406b57e84882df75fb01640138f63f91df25362d",
+    "big-pickle__GMplusTR_650__r3.json": "340250afff5a8122080514f5912dfa3366d367da4c102567c2f5621dbf5c7f35",
+    "big-pickle__GM_672__r2.json": "704b08a3df6d44a438510106500c94f18fc0219aa30b360bb0676a93191c953d",
+    "iceman-free__PEONY__r3.json": "28e344c77ec23cb4788b4706d06d35e6fe544fa5963c701486f70084c6b362a8",
+    "iceman-free__GM_672__r2.json": "caed70aa997f7466569f6bce7da51adc2f093eeb17cdd447be454e1ad057a569",
+    "mimo-v2.6-flash-free__PEONY__r2.json": "2e335afea94590549118dc2ea2cd124bb9893df43b977dda8a6d7efcaf60c038",
+    "mimo-v2.6-flash-free__GM_657__r3.json": "4a87b7c83c240bd0d478068f1651cc0ee64db8180578c3dcfd150f337803b623",
+    "big-pickle__GM_657__r1.json": "023d2ecc22d8eadf94f942c7c7240b0289f33e8b6f395e1f57124ccb038ade0c",
+    "big-pickle__GM_672__r3.json": "6eade65ab3993fdd177ba4c8b152f27246b77288ca1def6f554161d0ec6e73eb"
+  },
+  "source_main_counts": {
+    "success": 59,
+    "provider_error": 15,
+    "tool_event_violation": 1
+  },
+  "source_main_model_unavailable": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "source_main_protocol_sha256": "535e93cd214b6c769316e55054642c54bf44c53b0efa4e01c28201a12bb03025",
+  "source_main_audit_sha256": "2f676a743e0baf515b04dad7d904753251db22a825a2715521bc79ee104bcb76",
+  "hashes": {
+    "input": "dc8fef567201245c97a64f0216661178815b0faf916f120c18d475572e44c28d",
+    "truth": "edbb1ff39f90248da92170fe7ddc199cff94b87bad41d6657d0e077cc5c243c0",
+    "validation": "d20acb44b5144bd7174e3a0c01d4f22bd376d2f0b376867dd0cc393768259633",
+    "rag": "a783508d983c7c1e5ff243b3371954f6336ec9a3b35ab526d3bc35ad4ae6b20a",
+    "rag_manifest": "1def1852a3e1f26eff4fa1356746216c684db901c36382f2eb71b62e7ad60e26",
+    "prompt": "e84ed9a700bfd2c33de10bf47d3651d6d96b19be1d4957e530b25b769ad16f33",
+    "metrics": "693f86116a98ef944c8f911ffdc0fdcd0e4cfc2ed9b5d156551ea49193c95f83"
+  },
+  "rag_prompt_sha256": "4cb302c6a2570abd49a5a033cda8813ffbe3eb10bda98dc0bf24f5d43d69a723",
+  "prompt_hashes": {
+    "PEONY": "9d3f7bb8271d4b3550848cd7061c3bfc7311e500d23f569d6f77a5eb79aaf818",
+    "GM 657": "483c2542156a893b107437191fa178c117b9130b629fcac23e548bc4c76e7eb7",
+    "GM 664": "2d0b3792b4878497549569a1d34a81b25681348730024b86a9393e32dd6e2cd7",
+    "GM+TR 650": "934fd70bfab690b5ec9e217e68079dbe93496341c0d1cbc35ed176d572c2afbd",
+    "GM 672": "3b02552115980241f7d2606d1560744efc3ded07f4f857fdbca28530768b3b7d"
+  },
+  "jobs": [
+    {
+      "job_id": "hy4-flash-free__GMplusTR_650__r3",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__PEONY__r1",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_657__r3",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_657__r1",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_657__r2",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_664__r1",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__PEONY__r3",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GMplusTR_650__r1",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GMplusTR_650__r2",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__PEONY__r2",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_672__r1",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_672__r3",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_664__r3",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 3,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_664__r2",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "scenario": "with_shap"
+    },
+    {
+      "job_id": "hy4-flash-free__GM_672__r2",
+      "provider": "OpenCode",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 2,
+      "scenario": "with_shap"
+    }
+  ],
+  "timeout_seconds": 300,
+  "pacing_seconds": 4,
+  "opencode_settings": {
+    "pure": true,
+    "agent": "default",
+    "title": "explicit",
+    "prompt_transport": "stdin",
+    "tool_policy": "reject_observed_tool_events_not_sandbox",
+    "sampling": "provider defaults",
+    "max_tokens": "provider defaults"
+  },
+  "opencode_version": "1.19.6",
+  "screening": {
+    "sample_id": "PEONY",
+    "model": "opencode/hy4-flash-free",
+    "model_identity_source": "screening command/operator report (model field optional)",
+    "status": "success",
+    "latency_seconds": 22.378,
+    "file_sha256": "399af877180e6e20a2ac8cfc6d91a0bf9536eff6c61041963ed80011efa91960"
+  },
+  "excluded_prior_flint_supplement": "reported 2 success, 2 output_truncated, 1 interrupted, 10 not attempted; archive separate",
+  "attempt_policy": "first_attempt_only_no_manual_retry_no_model_substitution",
+  "pause_on_provider_error": true,
+  "ack_data_and_audit": true,
+  "ack_posthoc_supplement": true,
+  "audit_subset_private": [
+    {
+      "job_id": "big-pickle__GM_664__r2",
+      "audit_id": "V21-9dee10c16b19",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "hy4-flash-free__PEONY__r1",
+      "audit_id": "V21H-ee57dfe742d3",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__PEONY__r1",
+      "audit_id": "V21-07b5cd2b94af",
+      "model": "opencode/iceman-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "hy4-flash-free__GM_657__r3",
+      "audit_id": "V21H-7bd715a08536",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_672__r1",
+      "audit_id": "V21-b0ac2da60580",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__PEONY__r1",
+      "audit_id": "V21-e5ce8078ab61",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GMplusTR_650__r2",
+      "audit_id": "V21-7c0db5072b41",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_664__r2",
+      "audit_id": "V21-844e3dd81b5f",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__GM_657__r3",
+      "audit_id": "V21-52c585cf828b",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GMplusTR_650__r2",
+      "audit_id": "V21-718ee0439bac",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__GM_657__r3",
+      "audit_id": "V21-d54d37f7b648",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__GMplusTR_650__r2",
+      "audit_id": "V21-1806e1f16f1a",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__GM_664__r2",
+      "audit_id": "V21-75e4bf605b7b",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "big-pickle__GM_657__r3",
+      "audit_id": "V21-9b792614980b",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_672__r1",
+      "audit_id": "V21-4a7af9ad9f58",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "iceman-free__GM_672__r1",
+      "audit_id": "V21-d8a4fbbdf3b2",
+      "model": "opencode/iceman-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "big-pickle__GMplusTR_650__r2",
+      "audit_id": "V21-b68c315f6c4a",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "big-pickle__PEONY__r1",
+      "audit_id": "V21-dd4092ae2c57",
+      "model": "opencode/big-pickle",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_664__r2",
+      "audit_id": "V21-eac8a1daf6c0",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "hy4-flash-free__GMplusTR_650__r2",
+      "audit_id": "V21H-3147795a9f38",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM+TR 650",
+      "repeat": 2,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "deepseek-v4.1-flash-free__PEONY__r1",
+      "audit_id": "V21-a3deef673d86",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "sample_id": "PEONY",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "big-pickle__GM_672__r1",
+      "audit_id": "V21-57e260679522",
+      "model": "opencode/big-pickle",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "hy4-flash-free__GM_672__r1",
+      "audit_id": "V21H-a7a2df99e91b",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 672",
+      "repeat": 1,
+      "second_reviewer_planned": false
+    },
+    {
+      "job_id": "hy4-flash-free__GM_664__r2",
+      "audit_id": "V21H-335e7e957411",
+      "model": "opencode/hy4-flash-free",
+      "sample_id": "GM 664",
+      "repeat": 2,
+      "second_reviewer_planned": true
+    },
+    {
+      "job_id": "mimo-v2.6-flash-free__GM_657__r3",
+      "audit_id": "V21-a3c6d1129cb4",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "sample_id": "GM 657",
+      "repeat": 3,
+      "second_reviewer_planned": false
+    }
+  ],
+  "approval_scope": "operator acceptance of exploratory post-main extension, not supervisor approval",
+  "operator_accepted_utc": "2026-12-21T05:42:48.702556+00:00"
+}

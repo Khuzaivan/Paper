@@ -1,0 +1,6 @@
+﻿audit_id,job_id,provider,model,sample_id,repeat,scenario
+V2-f252aeec9bb2,deepseek-v4.1-flash-free__GM_664__r1,OpenCode,opencode/deepseek-v4.1-flash-free,GM 664,1,with_shap
+V2-d805463a82f8,iceman-free__GM_664__r1,OpenCode,opencode/iceman-free,GM 664,1,with_shap
+V2-1cb53c025c16,mimo-v2.6-flash-free__GM_664__r1,OpenCode,opencode/mimo-v2.6-flash-free,GM 664,1,with_shap
+V2-6474ccc7f4b3,nemotron-3-ultra-550b-a55b_free__GM_664__r1,OpenRouter,nvidia/nemotron-3-ultra-550b-a55b:free,GM 664,1,with_shap
+V2-355301576256,big-pickle__GM_664__r1,OpenCode,opencode/big-pickle,GM 664,1,with_shap

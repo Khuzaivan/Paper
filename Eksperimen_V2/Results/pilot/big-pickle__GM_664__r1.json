@@ -1,0 +1,142 @@
+{
+  "job": {
+    "job_id": "big-pickle__GM_664__r1",
+    "provider": "OpenCode",
+    "model": "opencode/big-pickle",
+    "sample_id": "GM 664",
+    "repeat": 1,
+    "scenario": "with_shap"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "success",
+      "started_utc": "2026-12-17T06:32:14.655613+00:00",
+      "prompt_sha256": "8fd4f60609bee28c5226920a892989fd50220f4bbcfac7c9080a42a6886ec9d8",
+      "raw_response": "{\n  \"sample_id\": \"GM 664\",\n  \"predicted_category\": \"D\",\n  \"aggregated_probability\": 0.99575,\n  \"sensors\": [\n    {\n      \"sensor\": \"MQ135\",\n      \"mean_sensor_value\": 179.65,\n      \"shap_value\": -0.025262193001340416,\n      \"direction\": \"mengurangi\",\n      \"rank_abs_shap\": 8\n    },\n    {\n      \"sensor\": \"MQ138\",\n      \"mean_sensor_value\": 198.05,\n      \"shap_value\": 0.182559862567547,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 2\n    },\n    {\n      \"sensor\": \"MQ2\",\n      \"mean_sensor_value\": 402.35,\n      \"shap_value\": 0.07321771486661126,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 6\n    },\n    {\n      \"sensor\": \"MQ3\",\n      \"mean_sensor_value\": 343.03333333333336,\n      \"shap_value\": 0.11148822832986614,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 4\n    },\n    {\n      \"sensor\": \"MQ4\",\n      \"mean_sensor_value\": 67.2,\n      \"shap_value\": 0.25873327982769895,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 1\n    },\n    {\n      \"sensor\": \"MQ5\",\n      \"mean_sensor_value\": 189.15,\n      \"shap_value\": -0.01717867088849933,\n      \"direction\": \"mengurangi\",\n      \"rank_abs_shap\": 9\n    },\n    {\n      \"sensor\": \"MQ6\",\n      \"mean_sensor_value\": 368.73333333333335,\n      \"shap_value\": 0.0536194431840422,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 7\n    },\n    {\n      \"sensor\": \"MQ7\",\n      \"mean_sensor_value\": 115.38333333333334,\n      \"shap_value\": 0.07808221123102428,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 5\n    },\n    {\n      \"sensor\": \"TGS2602\",\n      \"mean_sensor_value\": 84.91666666666667,\n      \"shap_value\": 0.12683936038911053,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 3\n    },\n    {\n      \"sensor\": \"TGS2620\",\n      \"mean_sensor_value\": 411.96666666666664,\n      \"shap_value\": 0.005768047444556686,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 10\n    }\n  ],\n  \"top_3_sensors\": [\n    \"MQ4\",\n    \"MQ138\",\n    \"TGS2602\"\n  ],\n  \"negative_sensors\": [\n    \"MQ135\",\n    \"MQ5\"\n  ],\n  \"aroma_verification_status\": \"not_verified\",\n  \"explanation\": \"Untuk sampel GM 664 (analisis tingkat sampel, 60 pembacaan), model RandomForestClassifier memprediksi kategori D dengan probabilitas agregat 0.99575. Berdasarkan SHAP untuk kelas D (mean SHAP lintas pembacaan, nilai dasar 0.1478827160493827), tiga kontribusi absolut terbesar berurutan adalah MQ4 (mendukung), MQ138 (mendukung), dan TGS2602 (mendukung). Sensor dengan kontribusi negatif adalah MQ135 dan MQ5 (mengurangi), sedangkan sensor lain tidak bernilai negatif. Menurut konteks referensi, MQ4 memiliki sensitivitas tinggi terhadap metana [ID 1394]. Kontribusi positif atau negatif ini hanya menggambarkan pengaruh terhadap keluaran model untuk kelas D, bukan bukti hubungan sebab-akibat, dan sensitivitas sensor terhadap gas atau senyawa tertentu tidak membuktikan keberadaannya pada teh. Nilai rata-rata sensor bukan konsentrasi tanpa kalibrasi memadai; status verifikasi aroma: not_verified.\",\n  \"source_ids\": [\n    1394\n  ]\n}",
+      "returncode": 0,
+      "step_finishes": [
+        {
+          "id": "prt_282b4a7a0001gpHYWHQ7V9fPWk",
+          "reason": "stop",
+          "messageID": "msg_282b39112001uEIuT26ja0DOdo",
+          "sessionID": "ses_d7d4c70beffegBfwsSHz0PU0VQ",
+          "type": "step-finish",
+          "tokens": {
+            "total": 14135,
+            "input": 11088,
+            "output": 952,
+            "reasoning": 2007,
+            "cache": {
+              "write": 0,
+              "read": 88
+            }
+          },
+          "cost": 0
+        }
+      ],
+      "forbidden_events": [],
+      "invalid_event_lines": 0,
+      "session_ids": [
+        "ses_d7d4c70beffegBfwsSHz0PU0VQ"
+      ],
+      "stdout": "{\"type\":\"step_start\",\"timestamp\":1797489140780,\"sessionID\":\"ses_d7d4c70beffegBfwsSHz0PU0VQ\",\"part\":{\"id\":\"prt_282b3a427001Vwnk3kS91em8Xd\",\"messageID\":\"msg_282b39112001uEIuT26ja0DOdo\",\"sessionID\":\"ses_d7d4c70beffegBfwsSHz0PU0VQ\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1797489207211,\"sessionID\":\"ses_d7d4c70beffegBfwsSHz0PU0VQ\",\"part\":{\"id\":\"prt_282b45cb9001rxJjwJxnJ4UJms\",\"messageID\":\"msg_282b39112001uEIuT26ja0DOdo\",\"sessionID\":\"ses_d7d4c70beffegBfwsSHz0PU0VQ\",\"type\":\"text\",\"text\":\"{\\n  \\\"sample_id\\\": \\\"GM 664\\\",\\n  \\\"predicted_category\\\": \\\"D\\\",\\n  \\\"aggregated_probability\\\": 0.99575,\\n  \\\"sensors\\\": [\\n    {\\n      \\\"sensor\\\": \\\"MQ135\\\",\\n      \\\"mean_sensor_value\\\": 179.65,\\n      \\\"shap_value\\\": -0.025262193001340416,\\n      \\\"direction\\\": \\\"mengurangi\\\",\\n      \\\"rank_abs_shap\\\": 8\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ138\\\",\\n      \\\"mean_sensor_value\\\": 198.05,\\n      \\\"shap_value\\\": 0.182559862567547,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 2\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ2\\\",\\n      \\\"mean_sensor_value\\\": 402.35,\\n      \\\"shap_value\\\": 0.07321771486661126,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 6\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ3\\\",\\n      \\\"mean_sensor_value\\\": 343.03333333333336,\\n      \\\"shap_value\\\": 0.11148822832986614,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 4\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ4\\\",\\n      \\\"mean_sensor_value\\\": 67.2,\\n      \\\"shap_value\\\": 0.25873327982769895,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 1\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ5\\\",\\n      \\\"mean_sensor_value\\\": 189.15,\\n      \\\"shap_value\\\": -0.01717867088849933,\\n      \\\"direction\\\": \\\"mengurangi\\\",\\n      \\\"rank_abs_shap\\\": 9\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ6\\\",\\n      \\\"mean_sensor_value\\\": 368.73333333333335,\\n      \\\"shap_value\\\": 0.0536194431840422,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 7\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ7\\\",\\n      \\\"mean_sensor_value\\\": 115.38333333333334,\\n      \\\"shap_value\\\": 0.07808221123102428,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 5\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2602\\\",\\n      \\\"mean_sensor_value\\\": 84.91666666666667,\\n      \\\"shap_value\\\": 0.12683936038911053,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 3\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2620\\\",\\n      \\\"mean_sensor_value\\\": 411.96666666666664,\\n      \\\"shap_value\\\": 0.005768047444556686,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 10\\n    }\\n  ],\\n  \\\"top_3_sensors\\\": [\\n    \\\"MQ4\\\",\\n    \\\"MQ138\\\",\\n    \\\"TGS2602\\\"\\n  ],\\n  \\\"negative_sensors\\\": [\\n    \\\"MQ135\\\",\\n    \\\"MQ5\\\"\\n  ],\\n  \\\"aroma_verification_status\\\": \\\"not_verified\\\",\\n  \\\"explanation\\\": \\\"Untuk sampel GM 664 (analisis tingkat sampel, 60 pembacaan), model RandomForestClassifier memprediksi kategori D dengan probabilitas agregat 0.99575. Berdasarkan SHAP untuk kelas D (mean SHAP lintas pembacaan, nilai dasar 0.1478827160493827), tiga kontribusi absolut terbesar berurutan adalah MQ4 (mendukung), MQ138 (mendukung), dan TGS2602 (mendukung). Sensor dengan kontribusi negatif adalah MQ135 dan MQ5 (mengurangi), sedangkan sensor lain tidak bernilai negatif. Menurut konteks referensi, MQ4 memiliki sensitivitas tinggi terhadap metana [ID 1394]. Kontribusi positif atau negatif ini hanya menggambarkan pengaruh terhadap keluaran model untuk kelas D, bukan bukti hubungan sebab-akibat, dan sensitivitas sensor terhadap gas atau senyawa tertentu tidak membuktikan keberadaannya pada teh. Nilai rata-rata sensor bukan konsentrasi tanpa kalibrasi memadai; status verifikasi aroma: not_verified.\\\",\\n  \\\"source_ids\\\": [\\n    1394\\n  ]\\n}\",\"time\":{\"start\":1797489188025,\"end\":1797489207190}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1797489207211,\"sessionID\":\"ses_d7d4c70beffegBfwsSHz0PU0VQ\",\"part\":{\"id\":\"prt_282b4a7a0001gpHYWHQ7V9fPWk\",\"reason\":\"stop\",\"messageID\":\"msg_282b39112001uEIuT26ja0DOdo\",\"sessionID\":\"ses_d7d4c70beffegBfwsSHz0PU0VQ\",\"type\":\"step-finish\",\"tokens\":{\"total\":14135,\"input\":11088,\"output\":952,\"reasoning\":2007,\"cache\":{\"write\":0,\"read\":88}},\"cost\":0}}\r\n",
+      "json_valid": true,
+      "schema_valid": true,
+      "parsed_response": {
+        "sample_id": "GM 664",
+        "predicted_category": "D",
+        "aggregated_probability": 0.99575,
+        "sensors": [
+          {
+            "sensor": "MQ135",
+            "mean_sensor_value": 179.65,
+            "shap_value": -0.025262193001340416,
+            "direction": "mengurangi",
+            "rank_abs_shap": 8
+          },
+          {
+            "sensor": "MQ138",
+            "mean_sensor_value": 198.05,
+            "shap_value": 0.182559862567547,
+            "direction": "mendukung",
+            "rank_abs_shap": 2
+          },
+          {
+            "sensor": "MQ2",
+            "mean_sensor_value": 402.35,
+            "shap_value": 0.07321771486661126,
+            "direction": "mendukung",
+            "rank_abs_shap": 6
+          },
+          {
+            "sensor": "MQ3",
+            "mean_sensor_value": 343.03333333333336,
+            "shap_value": 0.11148822832986614,
+            "direction": "mendukung",
+            "rank_abs_shap": 4
+          },
+          {
+            "sensor": "MQ4",
+            "mean_sensor_value": 67.2,
+            "shap_value": 0.25873327982769895,
+            "direction": "mendukung",
+            "rank_abs_shap": 1
+          },
+          {
+            "sensor": "MQ5",
+            "mean_sensor_value": 189.15,
+            "shap_value": -0.01717867088849933,
+            "direction": "mengurangi",
+            "rank_abs_shap": 9
+          },
+          {
+            "sensor": "MQ6",
+            "mean_sensor_value": 368.73333333333335,
+            "shap_value": 0.0536194431840422,
+            "direction": "mendukung",
+            "rank_abs_shap": 7
+          },
+          {
+            "sensor": "MQ7",
+            "mean_sensor_value": 115.38333333333334,
+            "shap_value": 0.07808221123102428,
+            "direction": "mendukung",
+            "rank_abs_shap": 5
+          },
+          {
+            "sensor": "TGS2602",
+            "mean_sensor_value": 84.91666666666667,
+            "shap_value": 0.12683936038911053,
+            "direction": "mendukung",
+            "rank_abs_shap": 3
+          },
+          {
+            "sensor": "TGS2620",
+            "mean_sensor_value": 411.96666666666664,
+            "shap_value": 0.005768047444556686,
+            "direction": "mendukung",
+            "rank_abs_shap": 10
+          }
+        ],
+        "top_3_sensors": [
+          "MQ4",
+          "MQ138",
+          "TGS2602"
+        ],
+        "negative_sensors": [
+          "MQ135",
+          "MQ5"
+        ],
+        "aroma_verification_status": "not_verified",
+        "explanation": "Untuk sampel GM 664 (analisis tingkat sampel, 60 pembacaan), model RandomForestClassifier memprediksi kategori D dengan probabilitas agregat 0.99575. Berdasarkan SHAP untuk kelas D (mean SHAP lintas pembacaan, nilai dasar 0.1478827160493827), tiga kontribusi absolut terbesar berurutan adalah MQ4 (mendukung), MQ138 (mendukung), dan TGS2602 (mendukung). Sensor dengan kontribusi negatif adalah MQ135 dan MQ5 (mengurangi), sedangkan sensor lain tidak bernilai negatif. Menurut konteks referensi, MQ4 memiliki sensitivitas tinggi terhadap metana [ID 1394]. Kontribusi positif atau negatif ini hanya menggambarkan pengaruh terhadap keluaran model untuk kelas D, bukan bukti hubungan sebab-akibat, dan sensitivitas sensor terhadap gas atau senyawa tertentu tidak membuktikan keberadaannya pada teh. Nilai rata-rata sensor bukan konsentrasi tanpa kalibrasi memadai; status verifikasi aroma: not_verified.",
+        "source_ids": [
+          1394
+        ]
+      },
+      "schema_errors": [],
+      "latency_seconds": 72.8371428999817,
+      "finished_utc": "2026-12-17T06:33:27.500038+00:00"
+    }
+  ]
+}

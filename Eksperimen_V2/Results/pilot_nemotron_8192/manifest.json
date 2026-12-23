@@ -1,0 +1,54 @@
+{
+  "version": "2.0-pilot.2",
+  "script_sha256": "7959e64c53377e69d7a5dc83a0960468137bbd21bdd08e6ecc6a28fb509ada87",
+  "phase": "pilot",
+  "hashes": {
+    "input": "33c24f218620fe79802e425ff5ea67be725887aba1b960bbd6abdee14ab925e5",
+    "truth": "3b7a8e7c0e67127314a243a84010706e30ee6e9919d389415b50c4737aa20011",
+    "validation": "ab1988cb0dde7796baab2e1652f663ca3bc2095f62207ab3af5b362ba6f75f87",
+    "rag": "a783508d983c7c1e5ff243b3371954f6336ec9a3b35ab526d3bc35ad4ae6b20a",
+    "rag_manifest": "1def1852a3e1f26eff4fa1356746216c684db901c36382f2eb71b62e7ad60e26",
+    "prompt": "266f1f164ffbe92d185a1c6ab7293ace14e6d9eee122ba40821ac9c59011c356",
+    "metrics": "d2afa69874787dd3c0685939c7276878fec83434884b6b4d12de98dbe12e6a94"
+  },
+  "rag_prompt_sha256": "4cb302c6a2570abd49a5a033cda8813ffbe3eb10bda98dc0bf24f5d43d69a723",
+  "data_status": "provisional_for_pilot_only_until_aggregation_and_classifier_final",
+  "seed": 42,
+  "timeout_seconds": 300,
+  "pacing_seconds": 4,
+  "opencode_version": "1.19.6",
+  "opencode_settings": {
+    "pure": true,
+    "agent": "default",
+    "title": "explicit",
+    "prompt_transport": "stdin",
+    "tool_policy": "reject_observed_tool_events_not_sandbox",
+    "sampling": "provider defaults",
+    "max_tokens": "provider defaults"
+  },
+  "openrouter_settings": {
+    "max_tokens": 8192,
+    "sampling": "provider defaults",
+    "allow_same_model_fallbacks": true,
+    "zero_price_cap": true
+  },
+  "ack_data_and_audit": true,
+  "nemotron_only": true,
+  "jobs": [
+    {
+      "job_id": "nemotron-3-ultra-550b-a55b_free__GM_664__r1",
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "sample_id": "GM 664",
+      "repeat": 1,
+      "scenario": "with_shap"
+    }
+  ],
+  "prompt_hashes": {
+    "PEONY": "534316922cea585cd7d0a2f99088013ae016ba91b10a25f2894403ff35b225e4",
+    "GM 657": "bf4a5fbed73b500a974047f1179b515ec3f8b1f7bd4d3f933bbb1e36f645cb27",
+    "GM 664": "8fd4f60609bee28c5226920a892989fd50220f4bbcfac7c9080a42a6886ec9d8",
+    "GM+TR 650": "1b2b3c4d03003677068408537a4c07a552a068a734fc57dc4b9b4dc1447365ae",
+    "GM 672": "ec2b6d9d3a60f888944902de337ad78fb150c79049ec5b4f147273fcccd8a061"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "phase": "pilot",
+  "data_status": "provisional_for_pilot_only_until_aggregation_and_classifier_final",
+  "scheduled": 5,
+  "observed_attempts": 6,
+  "first_attempt_valid": 4,
+  "final_valid": 5,
+  "attempt_statuses": {
+    "success": 5,
+    "provider_error": 1
+  },
+  "final_statuses": {
+    "success": 5
+  },
+  "narrative_HR": null,
+  "narrative_NC": null,
+  "warning": "Diagnostic only; narrative segmentation, NC, independent audit and final eligibility not calculated. Pilot mixes 4096 initial and 8192 retry for Nemotron; do not treat as identical settings. Main requires final protocol and validated ground truth. No definitive winner."
+}

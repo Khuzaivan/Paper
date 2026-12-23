@@ -1,0 +1,33 @@
+{
+  "status": "provisional_mean_before_rf_pending_session_and_classifier_confirmation",
+  "source_hashes_sha256": {
+    "Dataset e-nose 10 gas sensors (1).xlsx": "193d84679016e3319f7f16819c8d40a2b10b27795117c3f23b5d3871ba706edc",
+    "sample_selection_v2.json": "1c4c1ff8f198e2deb9f2e581eb3dce2ea28f08bdab5f380f4d2fd3eebde63849",
+    "prompt_with_shap_v2.txt": "266f1f164ffbe92d185a1c6ab7293ace14e6d9eee122ba40821ac9c59011c356"
+  },
+  "output_hashes_sha256": {
+    "ground_truth_v2.json": "edbb1ff39f90248da92170fe7ddc199cff94b87bad41d6657d0e077cc5c243c0",
+    "prompt_with_shap_v2.txt": "e84ed9a700bfd2c33de10bf47d3651d6d96b19be1d4957e530b25b769ad16f33",
+    "input_with_shap_v2.json": "dc8fef567201245c97a64f0216661178815b0faf916f120c18d475572e44c28d",
+    "aggregated_test.csv": "120e8ae2c81685294071c7420a6469620a18dc0b96b3af469eda97502cd15932",
+    "ground_truth_all27_aggregated.json": "43150e1487fb13fd91aca5c3496b1725bff871756c14923d96f395b8c2082084",
+    "aggregated_train.csv": "8885c2c0b8c351cc87fac7bdd6f9634a79a63a2029b1ad7c6b083fff553e5894",
+    "aggregation_report.json": "1fa4bb1fd8be6f4fc6b4e88073655160ac4148bb139e11bd4e3a37dcd1dc3e23"
+  },
+  "sample_count": 5,
+  "sensor_count_per_sample": 10,
+  "readings_total": 300,
+  "aggregation": "shap_on_mean_sensor_row",
+  "validation": {
+    "additivity_checks_all_samples_all_classes": 135,
+    "max_additivity_absolute_error": 5.551115123125783e-16,
+    "negative_shap_count_selected": 2
+  },
+  "limitations": [
+    "Mean aggregation discards within-session dynamics; confirm aggregation rule with supervisor/Noval.",
+    "Only 27 tea codes, all overlap across sessions.",
+    "RF is provisional baseline; selected samples remain unchanged to avoid post-hoc selection by performance.",
+    "No chemical verification; no API or LLM experiment performed.",
+    "Old pilot is not comparable with these inputs; keep separate."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "phase": "supplement_hy4",
+  "data_status": "provisional_mean_before_rf_pending_session_and_classifier_confirmation",
+  "posthoc": true,
+  "original_main_scheduled": 75,
+  "original_main_attempts": 75,
+  "original_main_statuses": {
+    "success": 59,
+    "provider_error": 15,
+    "tool_event_violation": 1
+  },
+  "hy4_scheduled": 15,
+  "hy4_attempts": 15,
+  "hy4_valid": 15,
+  "hy4_statuses": {
+    "success": 15
+  },
+  "main_plus_hy4_scheduled": 90,
+  "main_plus_hy4_attempts": 90,
+  "main_plus_hy4_valid": 74,
+  "exploratory_comparison_scheduled": 75,
+  "exploratory_comparison_valid": 74,
+  "all_hy4_jobs_attempted": true,
+  "automatic_ranking_available": true,
+  "narrative_subset_scheduled": 25,
+  "narrative_subset_valid": 24,
+  "narrative_HR": null,
+  "narrative_NC": null,
+  "excluded_prior_flint_supplement": "reported 2 success, 2 output_truncated, 1 interrupted, 10 not attempted; archive separate",
+  "warning": "Posthoc comparison of 4 original configurations + HY4. Nemotron original failures retained in main-plus-HY4 files; abandoned Flint supplement archived separately, not counted in these denominators. No final winner; provisional data, narrative and independent review pending. Do not call this a preregistered five-model result."
+}

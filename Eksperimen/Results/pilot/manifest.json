@@ -1,0 +1,211 @@
+{
+  "phase": "pilot",
+  "models": [
+    "opencode/big-pickle",
+    "opencode/nemotron-3.5-lightning-free",
+    "opencode/hy4-flash-free",
+    "opencode/flint-40b-free",
+    "opencode/seaglass-alpha-free"
+  ],
+  "seed": 42,
+  "config": {
+    "version": "0.2",
+    "agent": "default",
+    "custom_permission": false,
+    "workspace": "temporary",
+    "tool_policy": "reject_observed_tool_events",
+    "prompt_transport": "stdin"
+  },
+  "context_sha256": "4cb302c6a2570abd49a5a033cda8813ffbe3eb10bda98dc0bf24f5d43d69a723",
+  "templates_sha256": {
+    "without_shap": "230950682e5dad6e75b73b58806339e2f3f6c823d8379a5a85e8296fd9c576ec",
+    "with_shap": "230950682e5dad6e75b73b58806339e2f3f6c823d8379a5a85e8296fd9c576ec"
+  },
+  "data_sha256": {
+    "without_shap": "68c97cf037466fda01aad89d080c0545f14c35262b9302812f8f5812e696db2b",
+    "with_shap": "c06b84f552c47f2fda4cd677d3a1fe86f4a6a725e9fff6741c5eb218d038ba74"
+  },
+  "timeout": 300,
+  "jobs": [
+    [
+      "opencode/flint-40b-free",
+      "without_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/hy4-flash-free",
+      "without_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/nemotron-3.5-lightning-free",
+      "with_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/seaglass-alpha-free",
+      "without_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/flint-40b-free",
+      "with_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/nemotron-3.5-lightning-free",
+      "without_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/big-pickle",
+      "with_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/hy4-flash-free",
+      "without_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/nemotron-3.5-lightning-free",
+      "with_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/hy4-flash-free",
+      "with_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/nemotron-3.5-lightning-free",
+      "with_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/seaglass-alpha-free",
+      "without_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/seaglass-alpha-free",
+      "with_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/flint-40b-free",
+      "with_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/hy4-flash-free",
+      "with_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/seaglass-alpha-free",
+      "with_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/big-pickle",
+      "without_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/hy4-flash-free",
+      "without_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/flint-40b-free",
+      "without_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/big-pickle",
+      "without_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/hy4-flash-free",
+      "with_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/seaglass-alpha-free",
+      "with_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/big-pickle",
+      "with_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/seaglass-alpha-free",
+      "without_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/nemotron-3.5-lightning-free",
+      "without_shap",
+      "GM 651",
+      1
+    ],
+    [
+      "opencode/nemotron-3.5-lightning-free",
+      "without_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/flint-40b-free",
+      "with_shap",
+      "GM 654",
+      1
+    ],
+    [
+      "opencode/big-pickle",
+      "without_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/big-pickle",
+      "with_shap",
+      "GM 646",
+      1
+    ],
+    [
+      "opencode/flint-40b-free",
+      "without_shap",
+      "GM 654",
+      1
+    ]
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "job": {
+    "job_id": "iceman-free__PEONY__r1",
+    "provider": "OpenCode",
+    "model": "opencode/iceman-free",
+    "sample_id": "PEONY",
+    "repeat": 1,
+    "scenario": "with_shap"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "success",
+      "started_utc": "2026-12-17T07:14:00.278001+00:00",
+      "prompt_sha256": "9d3f7bb8271d4b3550848cd7061c3bfc7311e500d23f569d6f77a5eb79aaf818",
+      "raw_response": "{\n  \"sample_id\": \"PEONY\",\n  \"predicted_category\": \"A\",\n  \"aggregated_probability\": 0.705,\n  \"sensors\": [\n    {\n      \"sensor\": \"MQ135\",\n      \"mean_sensor_value\": 185.63333333333333,\n      \"shap_value\": 0.03356819122942905,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 5\n    },\n    {\n      \"sensor\": \"MQ138\",\n      \"mean_sensor_value\": 215.41666666666666,\n      \"shap_value\": 0.03913729686500516,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 4\n    },\n    {\n      \"sensor\": \"MQ2\",\n      \"mean_sensor_value\": 394.4166666666667,\n      \"shap_value\": 0.11645210557734972,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 2\n    },\n    {\n      \"sensor\": \"MQ3\",\n      \"mean_sensor_value\": 326.8,\n      \"shap_value\": -0.01586059346080868,\n      \"direction\": \"mengurangi\",\n      \"rank_abs_shap\": 10\n    },\n    {\n      \"sensor\": \"MQ4\",\n      \"mean_sensor_value\": 98.93333333333334,\n      \"shap_value\": 0.025315018928906682,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 6\n    },\n    {\n      \"sensor\": \"MQ5\",\n      \"mean_sensor_value\": 195.83333333333334,\n      \"shap_value\": 0.01948091299433494,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 8\n    },\n    {\n      \"sensor\": \"MQ6\",\n      \"mean_sensor_value\": 359.68333333333334,\n      \"shap_value\": 0.09476447318538482,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 3\n    },\n    {\n      \"sensor\": \"MQ7\",\n      \"mean_sensor_value\": 132.28333333333333,\n      \"shap_value\": 0.021335185424620526,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 7\n    },\n    {\n      \"sensor\": \"TGS2602\",\n      \"mean_sensor_value\": 108.73333333333333,\n      \"shap_value\": 0.016990443522294958,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 9\n    },\n    {\n      \"sensor\": \"TGS2620\",\n      \"mean_sensor_value\": 408.26666666666665,\n      \"shap_value\": 0.23687252128903843,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 1\n    }\n  ],\n  \"top_3_sensors\": [\n    \"TGS2620\",\n    \"MQ2\",\n    \"MQ6\"\n  ],\n  \"negative_sensors\": [\n    \"MQ3\"\n  ],\n  \"aroma_verification_status\": \"not_verified\",\n  \"explanation\": \"Model RandomForestClassifier memprediksi sampel PEONY sebagai kategori A dengan probabilitas agregat 0,705 pada satu baris rata-rata 60 pembacaan (bukan bukti kategori benar atau komposisi aroma). Tiga kontribusi absolut SHAP terbesar terhadap kelas A: TGS2620 (0,2369; mendukung), MQ2 (0,1165; mendukung), dan MQ6 (0,0948; mendukung). Sensor dengan kontribusi negatif hanya MQ3 (-0,0159; mengurangi). Referensi: TGS2620 sensitif terhadap VOC/gas berbau [ID 1870], MQ2 terhadap gas mudah terbakar termasuk asap [ID 1362], dan MQ6 terhadap LPG/propana [ID 1409]. SHAP menunjukkan kontribusi pada keluaran model, bukan sebab-akibat; sensitivitas sensor tidak membuktikan senyawa pada sampel, nilai bukan konsentrasi tanpa kalibrasi. Verifikasi aroma: not_verified.\",\n  \"source_ids\": [\n    1362,\n    1409,\n    1870\n  ]\n}",
+      "returncode": 0,
+      "step_finishes": [
+        {
+          "id": "prt_282dabf7d001YL3ETdcDU35C7y",
+          "reason": "stop",
+          "messageID": "msg_282d9cc880017T4pGYYI8Vgi3M",
+          "sessionID": "ses_d7d26350fffeUk8QvfbDhFIDkR",
+          "type": "step-finish",
+          "tokens": {
+            "total": 15136,
+            "input": 7050,
+            "output": 960,
+            "reasoning": 3030,
+            "cache": {
+              "write": 0,
+              "read": 4096
+            }
+          },
+          "cost": 0
+        }
+      ],
+      "forbidden_events": [],
+      "invalid_event_lines": 0,
+      "session_ids": [
+        "ses_d7d26350fffeUk8QvfbDhFIDkR"
+      ],
+      "stdout": "{\"type\":\"step_start\",\"timestamp\":1797491642960,\"sessionID\":\"ses_d7d26350fffeUk8QvfbDhFIDkR\",\"part\":{\"id\":\"prt_282d9d24e001djDzCxFoRYQKc5\",\"messageID\":\"msg_282d9cc880017T4pGYYI8Vgi3M\",\"sessionID\":\"ses_d7d26350fffeUk8QvfbDhFIDkR\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1797491703688,\"sessionID\":\"ses_d7d26350fffeUk8QvfbDhFIDkR\",\"part\":{\"id\":\"prt_282da9651001zxNxXuKflB9lIt\",\"messageID\":\"msg_282d9cc880017T4pGYYI8Vgi3M\",\"sessionID\":\"ses_d7d26350fffeUk8QvfbDhFIDkR\",\"type\":\"text\",\"text\":\"{\\n  \\\"sample_id\\\": \\\"PEONY\\\",\\n  \\\"predicted_category\\\": \\\"A\\\",\\n  \\\"aggregated_probability\\\": 0.705,\\n  \\\"sensors\\\": [\\n    {\\n      \\\"sensor\\\": \\\"MQ135\\\",\\n      \\\"mean_sensor_value\\\": 185.63333333333333,\\n      \\\"shap_value\\\": 0.03356819122942905,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 5\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ138\\\",\\n      \\\"mean_sensor_value\\\": 215.41666666666666,\\n      \\\"shap_value\\\": 0.03913729686500516,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 4\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ2\\\",\\n      \\\"mean_sensor_value\\\": 394.4166666666667,\\n      \\\"shap_value\\\": 0.11645210557734972,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 2\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ3\\\",\\n      \\\"mean_sensor_value\\\": 326.8,\\n      \\\"shap_value\\\": -0.01586059346080868,\\n      \\\"direction\\\": \\\"mengurangi\\\",\\n      \\\"rank_abs_shap\\\": 10\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ4\\\",\\n      \\\"mean_sensor_value\\\": 98.93333333333334,\\n      \\\"shap_value\\\": 0.025315018928906682,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 6\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ5\\\",\\n      \\\"mean_sensor_value\\\": 195.83333333333334,\\n      \\\"shap_value\\\": 0.01948091299433494,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 8\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ6\\\",\\n      \\\"mean_sensor_value\\\": 359.68333333333334,\\n      \\\"shap_value\\\": 0.09476447318538482,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 3\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ7\\\",\\n      \\\"mean_sensor_value\\\": 132.28333333333333,\\n      \\\"shap_value\\\": 0.021335185424620526,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 7\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2602\\\",\\n      \\\"mean_sensor_value\\\": 108.73333333333333,\\n      \\\"shap_value\\\": 0.016990443522294958,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 9\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2620\\\",\\n      \\\"mean_sensor_value\\\": 408.26666666666665,\\n      \\\"shap_value\\\": 0.23687252128903843,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 1\\n    }\\n  ],\\n  \\\"top_3_sensors\\\": [\\n    \\\"TGS2620\\\",\\n    \\\"MQ2\\\",\\n    \\\"MQ6\\\"\\n  ],\\n  \\\"negative_sensors\\\": [\\n    \\\"MQ3\\\"\\n  ],\\n  \\\"aroma_verification_status\\\": \\\"not_verified\\\",\\n  \\\"explanation\\\": \\\"Model RandomForestClassifier memprediksi sampel PEONY sebagai kategori A dengan probabilitas agregat 0,705 pada satu baris rata-rata 60 pembacaan (bukan bukti kategori benar atau komposisi aroma). Tiga kontribusi absolut SHAP terbesar terhadap kelas A: TGS2620 (0,2369; mendukung), MQ2 (0,1165; mendukung), dan MQ6 (0,0948; mendukung). Sensor dengan kontribusi negatif hanya MQ3 (-0,0159; mengurangi). Referensi: TGS2620 sensitif terhadap VOC/gas berbau [ID 1870], MQ2 terhadap gas mudah terbakar termasuk asap [ID 1362], dan MQ6 terhadap LPG/propana [ID 1409]. SHAP menunjukkan kontribusi pada keluaran model, bukan sebab-akibat; sensitivitas sensor tidak membuktikan senyawa pada sampel, nilai bukan konsentrasi tanpa kalibrasi. Verifikasi aroma: not_verified.\\\",\\n  \\\"source_ids\\\": [\\n    1362,\\n    1409,\\n    1870\\n  ]\\n}\",\"time\":{\"start\":1797491693137,\"end\":1797491703667}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1797491703688,\"sessionID\":\"ses_d7d26350fffeUk8QvfbDhFIDkR\",\"part\":{\"id\":\"prt_282dabf7d001YL3ETdcDU35C7y\",\"reason\":\"stop\",\"messageID\":\"msg_282d9cc880017T4pGYYI8Vgi3M\",\"sessionID\":\"ses_d7d26350fffeUk8QvfbDhFIDkR\",\"type\":\"step-finish\",\"tokens\":{\"total\":15136,\"input\":7050,\"output\":960,\"reasoning\":3030,\"cache\":{\"write\":0,\"read\":4096}},\"cost\":0}}\r\n",
+      "json_valid": true,
+      "schema_valid": true,
+      "parsed_response": {
+        "sample_id": "PEONY",
+        "predicted_category": "A",
+        "aggregated_probability": 0.705,
+        "sensors": [
+          {
+            "sensor": "MQ135",
+            "mean_sensor_value": 185.63333333333333,
+            "shap_value": 0.03356819122942905,
+            "direction": "mendukung",
+            "rank_abs_shap": 5
+          },
+          {
+            "sensor": "MQ138",
+            "mean_sensor_value": 215.41666666666666,
+            "shap_value": 0.03913729686500516,
+            "direction": "mendukung",
+            "rank_abs_shap": 4
+          },
+          {
+            "sensor": "MQ2",
+            "mean_sensor_value": 394.4166666666667,
+            "shap_value": 0.11645210557734972,
+            "direction": "mendukung",
+            "rank_abs_shap": 2
+          },
+          {
+            "sensor": "MQ3",
+            "mean_sensor_value": 326.8,
+            "shap_value": -0.01586059346080868,
+            "direction": "mengurangi",
+            "rank_abs_shap": 10
+          },
+          {
+            "sensor": "MQ4",
+            "mean_sensor_value": 98.93333333333334,
+            "shap_value": 0.025315018928906682,
+            "direction": "mendukung",
+            "rank_abs_shap": 6
+          },
+          {
+            "sensor": "MQ5",
+            "mean_sensor_value": 195.83333333333334,
+            "shap_value": 0.01948091299433494,
+            "direction": "mendukung",
+            "rank_abs_shap": 8
+          },
+          {
+            "sensor": "MQ6",
+            "mean_sensor_value": 359.68333333333334,
+            "shap_value": 0.09476447318538482,
+            "direction": "mendukung",
+            "rank_abs_shap": 3
+          },
+          {
+            "sensor": "MQ7",
+            "mean_sensor_value": 132.28333333333333,
+            "shap_value": 0.021335185424620526,
+            "direction": "mendukung",
+            "rank_abs_shap": 7
+          },
+          {
+            "sensor": "TGS2602",
+            "mean_sensor_value": 108.73333333333333,
+            "shap_value": 0.016990443522294958,
+            "direction": "mendukung",
+            "rank_abs_shap": 9
+          },
+          {
+            "sensor": "TGS2620",
+            "mean_sensor_value": 408.26666666666665,
+            "shap_value": 0.23687252128903843,
+            "direction": "mendukung",
+            "rank_abs_shap": 1
+          }
+        ],
+        "top_3_sensors": [
+          "TGS2620",
+          "MQ2",
+          "MQ6"
+        ],
+        "negative_sensors": [
+          "MQ3"
+        ],
+        "aroma_verification_status": "not_verified",
+        "explanation": "Model RandomForestClassifier memprediksi sampel PEONY sebagai kategori A dengan probabilitas agregat 0,705 pada satu baris rata-rata 60 pembacaan (bukan bukti kategori benar atau komposisi aroma). Tiga kontribusi absolut SHAP terbesar terhadap kelas A: TGS2620 (0,2369; mendukung), MQ2 (0,1165; mendukung), dan MQ6 (0,0948; mendukung). Sensor dengan kontribusi negatif hanya MQ3 (-0,0159; mengurangi). Referensi: TGS2620 sensitif terhadap VOC/gas berbau [ID 1870], MQ2 terhadap gas mudah terbakar termasuk asap [ID 1362], dan MQ6 terhadap LPG/propana [ID 1409]. SHAP menunjukkan kontribusi pada keluaran model, bukan sebab-akibat; sensitivitas sensor tidak membuktikan senyawa pada sampel, nilai bukan konsentrasi tanpa kalibrasi. Verifikasi aroma: not_verified.",
+        "source_ids": [
+          1362,
+          1409,
+          1870
+        ]
+      },
+      "schema_errors": [],
+      "latency_seconds": 63.72491530000116,
+      "finished_utc": "2026-12-17T07:15:04.010123+00:00"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "exploratory_posthoc; provisional_mean_before_rf; draft narrative; not human validated",
+  "source_sha256": {
+    "exploratory_comparison_five.csv": "aa9e74fdc99a302322a03f5273e445a221ac8030d23920031af9b2e473424f1c",
+    "Narrative_Audit_HY4_Draft.zip": "5e52bf5377083522daf41dcc3168769ef50ae71bb85c936014af7652fa5e2c3d",
+    "audit_key_private.csv": "475c4ecae9e6332de72961953413f59a41f2c008d84b357295c171b687b0ddb4"
+  },
+  "output_sha256": "6212ad8717bcc3e858b0a376d79823ca0f44f2fd5836736b457aaf97764617d2",
+  "structured_total_scheduled": 75,
+  "structured_total_valid": 74,
+  "narrative_scheduled": 25,
+  "narrative_valid": 24,
+  "narrative_claim_counts": {
+    "S": 611,
+    "C": 0,
+    "U": 3,
+    "X": 4
+  },
+  "checks": [
+    "one-to-one exact audit IDs, samples, models, repeats",
+    "claim counts match frozen draft",
+    "source evidence hashes match",
+    "structured HR and success rate arithmetic",
+    "automatic ranking preserved",
+    "original CSV values unchanged",
+    "narrative draft columns separate; validated HR/NC remain empty"
+  ],
+  "scope": "Summary-CSV and frozen audit validation, not raw-output re-evaluation. Do not share with blind reviewers.",
+  "script_sha256": "3d939b477dced0feda040b4e629910cf22430c54451aa6c6b63ee83680010b91"
+}

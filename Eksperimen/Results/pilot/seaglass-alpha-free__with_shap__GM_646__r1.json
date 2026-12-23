@@ -1,0 +1,125 @@
+{
+  "model": "opencode/seaglass-alpha-free",
+  "started_utc": "2026-12-07T06:13:51.083373+00:00",
+  "latency_seconds": 103.23081599999568,
+  "returncode": 0,
+  "status": "ok",
+  "raw_response": "{\"sample_id\":\"GM 646\",\"predicted_category\":\"E\",\"aggregated_probability\":0.8119166666666665,\"sensors\":[{\"sensor\":\"MQ135\",\"mean_sensor_value\":172.1,\"shap_value\":0.0887027607167543,\"direction\":\"mendukung\",\"rank_abs_shap\":3},{\"sensor\":\"MQ138\",\"mean_sensor_value\":226.9,\"shap_value\":0.08957630474822625,\"direction\":\"mendukung\",\"rank_abs_shap\":2},{\"sensor\":\"MQ2\",\"mean_sensor_value\":383.71666666666664,\"shap_value\":0.11289870537111377,\"direction\":\"mendukung\",\"rank_abs_shap\":1},{\"sensor\":\"MQ3\",\"mean_sensor_value\":312.4166666666667,\"shap_value\":0.08551037899031473,\"direction\":\"mendukung\",\"rank_abs_shap\":4},{\"sensor\":\"MQ4\",\"mean_sensor_value\":104.9,\"shap_value\":0.06175914717234991,\"direction\":\"mendukung\",\"rank_abs_shap\":5},{\"sensor\":\"MQ5\",\"mean_sensor_value\":187.4,\"shap_value\":0.01397920470739762,\"direction\":\"mendukung\",\"rank_abs_shap\":9},{\"sensor\":\"MQ6\",\"mean_sensor_value\":354.71666666666664,\"shap_value\":0.025000081683258776,\"direction\":\"mendukung\",\"rank_abs_shap\":7},{\"sensor\":\"MQ7\",\"mean_sensor_value\":133.18333333333334,\"shap_value\":0.020948190581028817,\"direction\":\"mendukung\",\"rank_abs_shap\":8},{\"sensor\":\"TGS2602\",\"mean_sensor_value\":115.1,\"shap_value\":0.049595794300251426,\"direction\":\"mendukung\",\"rank_abs_shap\":6},{\"sensor\":\"TGS2620\",\"mean_sensor_value\":415.75,\"shap_value\":0.004353505803378706,\"direction\":\"mendukung\",\"rank_abs_shap\":10}],\"top_3_sensors\":[\"MQ2\",\"MQ138\",\"MQ135\"],\"negative_sensors\":[],\"aroma_verification_status\":\"not_verified\",\"explanation\":\"Prediksi model untuk sampel GM 646 adalah kategori E dengan probabilitas agregat 0.8119166666666665 pada skala 0-1, bukan persen; ini bukan penentuan ulang kategori atau bukti kebenaran prediksi. Untuk kelas E yang dijelaskan, semua sensor memiliki SHAP positif sehingga mendukung, tanpa sensor pengurang. Tiga sensor dengan nilai absolut SHAP terbesar berurutan adalah MQ2, MQ138, dan MQ135. Kontribusi SHAP bukan hubungan sebab-akibat, nilai sensor bukan konsentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa pada sampel. Status aroma_verification adalah not_verified; tidak ada verifikasi independen aroma atau senyawa.\",\"source_ids\":[]}",
+  "parsed_response": {
+    "sample_id": "GM 646",
+    "predicted_category": "E",
+    "aggregated_probability": 0.8119166666666665,
+    "sensors": [
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 172.1,
+        "shap_value": 0.0887027607167543,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 226.9,
+        "shap_value": 0.08957630474822625,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 383.71666666666664,
+        "shap_value": 0.11289870537111377,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 312.4166666666667,
+        "shap_value": 0.08551037899031473,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 104.9,
+        "shap_value": 0.06175914717234991,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 187.4,
+        "shap_value": 0.01397920470739762,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 354.71666666666664,
+        "shap_value": 0.025000081683258776,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 133.18333333333334,
+        "shap_value": 0.020948190581028817,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 115.1,
+        "shap_value": 0.049595794300251426,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 415.75,
+        "shap_value": 0.004353505803378706,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "MQ138",
+      "MQ135"
+    ],
+    "negative_sensors": [],
+    "aroma_verification_status": "not_verified",
+    "explanation": "Prediksi model untuk sampel GM 646 adalah kategori E dengan probabilitas agregat 0.8119166666666665 pada skala 0-1, bukan persen; ini bukan penentuan ulang kategori atau bukti kebenaran prediksi. Untuk kelas E yang dijelaskan, semua sensor memiliki SHAP positif sehingga mendukung, tanpa sensor pengurang. Tiga sensor dengan nilai absolut SHAP terbesar berurutan adalah MQ2, MQ138, dan MQ135. Kontribusi SHAP bukan hubungan sebab-akibat, nilai sensor bukan konsentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa pada sampel. Status aroma_verification adalah not_verified; tidak ada verifikasi independen aroma atau senyawa.",
+    "source_ids": []
+  },
+  "step_finishes": [
+    {
+      "id": "prt_24f24aec9001PuSlBlsfHcsK1l",
+      "reason": "stop",
+      "messageID": "msg_24f23286500142LHd0bd08cFgL",
+      "sessionID": "ses_db0dcdb9dffev1YaJoPjCBcELS",
+      "type": "step-finish",
+      "tokens": {
+        "total": 36275,
+        "input": 6829,
+        "output": 1017,
+        "reasoning": 9485,
+        "cache": {
+          "write": 0,
+          "read": 18944
+        }
+      },
+      "cost": 0
+    }
+  ],
+  "session_ids": [
+    "ses_db0dcdb9dffev1YaJoPjCBcELS"
+  ],
+  "stdout": "{\"type\":\"step_start\",\"timestamp\":1796624036714,\"sessionID\":\"ses_db0dcdb9dffev1YaJoPjCBcELS\",\"part\":{\"id\":\"prt_24f233361001i7N3eGdoKJojQp\",\"messageID\":\"msg_24f23286500142LHd0bd08cFgL\",\"sessionID\":\"ses_db0dcdb9dffev1YaJoPjCBcELS\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1796624133872,\"sessionID\":\"ses_db0dcdb9dffev1YaJoPjCBcELS\",\"part\":{\"id\":\"prt_24f248d670017kFWPjnR6nFZFt\",\"messageID\":\"msg_24f23286500142LHd0bd08cFgL\",\"sessionID\":\"ses_db0dcdb9dffev1YaJoPjCBcELS\",\"type\":\"text\",\"text\":\"{\\\"sample_id\\\":\\\"GM 646\\\",\\\"predicted_category\\\":\\\"E\\\",\\\"aggregated_probability\\\":0.8119166666666665,\\\"sensors\\\":[{\\\"sensor\\\":\\\"MQ135\\\",\\\"mean_sensor_value\\\":172.1,\\\"shap_value\\\":0.0887027607167543,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":3},{\\\"sensor\\\":\\\"MQ138\\\",\\\"mean_sensor_value\\\":226.9,\\\"shap_value\\\":0.08957630474822625,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":2},{\\\"sensor\\\":\\\"MQ2\\\",\\\"mean_sensor_value\\\":383.71666666666664,\\\"shap_value\\\":0.11289870537111377,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":1},{\\\"sensor\\\":\\\"MQ3\\\",\\\"mean_sensor_value\\\":312.4166666666667,\\\"shap_value\\\":0.08551037899031473,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":4},{\\\"sensor\\\":\\\"MQ4\\\",\\\"mean_sensor_value\\\":104.9,\\\"shap_value\\\":0.06175914717234991,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":5},{\\\"sensor\\\":\\\"MQ5\\\",\\\"mean_sensor_value\\\":187.4,\\\"shap_value\\\":0.01397920470739762,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":9},{\\\"sensor\\\":\\\"MQ6\\\",\\\"mean_sensor_value\\\":354.71666666666664,\\\"shap_value\\\":0.025000081683258776,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":7},{\\\"sensor\\\":\\\"MQ7\\\",\\\"mean_sensor_value\\\":133.18333333333334,\\\"shap_value\\\":0.020948190581028817,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":8},{\\\"sensor\\\":\\\"TGS2602\\\",\\\"mean_sensor_value\\\":115.1,\\\"shap_value\\\":0.049595794300251426,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":6},{\\\"sensor\\\":\\\"TGS2620\\\",\\\"mean_sensor_value\\\":415.75,\\\"shap_value\\\":0.004353505803378706,\\\"direction\\\":\\\"mendukung\\\",\\\"rank_abs_shap\\\":10}],\\\"top_3_sensors\\\":[\\\"MQ2\\\",\\\"MQ138\\\",\\\"MQ135\\\"],\\\"negative_sensors\\\":[],\\\"aroma_verification_status\\\":\\\"not_verified\\\",\\\"explanation\\\":\\\"Prediksi model untuk sampel GM 646 adalah kategori E dengan probabilitas agregat 0.8119166666666665 pada skala 0-1, bukan persen; ini bukan penentuan ulang kategori atau bukti kebenaran prediksi. Untuk kelas E yang dijelaskan, semua sensor memiliki SHAP positif sehingga mendukung, tanpa sensor pengurang. Tiga sensor dengan nilai absolut SHAP terbesar berurutan adalah MQ2, MQ138, dan MQ135. Kontribusi SHAP bukan hubungan sebab-akibat, nilai sensor bukan konsentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa pada sampel. Status aroma_verification adalah not_verified; tidak ada verifikasi independen aroma atau senyawa.\\\",\\\"source_ids\\\":[]}\",\"time\":{\"start\":1796624125287,\"end\":1796624133800}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1796624133872,\"sessionID\":\"ses_db0dcdb9dffev1YaJoPjCBcELS\",\"part\":{\"id\":\"prt_24f24aec9001PuSlBlsfHcsK1l\",\"reason\":\"stop\",\"messageID\":\"msg_24f23286500142LHd0bd08cFgL\",\"sessionID\":\"ses_db0dcdb9dffev1YaJoPjCBcELS\",\"type\":\"step-finish\",\"tokens\":{\"total\":36275,\"input\":6829,\"output\":1017,\"reasoning\":9485,\"cache\":{\"write\":0,\"read\":18944}},\"cost\":0}}\r\n",
+  "stderr": "timestamp=2026-12-07T06:13:52.423Z level=INFO run=590d3007 message=\"creating instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-l2k7xgjm\"\ntimestamp=2026-12-07T06:13:52.426Z level=INFO run=590d3007 message=fromDirectory directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-l2k7xgjm\"\ntimestamp=2026-12-07T06:13:52.471Z level=INFO run=590d3007 message=bootstrapping directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-l2k7xgjm\"\ntimestamp=2026-12-07T06:13:52.487Z level=INFO run=590d3007 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\config.json\"\ntimestamp=2026-12-07T06:13:52.489Z level=INFO run=590d3007 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.json\"\ntimestamp=2026-12-07T06:13:52.506Z level=INFO run=590d3007 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.jsonc\"\ntimestamp=2026-12-07T06:13:52.619Z level=INFO run=590d3007 message=\"all LSPs are disabled\"\ntimestamp=2026-12-07T06:13:52.623Z level=INFO run=590d3007 message=\"all formatters are disabled\"\ntimestamp=2026-12-07T06:13:52.623Z level=INFO run=590d3007 message=init\ntimestamp=2026-12-07T06:13:52.867Z level=INFO run=590d3007 message=created id=ses_db0dcdb9dffev1YaJoPjCBcELS slug=proud-meadow version=1.19.0 projectID=global directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-l2k7xgjm\" path=Users/ASUS/AppData/Local/Temp/tnose-run-l2k7xgjm workspaceID=undefined parentID=undefined title=\"T-Nose Benchmark\" agent=undefined model=undefined metadata=undefined permission=\"[{\\\"permission\\\":\\\"question\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_enter\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_exit\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"}]\" cost=0 tokens.input=0 tokens.output=0 tokens.reasoning=0 tokens.cache.read=0 tokens.cache.write=0 time.created=1796624032867 time.updated=1796624032867\ntimestamp=2026-12-07T06:13:52.889Z level=INFO run=590d3007 message=\"event connected\"\ntimestamp=2026-12-07T06:13:53.889Z level=INFO run=590d3007 message=loop session.id=ses_db0dcdb9dffev1YaJoPjCBcELS step=0\ntimestamp=2026-12-07T06:13:53.927Z level=INFO run=590d3007 message=\"shell tool using shell\" shell=\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.EXE\"\ntimestamp=2026-12-07T06:13:53.938Z level=INFO run=590d3007 message=init count=1\ntimestamp=2026-12-07T06:13:54.135Z level=INFO run=590d3007 message=\"watcher backend\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-l2k7xgjm\" platform=win32 backend=windows\ntimestamp=2026-12-07T06:13:54.146Z level=INFO run=590d3007 message=\"project copy refresh started\" projectID=global\ntimestamp=2026-12-07T06:13:54.148Z level=INFO run=590d3007 message=\"project copy refresh done\" projectID=global updated=[] removed=[]\ntimestamp=2026-12-07T06:13:54.387Z level=INFO run=590d3007 message=\"booting location services\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-l2k7xgjm\" workspaceID=undefined\ntimestamp=2026-12-07T06:13:54.552Z level=INFO run=590d3007 message=process session.id=ses_db0dcdb9dffev1YaJoPjCBcELS messageID=msg_24f23286500142LHd0bd08cFgL\ntimestamp=2026-12-07T06:13:54.555Z level=INFO run=590d3007 message=stream providerID=opencode modelID=seaglass-alpha-free session.id=ses_db0dcdb9dffev1YaJoPjCBcELS small=false agent=build mode=primary\ntimestamp=2026-12-07T06:13:54.562Z level=INFO run=590d3007 message=\"llm runtime selected\" llm.runtime=ai-sdk llm.provider=opencode llm.model=seaglass-alpha-free\ntimestamp=2026-12-07T06:15:33.854Z level=INFO run=590d3007 message=loop session.id=ses_db0dcdb9dffev1YaJoPjCBcELS step=1\ntimestamp=2026-12-07T06:15:33.857Z level=INFO run=590d3007 message=\"exiting loop\" session.id=ses_db0dcdb9dffev1YaJoPjCBcELS\ntimestamp=2026-12-07T06:15:33.875Z level=INFO run=590d3007 message=\"disposing instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-l2k7xgjm\"\n",
+  "forbidden_events": [],
+  "prompt_sha256": "e29adfd2afa4a916546d96487bd5034c3e926105d8ad8b78c692e3bac68e8b0f",
+  "sample_id": "GM 646",
+  "scenario": "with_shap",
+  "repeat": 1,
+  "phase": "pilot"
+}

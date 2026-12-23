@@ -1,0 +1,137 @@
+{
+  "model": "opencode/nemotron-3.5-lightning-free",
+  "started_utc": "2026-12-07T05:57:47.063217+00:00",
+  "latency_seconds": 84.72565070001292,
+  "returncode": 0,
+  "status": "ok",
+  "raw_response": "{\n  \"sample_id\": \"GM 651\",\n  \"predicted_category\": \"D\",\n  \"aggregated_probability\": 0.859833333333333,\n  \"sensors\": [\n    {\n      \"sensor\": \"MQ135\",\n      \"mean_sensor_value\": 169.01666666666668,\n      \"shap_value\": 0.07260448900561838,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 5\n    },\n    {\n      \"sensor\": \"MQ138\",\n      \"mean_sensor_value\": 209.71666666666667,\n      \"shap_value\": 0.14971645510212206,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 2\n    },\n    {\n      \"sensor\": \"MQ2\",\n      \"mean_sensor_value\": 390.3666666666667,\n      \"shap_value\": 0.0027664957186244463,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 10\n    },\n    {\n      \"sensor\": \"MQ3\",\n      \"mean_sensor_value\": 322.8333333333333,\n      \"shap_value\": 0.07019736509796297,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 6\n    },\n    {\n      \"sensor\": \"MQ4\",\n      \"mean_sensor_value\": 82.61666666666666,\n      \"shap_value\": 0.18675580798713018,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 1\n    },\n    {\n      \"sensor\": \"MQ5\",\n      \"mean_sensor_value\": 179.95,\n      \"shap_value\": 0.041124383103434796,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 7\n    },\n    {\n      \"sensor\": \"MQ6\",\n      \"mean_sensor_value\": 357.55,\n      \"shap_value\": -0.008348097381033951,\n      \"direction\": \"mengurangi\",\n      \"rank_abs_shap\": 9\n    },\n    {\n      \"sensor\": \"MQ7\",\n      \"mean_sensor_value\": 118.18333333333334,\n      \"shap_value\": 0.08029190101243033,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 4\n    },\n    {\n      \"sensor\": \"TGS2602\",\n      \"mean_sensor_value\": 94.0,\n      \"shap_value\": 0.10678246473997005,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 3\n    },\n    {\n      \"sensor\": \"TGS2620\",\n      \"mean_sensor_value\": 408.85,\n      \"shap_value\": 0.010059352897691368,\n      \"direction\": \"mendukung\",\n      \"rank_abs_shap\": 8\n    }\n  ],\n  \"top_3_sensors\": [\"MQ4\", \"MQ138\", \"TGS2602\"],\n  \"negative_sensors\": [\"MQ6\"],\n  \"aroma_verification_status\": \"not_verified\",\n  \"explanation\": \"Prediksi model Random Forest untuk sampel GM 651 mengategorikan ke kategori D dengan probabilitas aggregated 0.8598. Kontribusi sensor berdasarkan nilai SHAP absoluth menunjukkan MQ4 (rank 1, |SHAP|=0.1868), MQ138 (rank 2, |SHAP|=0.1497), dan TGS2602 (rank 3, |SHAP|=0.1068) sebagai sensor yang paling mendukung kategori D. Sensor MQ6 memiliki SHAP negatif (-0.0083), sehingga mengurangi probabilitas kategori D. Sisa sensor berkontribusi positif namun dengan dampak lebih kecil. Probabilitas 0.8598 berarti kemungkinan 85.98% kelas D. Penting untuk noting bahwa nilai SHAP bukanlah bukti sebab-akibat, nilai sensor tidak setara konsentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa konkret pada sampel. Verifikasi aroma masih status 'not_verified' karena tidak ada bukti pengukuran independen.\",\n  \"source_ids\": [1358, 1359, 1362, 1394, 1409, 1561, 1858, 1870, 330]\n}",
+  "parsed_response": {
+    "sample_id": "GM 651",
+    "predicted_category": "D",
+    "aggregated_probability": 0.859833333333333,
+    "sensors": [
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 169.01666666666668,
+        "shap_value": 0.07260448900561838,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 209.71666666666667,
+        "shap_value": 0.14971645510212206,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 390.3666666666667,
+        "shap_value": 0.0027664957186244463,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 322.8333333333333,
+        "shap_value": 0.07019736509796297,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 82.61666666666666,
+        "shap_value": 0.18675580798713018,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 179.95,
+        "shap_value": 0.041124383103434796,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 357.55,
+        "shap_value": -0.008348097381033951,
+        "direction": "mengurangi",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 118.18333333333334,
+        "shap_value": 0.08029190101243033,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 94.0,
+        "shap_value": 0.10678246473997005,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 408.85,
+        "shap_value": 0.010059352897691368,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      }
+    ],
+    "top_3_sensors": [
+      "MQ4",
+      "MQ138",
+      "TGS2602"
+    ],
+    "negative_sensors": [
+      "MQ6"
+    ],
+    "aroma_verification_status": "not_verified",
+    "explanation": "Prediksi model Random Forest untuk sampel GM 651 mengategorikan ke kategori D dengan probabilitas aggregated 0.8598. Kontribusi sensor berdasarkan nilai SHAP absoluth menunjukkan MQ4 (rank 1, |SHAP|=0.1868), MQ138 (rank 2, |SHAP|=0.1497), dan TGS2602 (rank 3, |SHAP|=0.1068) sebagai sensor yang paling mendukung kategori D. Sensor MQ6 memiliki SHAP negatif (-0.0083), sehingga mengurangi probabilitas kategori D. Sisa sensor berkontribusi positif namun dengan dampak lebih kecil. Probabilitas 0.8598 berarti kemungkinan 85.98% kelas D. Penting untuk noting bahwa nilai SHAP bukanlah bukti sebab-akibat, nilai sensor tidak setara konsentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa konkret pada sampel. Verifikasi aroma masih status 'not_verified' karena tidak ada bukti pengukuran independen.",
+    "source_ids": [
+      1358,
+      1359,
+      1362,
+      1394,
+      1409,
+      1561,
+      1858,
+      1870,
+      330
+    ]
+  },
+  "step_finishes": [
+    {
+      "id": "prt_24f15b1070012IXioqKVs5iqs2",
+      "reason": "stop",
+      "messageID": "msg_24f146ff8001g2N78fNa1vKd2v",
+      "sessionID": "ses_db0eb92d3ffesXbObyr8u22HAl",
+      "type": "step-finish",
+      "tokens": {
+        "total": 23227,
+        "input": 13095,
+        "output": 1240,
+        "reasoning": 8892,
+        "cache": {
+          "write": 0,
+          "read": 0
+        }
+      },
+      "cost": 0
+    }
+  ],
+  "session_ids": [
+    "ses_db0eb92d3ffesXbObyr8u22HAl"
+  ],
+  "stdout": "{\"type\":\"step_start\",\"timestamp\":1796623071003,\"sessionID\":\"ses_db0eb92d3ffesXbObyr8u22HAl\",\"part\":{\"id\":\"prt_24f147715001yCBGpc4ApFGB10\",\"messageID\":\"msg_24f146ff8001g2N78fNa1vKd2v\",\"sessionID\":\"ses_db0eb92d3ffesXbObyr8u22HAl\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1796623151397,\"sessionID\":\"ses_db0eb92d3ffesXbObyr8u22HAl\",\"part\":{\"id\":\"prt_24f15978f001wsR83G6Nn4315d\",\"messageID\":\"msg_24f146ff8001g2N78fNa1vKd2v\",\"sessionID\":\"ses_db0eb92d3ffesXbObyr8u22HAl\",\"type\":\"text\",\"text\":\"{\\n  \\\"sample_id\\\": \\\"GM 651\\\",\\n  \\\"predicted_category\\\": \\\"D\\\",\\n  \\\"aggregated_probability\\\": 0.859833333333333,\\n  \\\"sensors\\\": [\\n    {\\n      \\\"sensor\\\": \\\"MQ135\\\",\\n      \\\"mean_sensor_value\\\": 169.01666666666668,\\n      \\\"shap_value\\\": 0.07260448900561838,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 5\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ138\\\",\\n      \\\"mean_sensor_value\\\": 209.71666666666667,\\n      \\\"shap_value\\\": 0.14971645510212206,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 2\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ2\\\",\\n      \\\"mean_sensor_value\\\": 390.3666666666667,\\n      \\\"shap_value\\\": 0.0027664957186244463,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 10\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ3\\\",\\n      \\\"mean_sensor_value\\\": 322.8333333333333,\\n      \\\"shap_value\\\": 0.07019736509796297,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 6\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ4\\\",\\n      \\\"mean_sensor_value\\\": 82.61666666666666,\\n      \\\"shap_value\\\": 0.18675580798713018,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 1\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ5\\\",\\n      \\\"mean_sensor_value\\\": 179.95,\\n      \\\"shap_value\\\": 0.041124383103434796,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 7\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ6\\\",\\n      \\\"mean_sensor_value\\\": 357.55,\\n      \\\"shap_value\\\": -0.008348097381033951,\\n      \\\"direction\\\": \\\"mengurangi\\\",\\n      \\\"rank_abs_shap\\\": 9\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ7\\\",\\n      \\\"mean_sensor_value\\\": 118.18333333333334,\\n      \\\"shap_value\\\": 0.08029190101243033,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 4\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2602\\\",\\n      \\\"mean_sensor_value\\\": 94.0,\\n      \\\"shap_value\\\": 0.10678246473997005,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 3\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2620\\\",\\n      \\\"mean_sensor_value\\\": 408.85,\\n      \\\"shap_value\\\": 0.010059352897691368,\\n      \\\"direction\\\": \\\"mendukung\\\",\\n      \\\"rank_abs_shap\\\": 8\\n    }\\n  ],\\n  \\\"top_3_sensors\\\": [\\\"MQ4\\\", \\\"MQ138\\\", \\\"TGS2602\\\"],\\n  \\\"negative_sensors\\\": [\\\"MQ6\\\"],\\n  \\\"aroma_verification_status\\\": \\\"not_verified\\\",\\n  \\\"explanation\\\": \\\"Prediksi model Random Forest untuk sampel GM 651 mengategorikan ke kategori D dengan probabilitas aggregated 0.8598. Kontribusi sensor berdasarkan nilai SHAP absoluth menunjukkan MQ4 (rank 1, |SHAP|=0.1868), MQ138 (rank 2, |SHAP|=0.1497), dan TGS2602 (rank 3, |SHAP|=0.1068) sebagai sensor yang paling mendukung kategori D. Sensor MQ6 memiliki SHAP negatif (-0.0083), sehingga mengurangi probabilitas kategori D. Sisa sensor berkontribusi positif namun dengan dampak lebih kecil. Probabilitas 0.8598 berarti kemungkinan 85.98% kelas D. Penting untuk noting bahwa nilai SHAP bukanlah bukti sebab-akibat, nilai sensor tidak setara konsentrasi senyawa tanpa kalibrasi, dan sensitivitas sensor bukan bukti keberadaan senyawa konkret pada sampel. Verifikasi aroma masih status 'not_verified' karena tidak ada bukti pengukuran independen.\\\",\\n  \\\"source_ids\\\": [1358, 1359, 1362, 1394, 1409, 1561, 1858, 1870, 330]\\n}\",\"time\":{\"start\":1796623144847,\"end\":1796623151356}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1796623151397,\"sessionID\":\"ses_db0eb92d3ffesXbObyr8u22HAl\",\"part\":{\"id\":\"prt_24f15b1070012IXioqKVs5iqs2\",\"reason\":\"stop\",\"messageID\":\"msg_24f146ff8001g2N78fNa1vKd2v\",\"sessionID\":\"ses_db0eb92d3ffesXbObyr8u22HAl\",\"type\":\"step-finish\",\"tokens\":{\"total\":23227,\"input\":13095,\"output\":1240,\"reasoning\":8892,\"cache\":{\"write\":0,\"read\":0}},\"cost\":0}}\r\n",
+  "stderr": "timestamp=2026-12-07T05:57:48.126Z level=INFO run=272888ed message=\"creating instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-q_1x675l\"\ntimestamp=2026-12-07T05:57:48.128Z level=INFO run=272888ed message=fromDirectory directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-q_1x675l\"\ntimestamp=2026-12-07T05:57:48.169Z level=INFO run=272888ed message=bootstrapping directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-q_1x675l\"\ntimestamp=2026-12-07T05:57:48.181Z level=INFO run=272888ed message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\config.json\"\ntimestamp=2026-12-07T05:57:48.182Z level=INFO run=272888ed message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.json\"\ntimestamp=2026-12-07T05:57:48.190Z level=INFO run=272888ed message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.jsonc\"\ntimestamp=2026-12-07T05:57:48.299Z level=INFO run=272888ed message=\"all LSPs are disabled\"\ntimestamp=2026-12-07T05:57:48.300Z level=INFO run=272888ed message=\"all formatters are disabled\"\ntimestamp=2026-12-07T05:57:48.301Z level=INFO run=272888ed message=init\ntimestamp=2026-12-07T05:57:48.460Z level=INFO run=272888ed message=created id=ses_db0eb92d3ffesXbObyr8u22HAl slug=jolly-knight version=1.19.0 projectID=global directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-q_1x675l\" path=Users/ASUS/AppData/Local/Temp/tnose-run-q_1x675l workspaceID=undefined parentID=undefined title=\"T-Nose Benchmark\" agent=undefined model=undefined metadata=undefined permission=\"[{\\\"permission\\\":\\\"question\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_enter\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_exit\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"}]\" cost=0 tokens.input=0 tokens.output=0 tokens.reasoning=0 tokens.cache.read=0 tokens.cache.write=0 time.created=1796623068460 time.updated=1796623068460\ntimestamp=2026-12-07T05:57:48.485Z level=INFO run=272888ed message=\"event connected\"\ntimestamp=2026-12-07T05:57:49.172Z level=INFO run=272888ed message=loop session.id=ses_db0eb92d3ffesXbObyr8u22HAl step=0\ntimestamp=2026-12-07T05:57:49.201Z level=INFO run=272888ed message=\"shell tool using shell\" shell=\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.EXE\"\ntimestamp=2026-12-07T05:57:49.210Z level=INFO run=272888ed message=init count=1\ntimestamp=2026-12-07T05:57:49.479Z level=INFO run=272888ed message=\"watcher backend\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-q_1x675l\" platform=win32 backend=windows\ntimestamp=2026-12-07T05:57:49.497Z level=INFO run=272888ed message=\"project copy refresh started\" projectID=global\ntimestamp=2026-12-07T05:57:49.500Z level=INFO run=272888ed message=\"project copy refresh done\" projectID=global updated=[] removed=[]\ntimestamp=2026-12-07T05:57:49.748Z level=INFO run=272888ed message=\"booting location services\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-q_1x675l\" workspaceID=undefined\ntimestamp=2026-12-07T05:57:49.949Z level=INFO run=272888ed message=process session.id=ses_db0eb92d3ffesXbObyr8u22HAl messageID=msg_24f146ff8001g2N78fNa1vKd2v\ntimestamp=2026-12-07T05:57:49.951Z level=INFO run=272888ed message=stream providerID=opencode modelID=nemotron-3.5-lightning-free session.id=ses_db0eb92d3ffesXbObyr8u22HAl small=false agent=build mode=primary\ntimestamp=2026-12-07T05:57:49.959Z level=INFO run=272888ed message=\"llm runtime selected\" llm.runtime=ai-sdk llm.provider=opencode llm.model=nemotron-3.5-lightning-free\ntimestamp=2026-12-07T05:59:11.384Z level=INFO run=272888ed message=loop session.id=ses_db0eb92d3ffesXbObyr8u22HAl step=1\ntimestamp=2026-12-07T05:59:11.387Z level=INFO run=272888ed message=\"exiting loop\" session.id=ses_db0eb92d3ffesXbObyr8u22HAl\ntimestamp=2026-12-07T05:59:11.398Z level=INFO run=272888ed message=\"disposing instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-q_1x675l\"\n",
+  "forbidden_events": [],
+  "prompt_sha256": "8dc739be02afc951504669a74724dfed25bbe89788f017c3a503edea4d7dbe54",
+  "sample_id": "GM 651",
+  "scenario": "with_shap",
+  "repeat": 1,
+  "phase": "pilot"
+}

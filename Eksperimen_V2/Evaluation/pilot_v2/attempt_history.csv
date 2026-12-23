@@ -1,0 +1,7 @@
+﻿job_id,provider,model,sample_id,repeat,scenario,run_folder,attempt,status,latency_seconds,max_tokens,finish_reason,routed_provider,started_utc
+deepseek-v4.1-flash-free__GM_664__r1,OpenCode,opencode/deepseek-v4.1-flash-free,GM 664,1,with_shap,pilot,1,success,11.37290459999349,provider defaults,,,2026-12-17T06:28:54.204965+00:00
+iceman-free__GM_664__r1,OpenCode,opencode/iceman-free,GM 664,1,with_shap,pilot,1,success,43.4367396000016,provider defaults,,,2026-12-17T06:29:09.589740+00:00
+mimo-v2.6-flash-free__GM_664__r1,OpenCode,opencode/mimo-v2.6-flash-free,GM 664,1,with_shap,pilot,1,success,67.32340850000037,provider defaults,,,2026-12-17T06:29:57.037910+00:00
+nemotron-3-ultra-550b-a55b_free__GM_664__r1,OpenRouter,nvidia/nemotron-3-ultra-550b-a55b:free,GM 664,1,with_shap,pilot,1,provider_error,60.91576169998734,4096,length,Nvidia,2026-12-17T06:31:09.728466+00:00
+big-pickle__GM_664__r1,OpenCode,opencode/big-pickle,GM 664,1,with_shap,pilot,1,success,72.8371428999817,provider defaults,,,2026-12-17T06:32:14.655613+00:00
+nemotron-3-ultra-550b-a55b_free__GM_664__r1,OpenRouter,nvidia/nemotron-3-ultra-550b-a55b:free,GM 664,1,with_shap,pilot_nemotron_8192,1,success,64.24230220000027,8192,stop,Nvidia,2026-12-17T06:43:55.781515+00:00

@@ -1,0 +1,27 @@
+{
+  "job": {
+    "job_id": "nemotron-3-ultra-550b-a55b_free__GMplusTR_650__r1",
+    "provider": "OpenRouter",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "sample_id": "GM+TR 650",
+    "repeat": 1,
+    "scenario": "with_shap"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_error",
+      "started_utc": "2026-12-21T04:41:32.241054+00:00",
+      "prompt_sha256": "934fd70bfab690b5ec9e217e68079dbe93496341c0d1cbc35ed176d572c2afbd",
+      "raw_response": "",
+      "http_status": 400,
+      "retry_after": null,
+      "json_valid": false,
+      "schema_valid": false,
+      "parsed_response": null,
+      "schema_errors": [],
+      "latency_seconds": 0.6804761000094004,
+      "finished_utc": "2026-12-21T04:41:32.926530+00:00"
+    }
+  ]
+}

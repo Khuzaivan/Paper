@@ -1,0 +1,124 @@
+{
+  "model": "opencode/big-pickle",
+  "started_utc": "2026-12-07T06:18:55.573348+00:00",
+  "latency_seconds": 38.98901869999827,
+  "returncode": 0,
+  "status": "ok",
+  "raw_response": "{\n  \"sample_id\": \"GM 654\",\n  \"predicted_category\": \"C\",\n  \"aggregated_probability\": 0.5714166666666666,\n  \"sensors\": [\n    {\n      \"sensor\": \"MQ135\",\n      \"mean_sensor_value\": 193.08333333333334,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ138\",\n      \"mean_sensor_value\": 220.9,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ2\",\n      \"mean_sensor_value\": 396.56666666666666,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ3\",\n      \"mean_sensor_value\": 326.75,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ4\",\n      \"mean_sensor_value\": 106.9,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ5\",\n      \"mean_sensor_value\": 201.2,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ6\",\n      \"mean_sensor_value\": 363.5833333333333,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"MQ7\",\n      \"mean_sensor_value\": 141.41666666666666,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"TGS2602\",\n      \"mean_sensor_value\": 116.53333333333333,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    },\n    {\n      \"sensor\": \"TGS2620\",\n      \"mean_sensor_value\": 411.8833333333333,\n      \"shap_value\": null,\n      \"direction\": null,\n      \"rank_abs_shap\": null\n    }\n  ],\n  \"top_3_sensors\": null,\n  \"negative_sensors\": null,\n  \"aroma_verification_status\": \"not_verified\",\n  \"explanation\": \"Sampel GM 654 diprediksi oleh RandomForestClassifier sebagai kategori C dengan probabilitas agregat 0.5714166666666666 (skala 0–1). Ini mencerminkan kecenderungan model, bukan kepastian kategori teh sebenarnya. Seluruh 10 sensor (MQ135, MQ138, MQ2, MQ3, MQ4, MQ5, MQ6, MQ7, TGS2602, TGS2620) dilaporkan dengan mean_sensor_value sesuai input; nilai ini bukan konsentrasi senyawa tanpa kalibrasi. Karena nilai SHAP tidak tersedia, arah dan peringkat kontribusi sensor terhadap kelas C tidak dapat ditentukan dan kontribusi SHAP bukan hubungan sebab-akibat. Sensitivitas sensor pada datasheet, misalnya MQ-4 terhadap metana (ID 1394) dan MQ-6 terhadap gas mudah terbakar/LPG (ID 1409), bersifat umum dan bukan bukti keberadaan senyawa pada sampel. Status verifikasi aroma not_verified; tidak ada bukti pengukuran independen untuk aroma atau senyawa.\",\n  \"source_ids\": [\n    1394,\n    1409\n  ]\n}",
+  "parsed_response": {
+    "sample_id": "GM 654",
+    "predicted_category": "C",
+    "aggregated_probability": 0.5714166666666666,
+    "sensors": [
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 193.08333333333334,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 220.9,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 396.56666666666666,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 326.75,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 106.9,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 201.2,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 363.5833333333333,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 141.41666666666666,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 116.53333333333333,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 411.8833333333333,
+        "shap_value": null,
+        "direction": null,
+        "rank_abs_shap": null
+      }
+    ],
+    "top_3_sensors": null,
+    "negative_sensors": null,
+    "aroma_verification_status": "not_verified",
+    "explanation": "Sampel GM 654 diprediksi oleh RandomForestClassifier sebagai kategori C dengan probabilitas agregat 0.5714166666666666 (skala 0–1). Ini mencerminkan kecenderungan model, bukan kepastian kategori teh sebenarnya. Seluruh 10 sensor (MQ135, MQ138, MQ2, MQ3, MQ4, MQ5, MQ6, MQ7, TGS2602, TGS2620) dilaporkan dengan mean_sensor_value sesuai input; nilai ini bukan konsentrasi senyawa tanpa kalibrasi. Karena nilai SHAP tidak tersedia, arah dan peringkat kontribusi sensor terhadap kelas C tidak dapat ditentukan dan kontribusi SHAP bukan hubungan sebab-akibat. Sensitivitas sensor pada datasheet, misalnya MQ-4 terhadap metana (ID 1394) dan MQ-6 terhadap gas mudah terbakar/LPG (ID 1409), bersifat umum dan bukan bukti keberadaan senyawa pada sampel. Status verifikasi aroma not_verified; tidak ada bukti pengukuran independen untuk aroma atau senyawa.",
+    "source_ids": [
+      1394,
+      1409
+    ]
+  },
+  "step_finishes": [
+    {
+      "id": "prt_24f28596e00121MNaVYZ31MeWI",
+      "reason": "stop",
+      "messageID": "msg_24f27cac7001gfsmidgjZ0Kn37",
+      "sessionID": "ses_db0d837c7ffePpVnTk1T6MBAg5",
+      "type": "step-finish",
+      "tokens": {
+        "total": 12677,
+        "input": 10517,
+        "output": 826,
+        "reasoning": 1334,
+        "cache": {
+          "write": 0,
+          "read": 0
+        }
+      },
+      "cost": 0
+    }
+  ],
+  "session_ids": [
+    "ses_db0d837c7ffePpVnTk1T6MBAg5"
+  ],
+  "stdout": "{\"type\":\"step_start\",\"timestamp\":1796624343220,\"sessionID\":\"ses_db0d837c7ffePpVnTk1T6MBAg5\",\"part\":{\"id\":\"prt_24f27e0aa001vbMmPfv3tfxdZT\",\"messageID\":\"msg_24f27cac7001gfsmidgjZ0Kn37\",\"sessionID\":\"ses_db0d837c7ffePpVnTk1T6MBAg5\",\"type\":\"step-start\"}}\r\n{\"type\":\"text\",\"timestamp\":1796624374157,\"sessionID\":\"ses_db0d837c7ffePpVnTk1T6MBAg5\",\"part\":{\"id\":\"prt_24f2835540015FAwLCtfJ9XCmO\",\"messageID\":\"msg_24f27cac7001gfsmidgjZ0Kn37\",\"sessionID\":\"ses_db0d837c7ffePpVnTk1T6MBAg5\",\"type\":\"text\",\"text\":\"{\\n  \\\"sample_id\\\": \\\"GM 654\\\",\\n  \\\"predicted_category\\\": \\\"C\\\",\\n  \\\"aggregated_probability\\\": 0.5714166666666666,\\n  \\\"sensors\\\": [\\n    {\\n      \\\"sensor\\\": \\\"MQ135\\\",\\n      \\\"mean_sensor_value\\\": 193.08333333333334,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ138\\\",\\n      \\\"mean_sensor_value\\\": 220.9,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ2\\\",\\n      \\\"mean_sensor_value\\\": 396.56666666666666,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ3\\\",\\n      \\\"mean_sensor_value\\\": 326.75,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ4\\\",\\n      \\\"mean_sensor_value\\\": 106.9,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ5\\\",\\n      \\\"mean_sensor_value\\\": 201.2,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ6\\\",\\n      \\\"mean_sensor_value\\\": 363.5833333333333,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"MQ7\\\",\\n      \\\"mean_sensor_value\\\": 141.41666666666666,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2602\\\",\\n      \\\"mean_sensor_value\\\": 116.53333333333333,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    },\\n    {\\n      \\\"sensor\\\": \\\"TGS2620\\\",\\n      \\\"mean_sensor_value\\\": 411.8833333333333,\\n      \\\"shap_value\\\": null,\\n      \\\"direction\\\": null,\\n      \\\"rank_abs_shap\\\": null\\n    }\\n  ],\\n  \\\"top_3_sensors\\\": null,\\n  \\\"negative_sensors\\\": null,\\n  \\\"aroma_verification_status\\\": \\\"not_verified\\\",\\n  \\\"explanation\\\": \\\"Sampel GM 654 diprediksi oleh RandomForestClassifier sebagai kategori C dengan probabilitas agregat 0.5714166666666666 (skala 0–1). Ini mencerminkan kecenderungan model, bukan kepastian kategori teh sebenarnya. Seluruh 10 sensor (MQ135, MQ138, MQ2, MQ3, MQ4, MQ5, MQ6, MQ7, TGS2602, TGS2620) dilaporkan dengan mean_sensor_value sesuai input; nilai ini bukan konsentrasi senyawa tanpa kalibrasi. Karena nilai SHAP tidak tersedia, arah dan peringkat kontribusi sensor terhadap kelas C tidak dapat ditentukan dan kontribusi SHAP bukan hubungan sebab-akibat. Sensitivitas sensor pada datasheet, misalnya MQ-4 terhadap metana (ID 1394) dan MQ-6 terhadap gas mudah terbakar/LPG (ID 1409), bersifat umum dan bukan bukti keberadaan senyawa pada sampel. Status verifikasi aroma not_verified; tidak ada bukti pengukuran independen untuk aroma atau senyawa.\\\",\\n  \\\"source_ids\\\": [\\n    1394,\\n    1409\\n  ]\\n}\",\"time\":{\"start\":1796624364885,\"end\":1796624374115}}}\r\n{\"type\":\"step_finish\",\"timestamp\":1796624374157,\"sessionID\":\"ses_db0d837c7ffePpVnTk1T6MBAg5\",\"part\":{\"id\":\"prt_24f28596e00121MNaVYZ31MeWI\",\"reason\":\"stop\",\"messageID\":\"msg_24f27cac7001gfsmidgjZ0Kn37\",\"sessionID\":\"ses_db0d837c7ffePpVnTk1T6MBAg5\",\"type\":\"step-finish\",\"tokens\":{\"total\":12677,\"input\":10517,\"output\":826,\"reasoning\":1334,\"cache\":{\"write\":0,\"read\":0}},\"cost\":0}}\r\n",
+  "stderr": "timestamp=2026-12-07T06:18:56.643Z level=INFO run=7dbbd207 message=\"creating instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-s7qnhkxz\"\ntimestamp=2026-12-07T06:18:56.645Z level=INFO run=7dbbd207 message=fromDirectory directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-s7qnhkxz\"\ntimestamp=2026-12-07T06:18:56.681Z level=INFO run=7dbbd207 message=bootstrapping directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-s7qnhkxz\"\ntimestamp=2026-12-07T06:18:56.692Z level=INFO run=7dbbd207 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\config.json\"\ntimestamp=2026-12-07T06:18:56.693Z level=INFO run=7dbbd207 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.json\"\ntimestamp=2026-12-07T06:18:56.700Z level=INFO run=7dbbd207 message=loading path=\"C:\\\\Users\\\\ASUS\\\\.config\\\\opencode\\\\opencode.jsonc\"\ntimestamp=2026-12-07T06:18:56.800Z level=INFO run=7dbbd207 message=\"all LSPs are disabled\"\ntimestamp=2026-12-07T06:18:56.801Z level=INFO run=7dbbd207 message=\"all formatters are disabled\"\ntimestamp=2026-12-07T06:18:56.801Z level=INFO run=7dbbd207 message=init\ntimestamp=2026-12-07T06:18:56.952Z level=INFO run=7dbbd207 message=created id=ses_db0d837c7ffePpVnTk1T6MBAg5 slug=playful-harbor version=1.19.0 projectID=global directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-s7qnhkxz\" path=Users/ASUS/AppData/Local/Temp/tnose-run-s7qnhkxz workspaceID=undefined parentID=undefined title=\"T-Nose Benchmark\" agent=undefined model=undefined metadata=undefined permission=\"[{\\\"permission\\\":\\\"question\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_enter\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"},{\\\"permission\\\":\\\"plan_exit\\\",\\\"pattern\\\":\\\"*\\\",\\\"action\\\":\\\"deny\\\"}]\" cost=0 tokens.input=0 tokens.output=0 tokens.reasoning=0 tokens.cache.read=0 tokens.cache.write=0 time.created=1796624336952 time.updated=1796624336952\ntimestamp=2026-12-07T06:18:56.969Z level=INFO run=7dbbd207 message=\"event connected\"\ntimestamp=2026-12-07T06:18:57.604Z level=INFO run=7dbbd207 message=loop session.id=ses_db0d837c7ffePpVnTk1T6MBAg5 step=0\ntimestamp=2026-12-07T06:18:57.632Z level=INFO run=7dbbd207 message=\"shell tool using shell\" shell=\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.EXE\"\ntimestamp=2026-12-07T06:18:57.640Z level=INFO run=7dbbd207 message=init count=1\ntimestamp=2026-12-07T06:18:57.836Z level=INFO run=7dbbd207 message=\"watcher backend\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-s7qnhkxz\" platform=win32 backend=windows\ntimestamp=2026-12-07T06:18:57.855Z level=INFO run=7dbbd207 message=\"project copy refresh started\" projectID=global\ntimestamp=2026-12-07T06:18:57.857Z level=INFO run=7dbbd207 message=\"project copy refresh done\" projectID=global updated=[] removed=[]\ntimestamp=2026-12-07T06:18:58.110Z level=INFO run=7dbbd207 message=\"booting location services\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-s7qnhkxz\" workspaceID=undefined\ntimestamp=2026-12-07T06:18:58.273Z level=INFO run=7dbbd207 message=process session.id=ses_db0d837c7ffePpVnTk1T6MBAg5 messageID=msg_24f27cac7001gfsmidgjZ0Kn37\ntimestamp=2026-12-07T06:18:58.276Z level=INFO run=7dbbd207 message=stream providerID=opencode modelID=big-pickle session.id=ses_db0d837c7ffePpVnTk1T6MBAg5 small=false agent=build mode=primary\ntimestamp=2026-12-07T06:18:58.283Z level=INFO run=7dbbd207 message=\"llm runtime selected\" llm.runtime=ai-sdk llm.provider=opencode llm.model=big-pickle\ntimestamp=2026-12-07T06:19:34.144Z level=INFO run=7dbbd207 message=loop session.id=ses_db0d837c7ffePpVnTk1T6MBAg5 step=1\ntimestamp=2026-12-07T06:19:34.147Z level=INFO run=7dbbd207 message=\"exiting loop\" session.id=ses_db0d837c7ffePpVnTk1T6MBAg5\ntimestamp=2026-12-07T06:19:34.159Z level=INFO run=7dbbd207 message=\"disposing instance\" directory=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Local\\\\Temp\\\\tnose-run-s7qnhkxz\"\n",
+  "forbidden_events": [],
+  "prompt_sha256": "5980c686c42a4b7f5b466f0ca57cb565576de13e1cd79cc264856a98d276ef7f",
+  "sample_id": "GM 654",
+  "scenario": "without_shap",
+  "repeat": 1,
+  "phase": "pilot"
+}

@@ -1,0 +1,2870 @@
+[
+  {
+    "sample_id": "GM 646",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "E",
+      "aggregated_probability": 0.94,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.94,
+        "F": 0.06
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "E",
+    "is_correct": true,
+    "explained_class": "E",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.2619444444444444,
+    "reconstructed_probability": 0.9400000000000001,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 383.71666666666664,
+        "shap_value": 0.13960332287971758,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 226.9,
+        "shap_value": 0.10147336332764079,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 354.71666666666664,
+        "shap_value": 0.100125539695563,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 312.4166666666667,
+        "shap_value": 0.0945522865313535,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 415.75,
+        "shap_value": 0.06636390580811445,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 172.1,
+        "shap_value": 0.052265824229582446,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 104.9,
+        "shap_value": 0.0411604221714555,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 115.1,
+        "shap_value": 0.03443256538006898,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 187.4,
+        "shap_value": 0.029555776544374655,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 133.18333333333334,
+        "shap_value": 0.018522548987684656,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "MQ138",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 647",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "C",
+      "aggregated_probability": 0.665,
+      "class_probabilities": {
+        "A": 0.065,
+        "C": 0.665,
+        "D": 0.105,
+        "E": 0.005,
+        "F": 0.16
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "C",
+    "is_correct": true,
+    "explained_class": "C",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.18305555555555555,
+    "reconstructed_probability": 0.6649999999999999,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 362.51666666666665,
+        "shap_value": 0.16168030753222964,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 395.4166666666667,
+        "shap_value": 0.14918027530681102,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 412.96666666666664,
+        "shap_value": 0.09116986861613233,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 218.38333333333333,
+        "shap_value": 0.04544359412158829,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 183.2,
+        "shap_value": 0.01399464242548982,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 133.88333333333333,
+        "shap_value": 0.013357660105323792,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 323.21666666666664,
+        "shap_value": -0.012399089481090178,
+        "direction": "mengurangi",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 109.6,
+        "shap_value": 0.011364265552146653,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 192.41666666666666,
+        "shap_value": 0.007912680897472208,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 97.3,
+        "shap_value": 0.00024023936834074793,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ6",
+      "MQ2",
+      "TGS2620"
+    ],
+    "negative_sensors": [
+      "MQ3"
+    ]
+  },
+  {
+    "sample_id": "GM 651",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "D",
+      "aggregated_probability": 0.745,
+      "class_probabilities": {
+        "A": 0.22,
+        "C": 0.0,
+        "D": 0.745,
+        "E": 0.0,
+        "F": 0.035
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "D",
+    "is_correct": true,
+    "explained_class": "D",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.14388888888888884,
+    "reconstructed_probability": 0.7449999999999999,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 408.85,
+        "shap_value": 0.18691011520441678,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 209.71666666666667,
+        "shap_value": 0.0864523703203007,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 118.18333333333334,
+        "shap_value": 0.06412217539068311,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 82.61666666666666,
+        "shap_value": 0.05142255072642544,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 179.95,
+        "shap_value": 0.042917770989970926,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 169.01666666666668,
+        "shap_value": 0.0370358782982577,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 94.0,
+        "shap_value": 0.03635119540359324,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 390.3666666666667,
+        "shap_value": 0.03340432471754966,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 322.8333333333333,
+        "shap_value": 0.03224641818335276,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 357.55,
+        "shap_value": 0.030248311876560737,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ138",
+      "MQ7"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 652",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "C",
+      "aggregated_probability": 0.53,
+      "class_probabilities": {
+        "A": 0.075,
+        "C": 0.53,
+        "D": 0.395,
+        "E": 0.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "C",
+    "is_correct": true,
+    "explained_class": "C",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.18305555555555555,
+    "reconstructed_probability": 0.53,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 395.98333333333335,
+        "shap_value": 0.1520702176211261,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 363.26666666666665,
+        "shap_value": 0.14079593121121595,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 412.23333333333335,
+        "shap_value": -0.12655247032529587,
+        "direction": "mengurangi",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 330.6,
+        "shap_value": 0.08984310128075851,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 184.91666666666666,
+        "shap_value": 0.044181940352094114,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 194.85,
+        "shap_value": 0.021259803947689636,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 133.5,
+        "shap_value": 0.014398358012070756,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 108.53333333333333,
+        "shap_value": 0.009372583560952755,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 217.43333333333334,
+        "shap_value": 0.0026418662328526006,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 96.58333333333333,
+        "shap_value": -0.0010668874490201152,
+        "direction": "mengurangi",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "MQ6",
+      "TGS2620"
+    ],
+    "negative_sensors": [
+      "MQ4",
+      "TGS2620"
+    ]
+  },
+  {
+    "sample_id": "GM 653",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "C",
+      "aggregated_probability": 0.96,
+      "class_probabilities": {
+        "A": 0.005,
+        "C": 0.96,
+        "D": 0.035,
+        "E": 0.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "C",
+    "is_correct": true,
+    "explained_class": "C",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.18305555555555555,
+    "reconstructed_probability": 0.9599999999999997,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 364.56666666666666,
+        "shap_value": 0.19617976239336143,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 398.68333333333334,
+        "shap_value": 0.18115175897049474,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 328.96666666666664,
+        "shap_value": 0.12265689621471423,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 415.55,
+        "shap_value": 0.11874108854975786,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 221.6,
+        "shap_value": 0.06034923862019132,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 188.48333333333332,
+        "shap_value": 0.0463487767445419,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 199.18333333333334,
+        "shap_value": 0.021766808620748805,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 137.73333333333332,
+        "shap_value": 0.014262217179263749,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 103.21666666666667,
+        "shap_value": 0.01205569369513465,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 114.35,
+        "shap_value": 0.0034322034562355593,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ6",
+      "MQ2",
+      "MQ3"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 654",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "D",
+      "aggregated_probability": 0.45,
+      "class_probabilities": {
+        "A": 0.13,
+        "C": 0.42,
+        "D": 0.45,
+        "E": 0.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "D",
+    "is_correct": true,
+    "explained_class": "D",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.14388888888888884,
+    "reconstructed_probability": 0.44999999999999996,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 411.8833333333333,
+        "shap_value": 0.21747470312492348,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 396.56666666666666,
+        "shap_value": 0.0736208032779008,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 363.5833333333333,
+        "shap_value": 0.06885144329164121,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 220.9,
+        "shap_value": -0.053950787910709064,
+        "direction": "mengurangi",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 326.75,
+        "shap_value": 0.046303411286067325,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 106.9,
+        "shap_value": -0.024349772841578802,
+        "direction": "mengurangi",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 141.41666666666666,
+        "shap_value": -0.018563696308844666,
+        "direction": "mengurangi",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 116.53333333333333,
+        "shap_value": -0.01631905178493786,
+        "direction": "mengurangi",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 193.08333333333334,
+        "shap_value": 0.01120561701916246,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 201.2,
+        "shap_value": 0.001838441957486191,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ6"
+    ],
+    "negative_sensors": [
+      "MQ138",
+      "MQ4",
+      "MQ7",
+      "TGS2602"
+    ]
+  },
+  {
+    "sample_id": "GM 657",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "C",
+      "aggregated_probability": 0.885,
+      "class_probabilities": {
+        "A": 0.01,
+        "C": 0.885,
+        "D": 0.065,
+        "E": 0.0,
+        "F": 0.04
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "C",
+    "is_correct": true,
+    "explained_class": "C",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.18305555555555555,
+    "reconstructed_probability": 0.8849999999999998,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 364.18333333333334,
+        "shap_value": 0.18918741385969348,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 397.4166666666667,
+        "shap_value": 0.18551060968490102,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 414.4,
+        "shap_value": 0.11591666710539457,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 324.8333333333333,
+        "shap_value": 0.0680307199983961,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 220.06666666666666,
+        "shap_value": 0.055511564825068124,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 189.48333333333332,
+        "shap_value": 0.04091423883640172,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 197.36666666666667,
+        "shap_value": 0.022472570413735224,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 139.45,
+        "shap_value": 0.012161571891118463,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 105.18333333333334,
+        "shap_value": 0.010576092226644296,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 114.7,
+        "shap_value": 0.001662995603091301,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ6",
+      "MQ2",
+      "TGS2620"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 659",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "C",
+      "aggregated_probability": 0.96,
+      "class_probabilities": {
+        "A": 0.005,
+        "C": 0.96,
+        "D": 0.035,
+        "E": 0.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "C",
+    "is_correct": true,
+    "explained_class": "C",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.18305555555555555,
+    "reconstructed_probability": 0.9599999999999999,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 365.93333333333334,
+        "shap_value": 0.20177630614856534,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 396.81666666666666,
+        "shap_value": 0.18199544117395955,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 327.1333333333333,
+        "shap_value": 0.12362649524790974,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 416.43333333333334,
+        "shap_value": 0.11722828695177161,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 220.13333333333333,
+        "shap_value": 0.05811846617318323,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 188.73333333333332,
+        "shap_value": 0.04284144459712356,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 199.03333333333333,
+        "shap_value": 0.022967366430079433,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 137.31666666666666,
+        "shap_value": 0.013550411623708193,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 104.28333333333333,
+        "shap_value": 0.011554627580179649,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 114.41666666666667,
+        "shap_value": 0.003285598517963954,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ6",
+      "MQ2",
+      "MQ3"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 660",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "E",
+      "aggregated_probability": 0.93,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.93,
+        "F": 0.07
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "E",
+    "is_correct": true,
+    "explained_class": "E",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.2619444444444444,
+    "reconstructed_probability": 0.93,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 384.31666666666666,
+        "shap_value": 0.13671838057306268,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 416.21666666666664,
+        "shap_value": 0.10421329335329121,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 354.8833333333333,
+        "shap_value": 0.10130274722080168,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 314.8333333333333,
+        "shap_value": 0.08986078894475119,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 225.9,
+        "shap_value": 0.0681842118777804,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 172.08333333333334,
+        "shap_value": 0.05411952647136236,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 114.93333333333334,
+        "shap_value": 0.03651223523739461,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 102.98333333333333,
+        "shap_value": 0.034822651374261,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 185.61666666666667,
+        "shap_value": 0.024125778790629628,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 130.95,
+        "shap_value": 0.018195941712220866,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "TGS2620",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 661",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "E",
+      "aggregated_probability": 1.0,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 1.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "E",
+    "is_correct": true,
+    "explained_class": "E",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.2619444444444444,
+    "reconstructed_probability": 0.9999999999999999,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 380.51666666666665,
+        "shap_value": 0.13880273476618993,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 238.16666666666666,
+        "shap_value": 0.1307620232587137,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 418.78333333333336,
+        "shap_value": 0.10600997561976251,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 351.06666666666666,
+        "shap_value": 0.1031558012167055,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 294.55,
+        "shap_value": 0.09516602100741192,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 173.45,
+        "shap_value": 0.04733719406353768,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 116.55,
+        "shap_value": 0.04300497936437815,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 126.48333333333333,
+        "shap_value": 0.0410879703074151,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 188.46666666666667,
+        "shap_value": 0.020386949415923634,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 142.08333333333334,
+        "shap_value": 0.012341906535517344,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "MQ138",
+      "TGS2620"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 662",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "D",
+      "aggregated_probability": 0.985,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.015,
+        "D": 0.985,
+        "E": 0.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "D",
+    "is_correct": true,
+    "explained_class": "D",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.14388888888888884,
+    "reconstructed_probability": 0.9849999999999998,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 411.78333333333336,
+        "shap_value": 0.2455236788075147,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 402.6333333333333,
+        "shap_value": 0.12631177560911946,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 372.1666666666667,
+        "shap_value": 0.11872310317849187,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 197.43333333333334,
+        "shap_value": 0.09903983067680594,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 343.2,
+        "shap_value": 0.09494141492628322,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 114.86666666666666,
+        "shap_value": 0.04800433822232533,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 83.86666666666666,
+        "shap_value": 0.04178041246216561,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 67.86666666666666,
+        "shap_value": 0.03968971107125654,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 179.06666666666666,
+        "shap_value": 0.020357920829786436,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 189.5,
+        "shap_value": 0.006738925327361888,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 664",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "D",
+      "aggregated_probability": 0.98,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.02,
+        "D": 0.98,
+        "E": 0.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "D",
+    "is_correct": true,
+    "explained_class": "D",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.14388888888888884,
+    "reconstructed_probability": 0.9799999999999998,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 411.96666666666664,
+        "shap_value": 0.23789804057851383,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 402.35,
+        "shap_value": 0.12411575629921125,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 368.73333333333335,
+        "shap_value": 0.11450438508696677,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 198.05,
+        "shap_value": 0.10062007759038619,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 343.03333333333336,
+        "shap_value": 0.09474450134603629,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 115.38333333333334,
+        "shap_value": 0.05096068742867455,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 67.2,
+        "shap_value": 0.04271643296859246,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 84.91666666666667,
+        "shap_value": 0.04178041246216561,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 179.65,
+        "shap_value": 0.01985764384339834,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 189.15,
+        "shap_value": 0.008913173507165625,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 667",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "F",
+      "aggregated_probability": 0.8,
+      "class_probabilities": {
+        "A": 0.135,
+        "C": 0.0,
+        "D": 0.05,
+        "E": 0.015,
+        "F": 0.8
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "F",
+    "is_correct": true,
+    "explained_class": "F",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.29416666666666635,
+    "reconstructed_probability": 0.7999999999999997,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 387.2,
+        "shap_value": 0.10440414808903838,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 217.01666666666668,
+        "shap_value": 0.09562178936679659,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 354.5,
+        "shap_value": 0.08095640559041019,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 92.78333333333333,
+        "shap_value": 0.05404768088612486,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 412.35,
+        "shap_value": 0.04117827433536287,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 104.18333333333334,
+        "shap_value": 0.036601848630154116,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 318.48333333333335,
+        "shap_value": 0.028712935595916856,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 171.13333333333333,
+        "shap_value": 0.02776907127072103,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 126.38333333333334,
+        "shap_value": 0.020512214275937204,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 184.83333333333334,
+        "shap_value": 0.016028965292871216,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "MQ138",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 670",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "E",
+      "aggregated_probability": 0.99,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.99,
+        "F": 0.01
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "E",
+    "is_correct": true,
+    "explained_class": "E",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.2619444444444444,
+    "reconstructed_probability": 0.9899999999999999,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 381.05,
+        "shap_value": 0.13912643704686686,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 238.3,
+        "shap_value": 0.12999217751738182,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 418.93333333333334,
+        "shap_value": 0.10944541172913681,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 353.18333333333334,
+        "shap_value": 0.10355513272062453,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 304.01666666666665,
+        "shap_value": 0.09490346067314682,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 118.3,
+        "shap_value": 0.04594703978241251,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 127.58333333333333,
+        "shap_value": 0.04017764794801867,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 176.8,
+        "shap_value": 0.03780820432694428,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 190.38333333333333,
+        "shap_value": 0.015935058459975324,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 142.78333333333333,
+        "shap_value": 0.01116498535104785,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "MQ138",
+      "TGS2620"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 671",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "F",
+      "aggregated_probability": 0.99,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.01,
+        "F": 0.99
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "F",
+    "is_correct": true,
+    "explained_class": "F",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.29416666666666635,
+    "reconstructed_probability": 0.9899999999999998,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 413.6666666666667,
+        "shap_value": 0.16308828224476668,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 218.53333333333333,
+        "shap_value": 0.1293399469943098,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 348.35,
+        "shap_value": 0.0779272333155076,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 94.6,
+        "shap_value": 0.07022483335080569,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 380.48333333333335,
+        "shap_value": 0.0686319089579011,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 108.43333333333334,
+        "shap_value": 0.047800314219457324,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 291.68333333333334,
+        "shap_value": 0.041741009622980926,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 125.91666666666667,
+        "shap_value": 0.0402318157576676,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 161.95,
+        "shap_value": 0.03543496883331837,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 175.93333333333334,
+        "shap_value": 0.02141302003661817,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ138",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 672",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "F",
+      "aggregated_probability": 0.945,
+      "class_probabilities": {
+        "A": 0.005,
+        "C": 0.005,
+        "D": 0.0,
+        "E": 0.045,
+        "F": 0.945
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "F",
+    "is_correct": true,
+    "explained_class": "F",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.29416666666666635,
+    "reconstructed_probability": 0.9449999999999994,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 412.96666666666664,
+        "shap_value": 0.1577963114877331,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 387.95,
+        "shap_value": 0.13596884758271935,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 220.18333333333334,
+        "shap_value": 0.12612028500741287,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 354.8,
+        "shap_value": 0.07964143288877115,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 96.68333333333334,
+        "shap_value": 0.05731806936432593,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 311.98333333333335,
+        "shap_value": 0.03783138392257284,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 110.95,
+        "shap_value": 0.029887404576275926,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 185.13333333333333,
+        "shap_value": 0.019175370462633193,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 173.55,
+        "shap_value": 0.016829136300423563,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 131.73333333333332,
+        "shap_value": -0.009734908259534839,
+        "direction": "mengurangi",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ138"
+    ],
+    "negative_sensors": [
+      "MQ7"
+    ]
+  },
+  {
+    "sample_id": "GM 673",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "F",
+      "aggregated_probability": 0.98,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.02,
+        "F": 0.98
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "F",
+    "is_correct": true,
+    "explained_class": "F",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.29416666666666635,
+    "reconstructed_probability": 0.9799999999999996,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 413.5,
+        "shap_value": 0.1592764293828446,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 217.56666666666666,
+        "shap_value": 0.12792449588897994,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 352.81666666666666,
+        "shap_value": 0.07904734124690942,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 384.8666666666667,
+        "shap_value": 0.06965453260472391,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 93.33333333333333,
+        "shap_value": 0.06872566266965079,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 103.35,
+        "shap_value": 0.04616557913881538,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 313.98333333333335,
+        "shap_value": 0.04104401439659465,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 123.81666666666666,
+        "shap_value": 0.038552500121415686,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 167.88333333333333,
+        "shap_value": 0.03563608838981378,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 181.35,
+        "shap_value": 0.01980668949358518,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ138",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 677",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "F",
+      "aggregated_probability": 0.985,
+      "class_probabilities": {
+        "A": 0.005,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.01,
+        "F": 0.985
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "F",
+    "is_correct": true,
+    "explained_class": "F",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.29416666666666635,
+    "reconstructed_probability": 0.9849999999999995,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 413.4166666666667,
+        "shap_value": 0.15656856935319388,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 216.6,
+        "shap_value": 0.12740780498508442,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 351.21666666666664,
+        "shap_value": 0.0797248672950194,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 382.8333333333333,
+        "shap_value": 0.0695213389072747,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 92.46666666666667,
+        "shap_value": 0.0693096569279033,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 104.45,
+        "shap_value": 0.04746058758806403,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 306.93333333333334,
+        "shap_value": 0.04373860287605662,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 164.3,
+        "shap_value": 0.03803053317991471,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 123.65,
+        "shap_value": 0.037434544802501905,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 177.66666666666666,
+        "shap_value": 0.021636827418320292,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ138",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "GM 680",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "F",
+      "aggregated_probability": 0.615,
+      "class_probabilities": {
+        "A": 0.25,
+        "C": 0.06,
+        "D": 0.015,
+        "E": 0.06,
+        "F": 0.615
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "F",
+    "is_correct": true,
+    "explained_class": "F",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.29416666666666635,
+    "reconstructed_probability": 0.6149999999999998,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 414.35,
+        "shap_value": 0.1387147083328219,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 390.68333333333334,
+        "shap_value": 0.101768502933038,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 357.48333333333335,
+        "shap_value": 0.046234655797272414,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 319.85,
+        "shap_value": 0.03582266478018756,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 222.7,
+        "shap_value": 0.02721285083437084,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 134.48333333333332,
+        "shap_value": -0.011934560282184328,
+        "direction": "mengurangi",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 101.3,
+        "shap_value": -0.010767546101264451,
+        "direction": "mengurangi",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 190.06666666666666,
+        "shap_value": -0.0034577874379439918,
+        "direction": "mengurangi",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 178.56666666666666,
+        "shap_value": -0.0016813430869700142,
+        "direction": "mengurangi",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 112.3,
+        "shap_value": -0.0010788124359945505,
+        "direction": "mengurangi",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ6"
+    ],
+    "negative_sensors": [
+      "MQ135",
+      "MQ4",
+      "MQ5",
+      "MQ7",
+      "TGS2602"
+    ]
+  },
+  {
+    "sample_id": "GM+TR 650",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "E",
+      "aggregated_probability": 1.0,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 1.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "E",
+    "is_correct": true,
+    "explained_class": "E",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.2619444444444444,
+    "reconstructed_probability": 1.0,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 383.48333333333335,
+        "shap_value": 0.13827134322235832,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 229.95,
+        "shap_value": 0.12682714929599156,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 353.6666666666667,
+        "shap_value": 0.10690767435321405,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 416.48333333333335,
+        "shap_value": 0.10433664719420514,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 305.1333333333333,
+        "shap_value": 0.09720464492907785,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 172.45,
+        "shap_value": 0.04907651366416376,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 107.51666666666667,
+        "shap_value": 0.039655399058609125,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 118.91666666666667,
+        "shap_value": 0.03861906523706175,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 188.3,
+        "shap_value": 0.024113051571529463,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 137.25,
+        "shap_value": 0.013044067029344507,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "MQ138",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "PEONY",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "A",
+      "aggregated_probability": 0.705,
+      "class_probabilities": {
+        "A": 0.705,
+        "C": 0.03,
+        "D": 0.255,
+        "E": 0.0,
+        "F": 0.01
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "A",
+    "is_correct": true,
+    "explained_class": "A",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.1169444444444444,
+    "reconstructed_probability": 0.705,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 408.26666666666665,
+        "shap_value": 0.23687252128903843,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 394.4166666666667,
+        "shap_value": 0.11645210557734972,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 359.68333333333334,
+        "shap_value": 0.09476447318538482,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 215.41666666666666,
+        "shap_value": 0.03913729686500516,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 185.63333333333333,
+        "shap_value": 0.03356819122942905,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 98.93333333333334,
+        "shap_value": 0.025315018928906682,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 132.28333333333333,
+        "shap_value": 0.021335185424620526,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 195.83333333333334,
+        "shap_value": 0.01948091299433494,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 108.73333333333333,
+        "shap_value": 0.016990443522294958,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 326.8,
+        "shap_value": -0.01586059346080868,
+        "direction": "mengurangi",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ6"
+    ],
+    "negative_sensors": [
+      "MQ3"
+    ]
+  },
+  {
+    "sample_id": "SENCHA",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "A",
+      "aggregated_probability": 0.735,
+      "class_probabilities": {
+        "A": 0.735,
+        "C": 0.02,
+        "D": 0.195,
+        "E": 0.0,
+        "F": 0.05
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "A",
+    "is_correct": true,
+    "explained_class": "A",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.1169444444444444,
+    "reconstructed_probability": 0.7349999999999999,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 410.6333333333333,
+        "shap_value": 0.21049930587247512,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 393.65,
+        "shap_value": 0.13197478322419384,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 358.93333333333334,
+        "shap_value": 0.1066762709164987,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 217.7,
+        "shap_value": 0.06156505995090033,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 185.83333333333334,
+        "shap_value": 0.03669901766017507,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 101.56666666666666,
+        "shap_value": 0.026604041233377763,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 110.63333333333334,
+        "shap_value": 0.025378185745822998,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 324.85,
+        "shap_value": -0.021939190829710183,
+        "direction": "mengurangi",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 135.0,
+        "shap_value": 0.020428753846413922,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 195.81666666666666,
+        "shap_value": 0.02016932793540794,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ6"
+    ],
+    "negative_sensors": [
+      "MQ3"
+    ]
+  },
+  {
+    "sample_id": "TR 649",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "E",
+      "aggregated_probability": 1.0,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 1.0,
+        "F": 0.0
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "E",
+    "is_correct": true,
+    "explained_class": "E",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.2619444444444444,
+    "reconstructed_probability": 0.9999999999999999,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 381.5,
+        "shap_value": 0.13883716325330384,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 233.65,
+        "shap_value": 0.12757883556467642,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 417.15,
+        "shap_value": 0.10559717333396497,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 352.9,
+        "shap_value": 0.10375102127442556,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 305.68333333333334,
+        "shap_value": 0.09487674178967069,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 173.28333333333333,
+        "shap_value": 0.04907651366416376,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 121.7,
+        "shap_value": 0.040695994998773126,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 111.88333333333334,
+        "shap_value": 0.040442213517298584,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 187.71666666666667,
+        "shap_value": 0.024155831129934018,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 136.65,
+        "shap_value": 0.013044067029344507,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ2",
+      "MQ138",
+      "TGS2620"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "TR 666",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "E",
+      "aggregated_probability": 0.865,
+      "class_probabilities": {
+        "A": 0.0,
+        "C": 0.0,
+        "D": 0.0,
+        "E": 0.865,
+        "F": 0.135
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "E",
+    "is_correct": true,
+    "explained_class": "E",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.2619444444444444,
+    "reconstructed_probability": 0.8650000000000001,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 227.83333333333334,
+        "shap_value": 0.11986355621767841,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 385.7,
+        "shap_value": 0.10395396969252864,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 355.2,
+        "shap_value": 0.09761092292605944,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 316.6,
+        "shap_value": 0.06007547306496963,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 415.76666666666665,
+        "shap_value": 0.05613376325481501,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 174.41666666666666,
+        "shap_value": 0.049636367479076994,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 104.46666666666667,
+        "shap_value": 0.0399115968132754,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 115.78333333333333,
+        "shap_value": 0.03513925081855643,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 188.68333333333334,
+        "shap_value": 0.021279076172408855,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 133.85,
+        "shap_value": 0.019451579116186772,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "MQ138",
+      "MQ2",
+      "MQ6"
+    ],
+    "negative_sensors": []
+  },
+  {
+    "sample_id": "TR 676",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "F",
+      "aggregated_probability": 0.75,
+      "class_probabilities": {
+        "A": 0.035,
+        "C": 0.005,
+        "D": 0.005,
+        "E": 0.205,
+        "F": 0.75
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "F",
+    "is_correct": true,
+    "explained_class": "F",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.29416666666666635,
+    "reconstructed_probability": 0.7499999999999998,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 413.78333333333336,
+        "shap_value": 0.1540406575249505,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 390.1166666666667,
+        "shap_value": 0.1392782562107766,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 221.88333333333333,
+        "shap_value": 0.10932506315761631,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 354.6,
+        "shap_value": 0.05979385822552759,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 313.26666666666665,
+        "shap_value": 0.03353368781745602,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 114.01666666666667,
+        "shap_value": -0.01852441777722695,
+        "direction": "mengurangi",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 102.03333333333333,
+        "shap_value": -0.014963165238209983,
+        "direction": "mengurangi",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 175.83333333333334,
+        "shap_value": 0.010688453979955801,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 135.46666666666667,
+        "shap_value": -0.008764197159826723,
+        "direction": "mengurangi",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 187.38333333333333,
+        "shap_value": -0.008574863407685762,
+        "direction": "mengurangi",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ138"
+    ],
+    "negative_sensors": [
+      "MQ4",
+      "MQ5",
+      "MQ7",
+      "TGS2602"
+    ]
+  },
+  {
+    "sample_id": "TR 679",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "F",
+      "aggregated_probability": 0.615,
+      "class_probabilities": {
+        "A": 0.185,
+        "C": 0.115,
+        "D": 0.04,
+        "E": 0.045,
+        "F": 0.615
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "F",
+    "is_correct": true,
+    "explained_class": "F",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.29416666666666635,
+    "reconstructed_probability": 0.6149999999999998,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 413.71666666666664,
+        "shap_value": 0.1452917066671811,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 391.53333333333336,
+        "shap_value": 0.10163796309831684,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 358.5833333333333,
+        "shap_value": 0.06166511091533434,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 223.51666666666668,
+        "shap_value": 0.03186566898707279,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 135.15,
+        "shap_value": -0.012567620632572721,
+        "direction": "mengurangi",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 178.35,
+        "shap_value": 0.009371456906896046,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 101.36666666666666,
+        "shap_value": -0.008876319311512417,
+        "direction": "mengurangi",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 323.93333333333334,
+        "shap_value": -0.0035141358586776687,
+        "direction": "mengurangi",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 112.53333333333333,
+        "shap_value": -0.0030188812970001326,
+        "direction": "mengurangi",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 192.7,
+        "shap_value": -0.001021616141704748,
+        "direction": "mengurangi",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ6"
+    ],
+    "negative_sensors": [
+      "MQ3",
+      "MQ4",
+      "MQ5",
+      "MQ7",
+      "TGS2602"
+    ]
+  },
+  {
+    "sample_id": "VERDANT",
+    "analysis_level": "sample",
+    "number_of_readings": 60,
+    "model": "RandomForestClassifier",
+    "prediction": {
+      "predicted_category": "A",
+      "aggregated_probability": 0.61,
+      "class_probabilities": {
+        "A": 0.61,
+        "C": 0.0,
+        "D": 0.075,
+        "E": 0.025,
+        "F": 0.29
+      }
+    },
+    "aroma_verification": {
+      "status": "not_verified"
+    },
+    "actual_category": "A",
+    "is_correct": true,
+    "explained_class": "A",
+    "aggregation": "shap_on_mean_sensor_row",
+    "base_value": 0.1169444444444444,
+    "reconstructed_probability": 0.6099999999999999,
+    "additivity_valid": true,
+    "sensors": [
+      {
+        "sensor": "TGS2620",
+        "mean_sensor_value": 408.65,
+        "shap_value": 0.23936346064059238,
+        "direction": "mendukung",
+        "rank_abs_shap": 1
+      },
+      {
+        "sensor": "MQ2",
+        "mean_sensor_value": 390.81666666666666,
+        "shap_value": 0.0894570612818128,
+        "direction": "mendukung",
+        "rank_abs_shap": 2
+      },
+      {
+        "sensor": "MQ138",
+        "mean_sensor_value": 211.5,
+        "shap_value": 0.047330725112865395,
+        "direction": "mendukung",
+        "rank_abs_shap": 3
+      },
+      {
+        "sensor": "MQ3",
+        "mean_sensor_value": 317.5,
+        "shap_value": 0.035107568690647205,
+        "direction": "mendukung",
+        "rank_abs_shap": 4
+      },
+      {
+        "sensor": "MQ4",
+        "mean_sensor_value": 93.58333333333333,
+        "shap_value": 0.02333975200016369,
+        "direction": "mendukung",
+        "rank_abs_shap": 5
+      },
+      {
+        "sensor": "MQ7",
+        "mean_sensor_value": 128.21666666666667,
+        "shap_value": 0.01988935592829329,
+        "direction": "mendukung",
+        "rank_abs_shap": 6
+      },
+      {
+        "sensor": "TGS2602",
+        "mean_sensor_value": 104.3,
+        "shap_value": 0.019720764947064307,
+        "direction": "mendukung",
+        "rank_abs_shap": 7
+      },
+      {
+        "sensor": "MQ6",
+        "mean_sensor_value": 354.23333333333335,
+        "shap_value": 0.009090992646413153,
+        "direction": "mendukung",
+        "rank_abs_shap": 8
+      },
+      {
+        "sensor": "MQ5",
+        "mean_sensor_value": 187.4,
+        "shap_value": 0.005940861533584365,
+        "direction": "mendukung",
+        "rank_abs_shap": 9
+      },
+      {
+        "sensor": "MQ135",
+        "mean_sensor_value": 178.01666666666668,
+        "shap_value": 0.0038150127741189343,
+        "direction": "mendukung",
+        "rank_abs_shap": 10
+      }
+    ],
+    "top_3_sensors": [
+      "TGS2620",
+      "MQ2",
+      "MQ138"
+    ],
+    "negative_sensors": []
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "test": "synthetic_json_smoke_hybrid_v2",
+  "results": [
+    {
+      "provider": "OpenCode",
+      "requested_model": "opencode/big-pickle",
+      "returncode": 0,
+      "status": "ok",
+      "json_matches": true,
+      "elapsed_seconds": 5.535
+    },
+    {
+      "provider": "OpenCode",
+      "requested_model": "opencode/iceman-free",
+      "returncode": 0,
+      "status": "ok",
+      "json_matches": true,
+      "elapsed_seconds": 4.995
+    },
+    {
+      "provider": "OpenCode",
+      "requested_model": "opencode/mimo-v2.6-flash-free",
+      "returncode": 0,
+      "status": "ok",
+      "json_matches": true,
+      "elapsed_seconds": 5.09
+    },
+    {
+      "provider": "OpenRouter",
+      "requested_model": "z-ai/glm-5.3:free",
+      "http_status": 429,
+      "retry_after": "5",
+      "status": "rate_limit",
+      "elapsed_seconds": 0.774
+    },
+    {
+      "provider": "OpenRouter",
+      "requested_model": "google/gemma-4-31b-it:free",
+      "http_status": 429,
+      "retry_after": null,
+      "status": "rate_limit",
+      "elapsed_seconds": 0.471
+    }
+  ]
+}

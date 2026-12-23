@@ -1,0 +1,83 @@
+{
+  "job": {
+    "job_id": "mimo-v2.6-flash-free__GM_664__r2",
+    "provider": "OpenCode",
+    "model": "opencode/mimo-v2.6-flash-free",
+    "sample_id": "GM 664",
+    "repeat": 2,
+    "scenario": "with_shap"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "tool_event_violation",
+      "started_utc": "2026-12-21T04:41:36.936919+00:00",
+      "prompt_sha256": "2d0b3792b4878497549569a1d34a81b25681348730024b86a9393e32dd6e2cd7",
+      "raw_response": "",
+      "returncode": 1,
+      "step_finishes": [
+        {
+          "id": "prt_296e80251001Rov884LkCmiaj4",
+          "reason": "tool-calls",
+          "messageID": "msg_296e7ba28001bFT7jVn5jJ1Rt8",
+          "sessionID": "ses_d6918480affe9jsfwLyvPE5pGS",
+          "type": "step-finish",
+          "tokens": {
+            "total": 13745,
+            "input": 6770,
+            "output": 23,
+            "reasoning": 808,
+            "cache": {
+              "write": 0,
+              "read": 6144
+            }
+          },
+          "cost": 0
+        }
+      ],
+      "forbidden_events": [
+        {
+          "type": "tool_use",
+          "timestamp": 1797828117086,
+          "sessionID": "ses_d6918480affe9jsfwLyvPE5pGS",
+          "part": {
+            "type": "tool",
+            "tool": "bash",
+            "callID": "call_327b0dc18ee04c4386b5c81c",
+            "state": {
+              "status": "completed",
+              "input": {
+                "command": "Write-Output \"ready\""
+              },
+              "output": "ready\r\n",
+              "metadata": {
+                "output": "ready\r\n",
+                "exit": 0,
+                "truncated": false
+              },
+              "title": "Write-Output \"ready\"",
+              "time": {
+                "start": 1797828115613,
+                "end": 1797828117069
+              }
+            },
+            "id": "prt_296e7fba6001q07zyTuIKYeDwe",
+            "sessionID": "ses_d6918480affe9jsfwLyvPE5pGS",
+            "messageID": "msg_296e7ba28001bFT7jVn5jJ1Rt8"
+          }
+        }
+      ],
+      "invalid_event_lines": 0,
+      "session_ids": [
+        "ses_d6918480affe9jsfwLyvPE5pGS"
+      ],
+      "stdout": "{\"type\":\"step_start\",\"timestamp\":1797828100964,\"sessionID\":\"ses_d6918480affe9jsfwLyvPE5pGS\",\"part\":{\"id\":\"prt_296e7c35e001H5jpAbMgtbuAoN\",\"messageID\":\"msg_296e7ba28001bFT7jVn5jJ1Rt8\",\"sessionID\":\"ses_d6918480affe9jsfwLyvPE5pGS\",\"type\":\"step-start\"}}\r\n{\"type\":\"tool_use\",\"timestamp\":1797828117086,\"sessionID\":\"ses_d6918480affe9jsfwLyvPE5pGS\",\"part\":{\"type\":\"tool\",\"tool\":\"bash\",\"callID\":\"call_327b0dc18ee04c4386b5c81c\",\"state\":{\"status\":\"completed\",\"input\":{\"command\":\"Write-Output \\\"ready\\\"\"},\"output\":\"ready\\r\\n\",\"metadata\":{\"output\":\"ready\\r\\n\",\"exit\":0,\"truncated\":false},\"title\":\"Write-Output \\\"ready\\\"\",\"time\":{\"start\":1797828115613,\"end\":1797828117069}},\"id\":\"prt_296e7fba6001q07zyTuIKYeDwe\",\"sessionID\":\"ses_d6918480affe9jsfwLyvPE5pGS\",\"messageID\":\"msg_296e7ba28001bFT7jVn5jJ1Rt8\"}}\r\n{\"type\":\"step_finish\",\"timestamp\":1797828117086,\"sessionID\":\"ses_d6918480affe9jsfwLyvPE5pGS\",\"part\":{\"id\":\"prt_296e80251001Rov884LkCmiaj4\",\"reason\":\"tool-calls\",\"messageID\":\"msg_296e7ba28001bFT7jVn5jJ1Rt8\",\"sessionID\":\"ses_d6918480affe9jsfwLyvPE5pGS\",\"type\":\"step-finish\",\"tokens\":{\"total\":13745,\"input\":6770,\"output\":23,\"reasoning\":808,\"cache\":{\"write\":0,\"read\":6144}},\"cost\":0}}\r\n",
+      "json_valid": false,
+      "schema_valid": false,
+      "parsed_response": null,
+      "schema_errors": [],
+      "latency_seconds": 20.37151199998334,
+      "finished_utc": "2026-12-21T04:41:57.314249+00:00"
+    }
+  ]
+}

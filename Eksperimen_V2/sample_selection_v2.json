@@ -1,0 +1,309 @@
+{
+  "version": "2.0-draft",
+  "status": "provisional_until_aggregation_and_classifier_are_final",
+  "selection_method": {
+    "name": "within-class medoid",
+    "description": "Z-score each of 10 sample-mean sensors over all 27 samples (population standard deviation, ddof=0), then select within each actual category the sample with minimum sum of Euclidean distances to all samples in that category. Tie-break by sample_id ascending. No RF confidence, correctness, SHAP, or LLM outputs used for selection. Descriptive sample selection only, not model training.",
+    "sensor_order": [
+      "MQ135",
+      "MQ138",
+      "MQ2",
+      "MQ3",
+      "MQ4",
+      "MQ5",
+      "MQ6",
+      "MQ7",
+      "TGS2602",
+      "TGS2620"
+    ],
+    "scaling_mean": [
+      177.4543209876543,
+      220.26049382716047,
+      390.03950617283954,
+      318.26172839506177,
+      98.75555555555555,
+      189.3827160493827,
+      357.90061728395074,
+      131.87345679012344,
+      110.19629629629628,
+      413.72037037037035
+    ],
+    "scaling_std": [
+      7.777196529329489,
+      9.333147207302142,
+      6.636110759419166,
+      12.103311126403678,
+      11.540836423318472,
+      6.292109961460358,
+      5.781146598864395,
+      7.456350704492097,
+      10.052118640527345,
+      2.7391962615194436
+    ]
+  },
+  "sources": {
+    "ground_truth.json": "fa83e8a476baa359ca6ca69a188757780207d22cd935bf82876dca2af1783c5f",
+    "input_with_shap.json": "f1d43e053e725223bbaee5f85ee7d9eed5b5845d7b6909247cb8ee88cd5bebc1",
+    "xai_all_samples (1).json": "abb1b7181d924bb5d263fe2a41c5dfdeb73d0721dd65c6223ffc8f48c5c300ee",
+    "Dataset e-nose 10 gas sensors (1).xlsx": "193d84679016e3319f7f16819c8d40a2b10b27795117c3f23b5d3871ba706edc"
+  },
+  "validation": {
+    "worksheet": "Main",
+    "sample_id_normalization": "strip and uppercase",
+    "samples": 27,
+    "readings": 1620,
+    "sensor_means_matched": 270,
+    "categories_matched": 27,
+    "existing_shap_additivity_matched": 27,
+    "notes": "Checks consistency of existing exports, not independent SHAP recomputation or instrument validation."
+  },
+  "selected_samples": [
+    {
+      "sample_id": "PEONY",
+      "actual_category": "A",
+      "within_class_distance_sum": 3.3715703305928217,
+      "rank_within_category": 1,
+      "selected": true,
+      "predicted_category": "A",
+      "aggregated_probability": 0.43833333333333324,
+      "number_of_readings": 60
+    },
+    {
+      "sample_id": "GM 657",
+      "actual_category": "C",
+      "within_class_distance_sum": 5.163183403183526,
+      "rank_within_category": 1,
+      "selected": true,
+      "predicted_category": "C",
+      "aggregated_probability": 0.6578333333333333,
+      "number_of_readings": 60
+    },
+    {
+      "sample_id": "GM 664",
+      "actual_category": "D",
+      "within_class_distance_sum": 12.095287090416958,
+      "rank_within_category": 1,
+      "selected": true,
+      "predicted_category": "D",
+      "aggregated_probability": 0.99575,
+      "number_of_readings": 60
+    },
+    {
+      "sample_id": "GM+TR 650",
+      "actual_category": "E",
+      "within_class_distance_sum": 8.682186794214378,
+      "rank_within_category": 1,
+      "selected": true,
+      "predicted_category": "E",
+      "aggregated_probability": 0.9220833333333331,
+      "number_of_readings": 60
+    },
+    {
+      "sample_id": "GM 672",
+      "actual_category": "F",
+      "within_class_distance_sum": 13.335459082954502,
+      "rank_within_category": 1,
+      "selected": true,
+      "predicted_category": "F",
+      "aggregated_probability": 0.7067500000000001,
+      "number_of_readings": 60
+    }
+  ],
+  "candidate_scores": [
+    {
+      "sample_id": "PEONY",
+      "actual_category": "A",
+      "within_class_distance_sum": 3.3715703305928217,
+      "rank_within_category": 1,
+      "selected": true
+    },
+    {
+      "sample_id": "SENCHA",
+      "actual_category": "A",
+      "within_class_distance_sum": 3.625605428084736,
+      "rank_within_category": 2,
+      "selected": false
+    },
+    {
+      "sample_id": "VERDANT",
+      "actual_category": "A",
+      "within_class_distance_sum": 4.915168508429677,
+      "rank_within_category": 3,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 657",
+      "actual_category": "C",
+      "within_class_distance_sum": 5.163183403183526,
+      "rank_within_category": 1,
+      "selected": true
+    },
+    {
+      "sample_id": "GM 653",
+      "actual_category": "C",
+      "within_class_distance_sum": 5.168249979453672,
+      "rank_within_category": 2,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 659",
+      "actual_category": "C",
+      "within_class_distance_sum": 5.722816264670403,
+      "rank_within_category": 3,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 652",
+      "actual_category": "C",
+      "within_class_distance_sum": 6.593497254711808,
+      "rank_within_category": 4,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 647",
+      "actual_category": "C",
+      "within_class_distance_sum": 6.707461560589639,
+      "rank_within_category": 5,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 664",
+      "actual_category": "D",
+      "within_class_distance_sum": 12.095287090416958,
+      "rank_within_category": 1,
+      "selected": true
+    },
+    {
+      "sample_id": "GM 662",
+      "actual_category": "D",
+      "within_class_distance_sum": 12.604422656707877,
+      "rank_within_category": 2,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 651",
+      "actual_category": "D",
+      "within_class_distance_sum": 15.829209083641377,
+      "rank_within_category": 3,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 654",
+      "actual_category": "D",
+      "within_class_distance_sum": 21.016674221276666,
+      "rank_within_category": 4,
+      "selected": false
+    },
+    {
+      "sample_id": "GM+TR 650",
+      "actual_category": "E",
+      "within_class_distance_sum": 8.682186794214378,
+      "rank_within_category": 1,
+      "selected": true
+    },
+    {
+      "sample_id": "TR 649",
+      "actual_category": "E",
+      "within_class_distance_sum": 8.994851105754977,
+      "rank_within_category": 2,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 646",
+      "actual_category": "E",
+      "within_class_distance_sum": 9.714007349541914,
+      "rank_within_category": 3,
+      "selected": false
+    },
+    {
+      "sample_id": "TR 666",
+      "actual_category": "E",
+      "within_class_distance_sum": 10.577301664549866,
+      "rank_within_category": 4,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 660",
+      "actual_category": "E",
+      "within_class_distance_sum": 11.280397573699856,
+      "rank_within_category": 5,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 670",
+      "actual_category": "E",
+      "within_class_distance_sum": 13.84110357210334,
+      "rank_within_category": 6,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 661",
+      "actual_category": "E",
+      "within_class_distance_sum": 14.312753125854805,
+      "rank_within_category": 7,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 672",
+      "actual_category": "F",
+      "within_class_distance_sum": 13.335459082954502,
+      "rank_within_category": 1,
+      "selected": true
+    },
+    {
+      "sample_id": "GM 667",
+      "actual_category": "F",
+      "within_class_distance_sum": 14.752523698759354,
+      "rank_within_category": 2,
+      "selected": false
+    },
+    {
+      "sample_id": "TR 676",
+      "actual_category": "F",
+      "within_class_distance_sum": 15.469485016381192,
+      "rank_within_category": 3,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 673",
+      "actual_category": "F",
+      "within_class_distance_sum": 15.476999065952912,
+      "rank_within_category": 4,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 680",
+      "actual_category": "F",
+      "within_class_distance_sum": 17.091142206440562,
+      "rank_within_category": 5,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 677",
+      "actual_category": "F",
+      "within_class_distance_sum": 18.48508715720162,
+      "rank_within_category": 6,
+      "selected": false
+    },
+    {
+      "sample_id": "TR 679",
+      "actual_category": "F",
+      "within_class_distance_sum": 19.691594902353714,
+      "rank_within_category": 7,
+      "selected": false
+    },
+    {
+      "sample_id": "GM 671",
+      "actual_category": "F",
+      "within_class_distance_sum": 24.38431869505655,
+      "rank_within_category": 8,
+      "selected": false
+    }
+  ],
+  "limitations": [
+    "Selection based on existing sample-mean representation; reassess if aggregation changes.",
+    "Only one sample per actual category, not representative of all within-class variability.",
+    "All selected samples happen to be correctly classified by existing RF; wrong-prediction case GM 654 is not included.",
+    "Do not pass this selection manifest to LLM; it contains actual labels and selection metadata."
+  ]
+}

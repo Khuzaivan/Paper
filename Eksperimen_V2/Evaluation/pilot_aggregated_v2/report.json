@@ -1,0 +1,18 @@
+{
+  "phase": "pilot",
+  "data_variant": "mean_before_rf",
+  "data_status": "provisional_mean_before_rf_pending_session_and_classifier_confirmation",
+  "scheduled": 5,
+  "observed_attempts": 5,
+  "first_attempt_valid": 5,
+  "final_valid": 5,
+  "attempt_statuses": {
+    "success": 5
+  },
+  "final_statuses": {
+    "success": 5
+  },
+  "narrative_HR": null,
+  "narrative_NC": null,
+  "warning": "Diagnostic only; narrative segmentation, NC, independent audit and final eligibility not calculated. Mean-before-RF only; OpenRouter 8192, OpenCode provider defaults; do not mix with prior pilot. Main requires final protocol and validated ground truth. No definitive winner."
+}

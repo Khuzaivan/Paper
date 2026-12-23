@@ -1,0 +1,27 @@
+{
+  "job": {
+    "job_id": "nemotron-3-ultra-550b-a55b_free__GM_657__r1",
+    "provider": "OpenRouter",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "sample_id": "GM 657",
+    "repeat": 1,
+    "scenario": "with_shap"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "provider_error",
+      "started_utc": "2026-12-21T04:21:36.301729+00:00",
+      "prompt_sha256": "483c2542156a893b107437191fa178c117b9130b629fcac23e548bc4c76e7eb7",
+      "raw_response": "",
+      "http_status": 400,
+      "retry_after": null,
+      "json_valid": false,
+      "schema_valid": false,
+      "parsed_response": null,
+      "schema_errors": [],
+      "latency_seconds": 0.5965136999730021,
+      "finished_utc": "2026-12-21T04:21:36.903898+00:00"
+    }
+  ]
+}

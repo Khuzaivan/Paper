@@ -1,0 +1,27 @@
+{
+  "test": "synthetic_json_smoke_hybrid_v3",
+  "results": [
+    {
+      "provider": "OpenRouter",
+      "requested_model": "z-ai/glm-5.3:free",
+      "http_status": 429,
+      "retry_after": "5",
+      "error_provider": "Decart",
+      "rate_limit_hint": "upstream",
+      "status": "rate_limit",
+      "elapsed_seconds": 0.739
+    },
+    {
+      "provider": "OpenRouter",
+      "requested_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "http_status": 200,
+      "retry_after": null,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "routed_provider": "Nvidia",
+      "reported_cost": 0,
+      "finish_reason": "stop",
+      "status": "ok",
+      "elapsed_seconds": 1.801
+    }
+  ]
+}

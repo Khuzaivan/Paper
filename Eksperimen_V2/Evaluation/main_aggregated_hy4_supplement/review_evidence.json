@@ -1,0 +1,450 @@
+{
+  "available_input_by_sample": {
+    "PEONY": {
+      "sample_id": "PEONY",
+      "analysis_level": "sample",
+      "number_of_readings": 60,
+      "model": "RandomForestClassifier",
+      "prediction": {
+        "predicted_category": "A",
+        "aggregated_probability": 0.705,
+        "class_probabilities": {
+          "A": 0.705,
+          "C": 0.03,
+          "D": 0.255,
+          "E": 0.0,
+          "F": 0.01
+        }
+      },
+      "aroma_verification": {
+        "status": "not_verified"
+      },
+      "sensors": [
+        {
+          "sensor": "MQ135",
+          "mean_sensor_value": 185.63333333333333,
+          "shap_value": 0.03356819122942905
+        },
+        {
+          "sensor": "MQ138",
+          "mean_sensor_value": 215.41666666666666,
+          "shap_value": 0.03913729686500516
+        },
+        {
+          "sensor": "MQ2",
+          "mean_sensor_value": 394.4166666666667,
+          "shap_value": 0.11645210557734972
+        },
+        {
+          "sensor": "MQ3",
+          "mean_sensor_value": 326.8,
+          "shap_value": -0.01586059346080868
+        },
+        {
+          "sensor": "MQ4",
+          "mean_sensor_value": 98.93333333333334,
+          "shap_value": 0.025315018928906682
+        },
+        {
+          "sensor": "MQ5",
+          "mean_sensor_value": 195.83333333333334,
+          "shap_value": 0.01948091299433494
+        },
+        {
+          "sensor": "MQ6",
+          "mean_sensor_value": 359.68333333333334,
+          "shap_value": 0.09476447318538482
+        },
+        {
+          "sensor": "MQ7",
+          "mean_sensor_value": 132.28333333333333,
+          "shap_value": 0.021335185424620526
+        },
+        {
+          "sensor": "TGS2602",
+          "mean_sensor_value": 108.73333333333333,
+          "shap_value": 0.016990443522294958
+        },
+        {
+          "sensor": "TGS2620",
+          "mean_sensor_value": 408.26666666666665,
+          "shap_value": 0.23687252128903843
+        }
+      ],
+      "shap_metadata": {
+        "method": "SHAP",
+        "explained_class": "A",
+        "aggregation": "shap_on_mean_sensor_row",
+        "base_value": 0.1169444444444444
+      }
+    },
+    "GM 657": {
+      "sample_id": "GM 657",
+      "analysis_level": "sample",
+      "number_of_readings": 60,
+      "model": "RandomForestClassifier",
+      "prediction": {
+        "predicted_category": "C",
+        "aggregated_probability": 0.885,
+        "class_probabilities": {
+          "A": 0.01,
+          "C": 0.885,
+          "D": 0.065,
+          "E": 0.0,
+          "F": 0.04
+        }
+      },
+      "aroma_verification": {
+        "status": "not_verified"
+      },
+      "sensors": [
+        {
+          "sensor": "MQ135",
+          "mean_sensor_value": 189.48333333333332,
+          "shap_value": 0.04091423883640172
+        },
+        {
+          "sensor": "MQ138",
+          "mean_sensor_value": 220.06666666666666,
+          "shap_value": 0.055511564825068124
+        },
+        {
+          "sensor": "MQ2",
+          "mean_sensor_value": 397.4166666666667,
+          "shap_value": 0.18551060968490102
+        },
+        {
+          "sensor": "MQ3",
+          "mean_sensor_value": 324.8333333333333,
+          "shap_value": 0.0680307199983961
+        },
+        {
+          "sensor": "MQ4",
+          "mean_sensor_value": 105.18333333333334,
+          "shap_value": 0.010576092226644296
+        },
+        {
+          "sensor": "MQ5",
+          "mean_sensor_value": 197.36666666666667,
+          "shap_value": 0.022472570413735224
+        },
+        {
+          "sensor": "MQ6",
+          "mean_sensor_value": 364.18333333333334,
+          "shap_value": 0.18918741385969348
+        },
+        {
+          "sensor": "MQ7",
+          "mean_sensor_value": 139.45,
+          "shap_value": 0.012161571891118463
+        },
+        {
+          "sensor": "TGS2602",
+          "mean_sensor_value": 114.7,
+          "shap_value": 0.001662995603091301
+        },
+        {
+          "sensor": "TGS2620",
+          "mean_sensor_value": 414.4,
+          "shap_value": 0.11591666710539457
+        }
+      ],
+      "shap_metadata": {
+        "method": "SHAP",
+        "explained_class": "C",
+        "aggregation": "shap_on_mean_sensor_row",
+        "base_value": 0.18305555555555555
+      }
+    },
+    "GM 664": {
+      "sample_id": "GM 664",
+      "analysis_level": "sample",
+      "number_of_readings": 60,
+      "model": "RandomForestClassifier",
+      "prediction": {
+        "predicted_category": "D",
+        "aggregated_probability": 0.98,
+        "class_probabilities": {
+          "A": 0.0,
+          "C": 0.02,
+          "D": 0.98,
+          "E": 0.0,
+          "F": 0.0
+        }
+      },
+      "aroma_verification": {
+        "status": "not_verified"
+      },
+      "sensors": [
+        {
+          "sensor": "MQ135",
+          "mean_sensor_value": 179.65,
+          "shap_value": 0.01985764384339834
+        },
+        {
+          "sensor": "MQ138",
+          "mean_sensor_value": 198.05,
+          "shap_value": 0.10062007759038619
+        },
+        {
+          "sensor": "MQ2",
+          "mean_sensor_value": 402.35,
+          "shap_value": 0.12411575629921125
+        },
+        {
+          "sensor": "MQ3",
+          "mean_sensor_value": 343.03333333333336,
+          "shap_value": 0.09474450134603629
+        },
+        {
+          "sensor": "MQ4",
+          "mean_sensor_value": 67.2,
+          "shap_value": 0.04271643296859246
+        },
+        {
+          "sensor": "MQ5",
+          "mean_sensor_value": 189.15,
+          "shap_value": 0.008913173507165625
+        },
+        {
+          "sensor": "MQ6",
+          "mean_sensor_value": 368.73333333333335,
+          "shap_value": 0.11450438508696677
+        },
+        {
+          "sensor": "MQ7",
+          "mean_sensor_value": 115.38333333333334,
+          "shap_value": 0.05096068742867455
+        },
+        {
+          "sensor": "TGS2602",
+          "mean_sensor_value": 84.91666666666667,
+          "shap_value": 0.04178041246216561
+        },
+        {
+          "sensor": "TGS2620",
+          "mean_sensor_value": 411.96666666666664,
+          "shap_value": 0.23789804057851383
+        }
+      ],
+      "shap_metadata": {
+        "method": "SHAP",
+        "explained_class": "D",
+        "aggregation": "shap_on_mean_sensor_row",
+        "base_value": 0.14388888888888884
+      }
+    },
+    "GM+TR 650": {
+      "sample_id": "GM+TR 650",
+      "analysis_level": "sample",
+      "number_of_readings": 60,
+      "model": "RandomForestClassifier",
+      "prediction": {
+        "predicted_category": "E",
+        "aggregated_probability": 1.0,
+        "class_probabilities": {
+          "A": 0.0,
+          "C": 0.0,
+          "D": 0.0,
+          "E": 1.0,
+          "F": 0.0
+        }
+      },
+      "aroma_verification": {
+        "status": "not_verified"
+      },
+      "sensors": [
+        {
+          "sensor": "MQ135",
+          "mean_sensor_value": 172.45,
+          "shap_value": 0.04907651366416376
+        },
+        {
+          "sensor": "MQ138",
+          "mean_sensor_value": 229.95,
+          "shap_value": 0.12682714929599156
+        },
+        {
+          "sensor": "MQ2",
+          "mean_sensor_value": 383.48333333333335,
+          "shap_value": 0.13827134322235832
+        },
+        {
+          "sensor": "MQ3",
+          "mean_sensor_value": 305.1333333333333,
+          "shap_value": 0.09720464492907785
+        },
+        {
+          "sensor": "MQ4",
+          "mean_sensor_value": 107.51666666666667,
+          "shap_value": 0.039655399058609125
+        },
+        {
+          "sensor": "MQ5",
+          "mean_sensor_value": 188.3,
+          "shap_value": 0.024113051571529463
+        },
+        {
+          "sensor": "MQ6",
+          "mean_sensor_value": 353.6666666666667,
+          "shap_value": 0.10690767435321405
+        },
+        {
+          "sensor": "MQ7",
+          "mean_sensor_value": 137.25,
+          "shap_value": 0.013044067029344507
+        },
+        {
+          "sensor": "TGS2602",
+          "mean_sensor_value": 118.91666666666667,
+          "shap_value": 0.03861906523706175
+        },
+        {
+          "sensor": "TGS2620",
+          "mean_sensor_value": 416.48333333333335,
+          "shap_value": 0.10433664719420514
+        }
+      ],
+      "shap_metadata": {
+        "method": "SHAP",
+        "explained_class": "E",
+        "aggregation": "shap_on_mean_sensor_row",
+        "base_value": 0.2619444444444444
+      }
+    },
+    "GM 672": {
+      "sample_id": "GM 672",
+      "analysis_level": "sample",
+      "number_of_readings": 60,
+      "model": "RandomForestClassifier",
+      "prediction": {
+        "predicted_category": "F",
+        "aggregated_probability": 0.945,
+        "class_probabilities": {
+          "A": 0.005,
+          "C": 0.005,
+          "D": 0.0,
+          "E": 0.045,
+          "F": 0.945
+        }
+      },
+      "aroma_verification": {
+        "status": "not_verified"
+      },
+      "sensors": [
+        {
+          "sensor": "MQ135",
+          "mean_sensor_value": 173.55,
+          "shap_value": 0.016829136300423563
+        },
+        {
+          "sensor": "MQ138",
+          "mean_sensor_value": 220.18333333333334,
+          "shap_value": 0.12612028500741287
+        },
+        {
+          "sensor": "MQ2",
+          "mean_sensor_value": 387.95,
+          "shap_value": 0.13596884758271935
+        },
+        {
+          "sensor": "MQ3",
+          "mean_sensor_value": 311.98333333333335,
+          "shap_value": 0.03783138392257284
+        },
+        {
+          "sensor": "MQ4",
+          "mean_sensor_value": 96.68333333333334,
+          "shap_value": 0.05731806936432593
+        },
+        {
+          "sensor": "MQ5",
+          "mean_sensor_value": 185.13333333333333,
+          "shap_value": 0.019175370462633193
+        },
+        {
+          "sensor": "MQ6",
+          "mean_sensor_value": 354.8,
+          "shap_value": 0.07964143288877115
+        },
+        {
+          "sensor": "MQ7",
+          "mean_sensor_value": 131.73333333333332,
+          "shap_value": -0.009734908259534839
+        },
+        {
+          "sensor": "TGS2602",
+          "mean_sensor_value": 110.95,
+          "shap_value": 0.029887404576275926
+        },
+        {
+          "sensor": "TGS2620",
+          "mean_sensor_value": 412.96666666666664,
+          "shap_value": 0.1577963114877331
+        }
+      ],
+      "shap_metadata": {
+        "method": "SHAP",
+        "explained_class": "F",
+        "aggregation": "shap_on_mean_sensor_row",
+        "base_value": 0.29416666666666635
+      }
+    }
+  },
+  "context": [
+    {
+      "id": 1362,
+      "document_name": "MQ-2 ops.pdf",
+      "chunk_index": 10,
+      "chunk_content": "Gas sensitivity: MQ2: MQ2 is designed to detect a variety of gases including methane \n(CH4), propane (C3H8), carbon monoxide (CO) and smoke. It has a wide sensitivity range, \nmaking it suitable for detecting multiple gases. MQ4: MQ4 is mainly sensitive to methane \nand natural gas. It is specifically optimized for the detection of gases such as methane (CH4) \nand butane (C4H10). \nMaterial detection: Both sensors use a semiconductor material to detect gas, usually based \non tin dioxide (SnO2). This material changes conductivity when in contact with certain gases, \nresulting in changes in electrical resistance. \nApplication: MQ2: With its wide sensitivity range, the MQ2 is widely used in \napplications that require detection of a variety of gases, including smoke and flammable \ngases. It is used in gas leak detectors, industrial safety systems and air quality monitoring. \nMQ4: The MQ4 is specifically used in applications where methane and natural gas detection"
+    },
+    {
+      "id": 1358,
+      "document_name": "MQ-2 ops.pdf",
+      "chunk_index": 6,
+      "chunk_content": "gas leak detection systems, gas detectors, and industrial safety applications. \n MQ-3: The MQ-3 sensor excels in detecting alcohol vapors. It is commonly utilized \nin breathalyzer devices, as well as in the automotive industry for alcohol detection \nsystems in cars. \n MQ-4: This particular model is dedicated to detecting natural gas (methane). \nSuitable for applications in homes, kitchens, and industrial environments, the MQ-\n4 ensures reliable monitoring and early warning of potential gas leaks. \n MQ-5: The MQ-5 sensor is specifically designed for detecting flammable gases, \nincluding natural gas, LPG, and hydrogen. It finds extensive use in gas leakage \ndetection systems, as well as in safety applications in various industries. \n MQ-6: Dedicated to detecting the presence of liquefied petroleum gas (LPG), the \nMQ-6 sensor is widely applied in gas leakage detectors, gas alarms, and other \nindustrial safety systems."
+    },
+    {
+      "id": 1394,
+      "document_name": "mq-4-(ver1_6)---manual.pdf",
+      "chunk_index": 3,
+      "chunk_content": "--- Page 3 ---\nZhengzhou Winsen Electronics Technology Co., Ltd www.winsen-sensor.com\nTel: 86-371-67169097/67169670 Fax: 86-371-60932988 Email: sales@winsensor.com\nMQ-4 Semiconductor Sensor for Flammable Gas\nProfile\nSensitive material of MQ-4 gas sensor is SnO2, which with\nlower conductivity in clean air. When the target flammable\ngas exist, the sensor’s conductivity gets higher along with\nthe gas concentration rising. Users can convert the change\nof conductivity to correspond output signal of gas\nconcentration through a simple circuit.\nMQ-4 gas sensor has high sensitivity to methane, also has\nanti-interference to alcohol and other gases.\nFeatures\nIt has good sensitivity to methane in wide range, and has advantages such as long lifespan, low cost and\nsimple drive circuit &etc.\nMain Applications\nIt is widely used in domestic gas leakage alarm, industrial flammable gas alarm and portable gas detector.\nTechnical Parameters Stable.1\nFig1.Sensor Structure\nUnit: mm Tolerance:±0.1mm"
+    },
+    {
+      "id": 1409,
+      "document_name": "MQ-6 (Ver1.4) - Manual.pdf",
+      "chunk_index": 3,
+      "chunk_content": "--- Page 3 ---\nZhengzhou Winsen Electronics Technology Co., Ltd          www.winsen-sensor.com\n      \n \nTel: 86-371-67169097/67169670  Fax: 86-371-60932988                Email: sales@winsensor.com \nMQ-6 Semiconductor Sensor for Flammable Gas \nProfile \n \nSensitive material of MQ-6 gas sensor is SnO2, which \nwith lower conductivity in clean air. When the target \nflammable gas exist, the sensor’s conductivity gets \nhigher along with the gas concentration rising. Users \ncan convert the change of conductivity to correspond \noutput signal of gas concentration through a simple \ncircuit. \nMQ-6 gas sensor can detect kinds of flammable \ngases, especially has high sensitivity to LPG \n(propane). It is a kind of low-cost sensor for many \napplications.                                                            \nFeatures \nIt has good sensitivity to flammable gas(especially propane) in wide range, and has advantages such as \nlong lifespan, low cost and simple drive circuit &etc. \nMain Applications"
+    },
+    {
+      "id": 1359,
+      "document_name": "MQ-2 ops.pdf",
+      "chunk_index": 7,
+      "chunk_content": " MQ-6: Dedicated to detecting the presence of liquefied petroleum gas (LPG), the \nMQ-6 sensor is widely applied in gas leakage detectors, gas alarms, and other \nindustrial safety systems. \n MQ-7: With its exceptional sensitivity to carbon monoxide (CO) gas, the MQ-7 \nsensor plays a crucial role in ensuring safety in environments where the presence of \nthis toxic gas is a concern. It finds applications in carbon monoxide detection \nsystems, smoke detectors, and industrial safety equipment. \nFig. 1.  Schematic diagram of MQ2 and MQ4 gas sensors \n \n        \n \n \n, 06004 (2024)E3S Web of Conferences https://doi.org/10.1051/e3sconf/202450806004 508\nGreenEnergy 2023\n2"
+    },
+    {
+      "id": 1561,
+      "document_name": "mq135-(ver1_6)---manual.pdf",
+      "chunk_index": 4,
+      "chunk_content": "Features \nIt has good sensitivity to toxic gas in wide range, and has advantages such as long lifespan, low cost and \nsimple drive circuit &etc.   \nMain Applications \nIt is widely used in domestic gas alarm, industrial gas alarm and portable gas detector. \nTechnical Parameters          Table.1                          \n \n \n     \n     \n    \nModel MQ135 \nSensor Type Semiconductor \nStandard Encapsulation Bakelite, Metal cap \nTarget Gas \nammonia gas, sulfide,  \nbenzene series steam \nDetection range \n10～1000ppm( ammonia gas, \ntoluene, hydrogen, smoke) \nStandard Circuit \nConditions \nLoop Voltage Vc 5.0V±0.1V DC \nHeater Voltage VH 5.0V±0.1V AC or DC \nLoad Resistance RL Adjustable \nSensor character \nunder standard test \nconditions \nHeater Resistance RH 30Ω±3Ω (room temp.) \nHeater consumption PH ≤950mW \nSensitivity S Rs(in air)/Rs(in 400ppm H2)≥5 \nOutput Voltage  Vs 2.0V～4.0V（in 400ppm H2） \nConcentration Slope α ≤0.6(R400ppm/R100ppm H2) \nStandard test \nconditions"
+    },
+    {
+      "id": 1858,
+      "document_name": "mq138.pdf",
+      "chunk_index": 3,
+      "chunk_content": "--- Page 3 ---\nZhengzhou Winsen Electronics Technology Co., Ltd www.winsentech.com\nTel: 86-371-67169097/67169670 Fax: 86-371-60932988 Email: sales@winsensor.com\nMQ138 VOC Gas Sensor\nProfile\nSensitive material of MQ138 gas sensor is SnO2,\nwhich with lower conductivity in clean air. When VOC\ngas exists, the sensor’s conductivity gets higher along\nwith the gas concentration rising. Users can convert\nthe change of conductivity to correspond output\nsignal of gas concentration through a simple circuit.\nMQ138 gas sensor has high sensitivity to toluene,\nacetone, alcohol, methanol, also can monitor\nhydrogen and other organic vapour well. It can detect\nkinds of organic gases and is a kind of low-cost sensor\nfor kinds of applications.\nFeatures\nIt has good sensitivity to organic vapour gas in wide range, and has advantages such as long lifespan, low\ncost and simple drive circuit &etc.\nMain Applications"
+    },
+    {
+      "id": 1870,
+      "document_name": "tgs2602_product information(en)_rev06.pdf",
+      "chunk_index": 2,
+      "chunk_content": "Due to miniaturization of the sensing chip, TGS2602 requires a heater current \nof only 56mA and the device is housed in a standard TO-5 package.  \n* High sensitivity to VOCs and odorous gases\n* Low power consumption\n* High sensitivity to gaseous air \n         contaminants\n* Long life\n* Uses simple electrical circuit\n* Small size\nTemperature/Humidity Dependency:Sensitivity Characteristics:\nIMPORTANT NOTE: OPERATING CONDITIONS IN WHICH FIGARO SENSORS ARE USED WILL VARY WITH EACH CUSTOMER’S SPECIFIC APPLICATIONS. FIGARO STRONGLY \nRECOMMENDS CONSULTING OUR TECHNICAL STAFF BEFORE DEPLOYING FIGARO SENSORS IN YOUR APPLICATION AND, IN PARTICULAR, WHEN CUSTOMER’S TARGET \nGASES ARE NOT LISTED HEREIN. FIGARO CANNOT ASSUME ANY RESPONSIBILITY FOR ANY USE OF ITS SENSORS IN A PRODUCT OR APPLICATION FOR WHICH SENSOR HAS \nNOT BEEN SPECIFICALLY TESTED BY FIGARO.\n0.01\n0.1\n1\n10\n0.1 1 10 100\nRs/Ro\nGas concentration （ppm）\nAir\nHydrogen\nAmmonia\nEthanol\nToluene\n0.1\n1\n10\n-10 0 10 20 30 40 50 60\nRs/Ro"
+    },
+    {
+      "id": 330,
+      "document_name": "electronic nose sensor response correlation GC-MS tea aroma (2).pdf",
+      "chunk_index": 17,
+      "chunk_content": "--- Page 4 ---\nChemosensors 2021, 9, 266 4 of 20\nFigure 1. Response curves of sensors to West Lake Longjing tea. The dotted box contains stable data.\nTable 2. Detailed information of preliminary sensors.\nScheme Sensitivity to Gases Heating Resistance/Ω\nTGS813 Isobutane, propane, ethanol, methane, etc. 30.0 ± 3.0\nTGS822 Acetone, ethanol, benzene, ethane, etc. 38.0 ± 3.0\nTGS2600 Hydrogen sulﬁde gas ≈83.0\nTGS2620 Organic solvents ≈83.0\nMQ-6 Oleﬁns, 2 to 4 carbon alkanes 26.0 ± 3.0\nMQ-5 Combustible gas 31.0 ± 3.0\nTGS832 Halogenated hydrocarbons, alcohols 30.0 ± 3.0\nTGS826 Ammonia 30.0 ± 3.0\nTGS2610 Hydrogen sulﬁde gas ≈59.0\n2M009 Toluene and benzene gas 33.0 ± 3.0\nMQ-8 Diethyl ether 31.0 ± 3.0\nMQK2 Methanol, ethanol gas 31.0 ± 3.0\n2M012 Hydrogen 33.0 ± 3.0\nMQ-3 Ethanol vapor 29.0 ± 3.0\nTGS800 Methane, isobutane, hydrogen, etc. 38.0 ± 3.0\nAll sensors listed in Table 2 are metal oxide sensors (MOSs). As an example, the circuit"
+    }
+  ]
+}
